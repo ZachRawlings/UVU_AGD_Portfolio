@@ -1,6 +1,6 @@
 //Maya ASCII 2025ff03 scene
 //Name: Mono_Monolith.ma
-//Last modified: Wed, Dec 09, 2026 02:44:42 PM
+//Last modified: Wed, Dec 09, 2026 05:00:01 PM
 //Codeset: 1252
 requires maya "2025ff03";
 requires "stereoCamera" "10.0";
@@ -14,7 +14,7 @@ fileInfo "product" "Maya 2025";
 fileInfo "version" "2025";
 fileInfo "cutIdentifier" "202505300603-a12e894a3d";
 fileInfo "osv" "Windows 11 Home v2009 (Build: 26300)";
-fileInfo "UUID" "F5F58738-409A-6665-DB8E-36B5DD172C47";
+fileInfo "UUID" "FA16DAEE-451B-C69A-D0F8-AE8962ECA826";
 createNode transform -s -n "persp";
 	rename -uid "C2F6E033-4C84-3D80-62E3-7D9D0060FE44";
 	setAttr ".v" no;
@@ -20303,6 +20303,7 @@ createNode joint -n "Transform_JNT" -p "Skeleton";
 	setAttr ".ovc" 28;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.25;
 createNode joint -n "COG_JNT" -p "Transform_JNT";
 	rename -uid "ACCE0331-412C-8262-D3AC-17974BB31769";
@@ -20310,6 +20311,7 @@ createNode joint -n "COG_JNT" -p "Transform_JNT";
 	setAttr ".ovc" 9;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.5;
 createNode joint -n "Spine_01_JNT" -p "COG_JNT";
 	rename -uid "050B5BEF-4E99-F3ED-3D65-A19BDB63EA14";
@@ -20319,6 +20321,7 @@ createNode joint -n "Spine_01_JNT" -p "COG_JNT";
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "xzy";
 	setAttr ".jo" -type "double3" 90.000005979008492 -20.072542330902564 89.999982579134851 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 1.5;
 createNode joint -n "Spine_02_JNT" -p "Spine_01_JNT";
 	rename -uid "DD7CC6AD-4E13-0252-85E0-C6B1B0EA34D1";
@@ -20326,6 +20329,7 @@ createNode joint -n "Spine_02_JNT" -p "Spine_01_JNT";
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "xzy";
 	setAttr ".jo" -type "double3" -7.9974249586529718e-06 0.00012071989100084807 -7.580360027985023 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.56829134649501012;
 createNode joint -n "Spine_03_JNT" -p "Spine_02_JNT";
 	rename -uid "EC858BD8-408E-B5EE-8695-5380D330D245";
@@ -20333,6 +20337,7 @@ createNode joint -n "Spine_03_JNT" -p "Spine_02_JNT";
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "xzy";
 	setAttr ".jo" -type "double3" -8.4718076016108936e-06 5.9803962672298183e-05 -16.125702560488715 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.55744474192693083;
 createNode joint -n "Neck_01_JNT" -p "Spine_03_JNT";
 	rename -uid "30763F32-4F2C-4926-BA52-3D8798712F70";
@@ -20340,6 +20345,7 @@ createNode joint -n "Neck_01_JNT" -p "Spine_03_JNT";
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "xzy";
 	setAttr ".jo" -type "double3" -0.00018754499248201234 -0.00078117294494136778 27.000272017548038 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.5;
 createNode joint -n "Neck_02_JNT" -p "Neck_01_JNT";
 	rename -uid "EC5CE1BA-4D20-B745-7269-9F9D09C2F637";
@@ -20347,6 +20353,7 @@ createNode joint -n "Neck_02_JNT" -p "Neck_01_JNT";
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "xzy";
 	setAttr ".jo" -type "double3" 4.2414241079866333e-05 0.00043111396759506945 11.237685416911624 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.5;
 createNode joint -n "Neck_03_JNT" -p "Neck_02_JNT";
 	rename -uid "E2D98174-4F95-A1E5-3ED9-0BB490DFA6BB";
@@ -20354,12 +20361,14 @@ createNode joint -n "Neck_03_JNT" -p "Neck_02_JNT";
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "xzy";
 	setAttr ".jo" -type "double3" -4.2064436968454433e-06 -1.5753858197295824e-05 29.899603199144948 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.50298377757927726;
 createNode joint -n "Head_JNT" -p "Neck_03_JNT";
 	rename -uid "5E5D002D-4030-CAFE-92A2-359C94C6492D";
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "none";
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.50298377757927726;
 createNode parentConstraint -n "Head_JNT_parentConstraint1" -p "Head_JNT";
 	rename -uid "B9CCAB29-468B-1405-DA5D-2C962E8F55D7";
@@ -20415,7 +20424,7 @@ createNode parentConstraint -n "Neck_03_JNT_parentConstraint1" -p "Neck_03_JNT";
 		-7.0273919062363577e-16 ;
 	setAttr ".tg[0].tor" -type "double3" -4.5145525687907194e-14 1.6844837897285871e-14 
 		2.0215386136153456e-14 ;
-	setAttr ".lr" -type "double3" -1.0607905254124095e-17 6.9985799537995068e-16 -2.2263882743096225e-14 ;
+	setAttr ".lr" -type "double3" -1.0651128543815063e-17 6.9995651996988708e-16 -4.4527765513331676e-14 ;
 	setAttr ".rst" -type "double3" 0.99690649532820608 8.8817841970012523e-16 0 ;
 	setAttr ".rsrr" -type "double3" 4.5145526446210525e-14 -1.6844841792724191e-14 -1.5902780232193109e-14 ;
 	setAttr -k on ".w0";
@@ -20455,7 +20464,7 @@ createNode parentConstraint -n "Neck_02_JNT_parentConstraint1" -p "Neck_02_JNT";
 		-5.6781023025781474e-16 ;
 	setAttr ".tg[0].tor" -type "double3" -5.6538974800389006e-15 -3.3551707053878596e-14 
 		9.636859548510537e-15 ;
-	setAttr ".lr" -type "double3" -4.2237495364551054e-14 2.6251747441330858e-14 -3.3395992777518635e-14 ;
+	setAttr ".lr" -type "double3" -4.2237258773912748e-14 2.6251875216619906e-14 -4.2937656821221201e-14 ;
 	setAttr ".rst" -type "double3" 0.74323095535660677 1.5543122344752192e-15 1.3552527156068805e-20 ;
 	setAttr ".rsrr" -type "double3" 5.6538974800388974e-15 3.3551698960060007e-14 -9.5416551921863641e-15 ;
 	setAttr -k on ".w0";
@@ -20495,7 +20504,7 @@ createNode parentConstraint -n "Neck_01_JNT_parentConstraint1" -p "Neck_01_JNT";
 		-4.8077590086154087e-16 ;
 	setAttr ".tg[0].tor" -type "double3" -2.5373193337444393e-14 -6.0454610528647973e-15 
 		-1.4421289546977416e-14 ;
-	setAttr ".lr" -type "double3" -2.0177905577271829e-14 -1.0447730378288305e-14 -9.5415435906850683e-15 ;
+	setAttr ".lr" -type "double3" -2.0178172500043248e-14 -1.0447490934454831e-14 -2.5444316996641692e-14 ;
 	setAttr ".rst" -type "double3" 2.1105983439206639 -4.4408920985006262e-16 6.7762635780344027e-21 ;
 	setAttr ".rsrr" -type "double3" 2.5373144806031411e-14 6.0456915061580064e-15 9.5415009702666136e-15 ;
 	setAttr -k on ".w0";
@@ -20519,9 +20528,9 @@ createNode joint -n "L_Clav_JNT" -p "Spine_03_JNT";
 	rename -uid "F86FF18E-4024-E3EF-7CBA-2F8CDC106032";
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
-	setAttr ".dla" yes;
 	setAttr ".jot" -type "string" "xzy";
 	setAttr ".jo" -type "double3" 117.79716912173711 -76.584482898328943 -24.82264299377092 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.5;
 createNode joint -n "L_Arm_01_FK_JNT" -p "L_Clav_JNT";
 	rename -uid "76EBB550-4C9E-01DD-8C6C-1498BF534FF8";
@@ -20531,6 +20540,7 @@ createNode joint -n "L_Arm_01_FK_JNT" -p "L_Clav_JNT";
 	setAttr ".dla" yes;
 	setAttr ".jot" -type "string" "xzy";
 	setAttr ".jo" -type "double3" 1.5870082420492333 4.5113622781322285 14.502295488003464 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.5;
 createNode joint -n "L_Arm_02_FK_JNT" -p "L_Arm_01_FK_JNT";
 	rename -uid "80775A4A-4F61-5CFC-CE5E-C2AF68F5DAD0";
@@ -20539,11 +20549,13 @@ createNode joint -n "L_Arm_02_FK_JNT" -p "L_Arm_01_FK_JNT";
 	setAttr ".dla" yes;
 	setAttr ".jot" -type "string" "xzy";
 	setAttr ".jo" -type "double3" -89.912946767511642 6.3773708563586959 -1.1660685943944691 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.5;
 createNode joint -n "L_Arm_03_FK_JNT" -p "L_Arm_02_FK_JNT";
 	rename -uid "8AB0B9E0-4B7B-5852-4CE4-53BEA96D7A9F";
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.5;
 createNode parentConstraint -n "L_Arm_03_FK_JNT_parentConstraint1" -p "L_Arm_03_FK_JNT";
 	rename -uid "6D8F4450-4521-8669-6F30-09A4395BC555";
@@ -20603,7 +20615,7 @@ createNode parentConstraint -n "L_Arm_02_FK_JNT_parentConstraint1" -p "L_Arm_02_
 		-2.6645352591003757e-15 ;
 	setAttr ".tg[0].tor" -type "double3" 6.0505083198153609e-15 -2.7379481950293848e-15 
 		1.5107634736951704e-14 ;
-	setAttr ".lr" -type "double3" -4.0104806686579018e-14 -2.9022561468354569e-14 1.9878466759146984e-14 ;
+	setAttr ".lr" -type "double3" -5.280217732898414e-14 -2.7034714792439869e-14 2.0673605429512861e-14 ;
 	setAttr ".rst" -type "double3" 5.0235513752319356 -1.7763568394002505e-15 0 ;
 	setAttr ".rsrr" -type "double3" -1.8785151087393889e-14 3.9756933518293928e-15 -1.3517357396219944e-14 ;
 	setAttr -k on ".w0";
@@ -20645,7 +20657,7 @@ createNode parentConstraint -n "L_Arm_01_FK_JNT_parentConstraint1" -p "L_Arm_01_
 		-8.8817841970012523e-16 ;
 	setAttr ".tg[0].tor" -type "double3" -4.3732626870123361e-14 1.6697912077683464e-14 
 		-2.5096564283423063e-15 ;
-	setAttr ".lr" -type "double3" 1.8089404750823751e-14 1.8014860500476938e-14 3.5514123269388521e-14 ;
+	setAttr ".lr" -type "double3" 1.5902773407317584e-14 1.7468202664600396e-14 3.2252812316715966e-14 ;
 	setAttr ".rst" -type "double3" 1.0371095001674902 -8.8817841970012523e-16 -2.2204460492503131e-16 ;
 	setAttr ".rsrr" -type "double3" 4.3931411537714818e-14 -1.6847000578377063e-14 5.1497652947915073e-15 ;
 	setAttr -k on ".w0";
@@ -20672,12 +20684,13 @@ createNode joint -n "L_Arm_01_IK_JNT" -p "L_Clav_JNT";
 	setAttr ".v" no;
 	setAttr ".ove" yes;
 	setAttr ".ovc" 13;
-	setAttr ".r" -type "double3" 9.9219757753455564 -0.1385390939765003 -0.54692033579557087 ;
+	setAttr ".r" -type "double3" 9.9219757753455529 -0.13853909397649655 -0.54692033579555044 ;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".dla" yes;
 	setAttr ".jot" -type "string" "xzy";
 	setAttr ".jo" -type "double3" 1.5870082420492344 4.5113622781322311 14.502295488003483 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.5;
 createNode joint -n "L_Arm_02_IK_JNT" -p "L_Arm_01_IK_JNT";
 	rename -uid "CBFE00AC-473E-D71C-A5D1-6DA39575C82A";
@@ -20688,12 +20701,14 @@ createNode joint -n "L_Arm_02_IK_JNT" -p "L_Arm_01_IK_JNT";
 	setAttr ".dla" yes;
 	setAttr ".jot" -type "string" "xzy";
 	setAttr ".jo" -type "double3" -89.91294676751167 6.3773708563586959 -1.16606859439447 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.5;
 createNode joint -n "L_Arm_03_IK_JNT" -p "L_Arm_02_IK_JNT";
 	rename -uid "A5BDBC1C-4633-E3F6-00E1-4C99B0C9F89E";
 	setAttr ".t" -type "double3" 4.8270001411437988 2.1987143195547249e-17 -2.5400522584194418e-15 ;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.5;
 createNode orientConstraint -n "L_Arm_03_IK_JNT_orientConstraint1" -p "L_Arm_03_IK_JNT";
 	rename -uid "840F0E21-49E4-50AC-EE5A-73983A0E3213";
@@ -20710,7 +20725,7 @@ createNode orientConstraint -n "L_Arm_03_IK_JNT_orientConstraint1" -p "L_Arm_03_
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" 79.946711468250911 1.1409286197376074 -5.1662821489601116 ;
+	setAttr ".lr" -type "double3" 79.946711468250939 1.1409286197376292 -5.1662821489601152 ;
 	setAttr ".o" -type "double3" -89.879577322284803 4.7433532919283827 1.4559577990441854 ;
 	setAttr ".rsrr" -type "double3" 4.9696166897867437e-17 1.5902773407317584e-15 -7.9513867036587919e-16 ;
 	setAttr -k on ".w0";
@@ -20740,24 +20755,29 @@ createNode joint -n "L_Arm_01_RK_JNT" -p "L_Clav_JNT";
 	rename -uid "F7CFF9F3-481E-B05D-ED9F-6593F97F1725";
 	setAttr ".ove" yes;
 	setAttr ".ovc" 14;
+	setAttr ".s" -type "double3" 0.99999999999999989 1 1.0000000000000002 ;
+	setAttr -av ".sx";
+	setAttr -av ".sy";
+	setAttr -av ".sz";
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
-	setAttr ".dla" yes;
 	setAttr ".jot" -type "string" "xzy";
 	setAttr ".jo" -type "double3" 1.5870082420492344 4.5113622781322311 14.502295488003483 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.5;
 createNode joint -n "L_Arm_02_RK_JNT" -p "L_Arm_01_RK_JNT";
 	rename -uid "C9E62CDF-49B7-DCF8-6EB6-AD8B0435E8C9";
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
-	setAttr ".dla" yes;
 	setAttr ".jot" -type "string" "xzy";
 	setAttr ".jo" -type "double3" -89.91294676751167 6.3773708563586959 -1.16606859439447 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.5;
 createNode joint -n "L_Arm_03_RK_JNT" -p "L_Arm_02_RK_JNT";
 	rename -uid "8587FFBD-4DB5-45E8-6CF6-63AF67EB8424";
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.5;
 createNode parentConstraint -n "L_Arm_03_RK_JNT_parentConstraint1" -p "L_Arm_03_RK_JNT";
 	rename -uid "E22FB176-4CA2-080C-D3F8-A987401188FA";
@@ -20782,7 +20802,7 @@ createNode parentConstraint -n "L_Arm_03_RK_JNT_parentConstraint1" -p "L_Arm_03_
 		-9.7699626167013776e-15 ;
 	setAttr ".tg[1].tor" -type "double3" -5.7249984266343321e-14 3.1606762147043672e-14 
 		-2.1543288350225572e-14 ;
-	setAttr ".lr" -type "double3" 0.000953383204763456 -0.0008711618389036724 -0.090755632869938471 ;
+	setAttr ".lr" -type "double3" 0.00095338320480002907 -0.00087116183888285485 -0.090755632869943162 ;
 	setAttr ".rst" -type "double3" 4.8265789791990716 2.4980018054066022e-16 -6.2172489379008766e-15 ;
 	setAttr ".rsrr" -type "double3" 2.7784525123076664e-14 -1.576843845617179e-14 1.0771644175112765e-14 ;
 	setAttr -k on ".w0";
@@ -20813,16 +20833,16 @@ createNode joint -n "L_Hand_JNT" -p "L_Arm_03_RK_JNT";
 	setAttr ".ovc" 6;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
-	setAttr ".dla" yes;
 	setAttr ".jo" -type "double3" 1.6151254241806927e-15 -1.4776844626037779e-14 2.1468744099878744e-14 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.75;
 createNode joint -n "L_Finger_01_01_JNT" -p "L_Hand_JNT";
 	rename -uid "AEE1C480-42F9-BEFC-F236-E59156562999";
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
-	setAttr ".dla" yes;
 	setAttr ".jot" -type "string" "xzy";
 	setAttr ".jo" -type "double3" -179.05278279150926 -9.617265898917605 39.899545102756655 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.5;
 createNode joint -n "L_Finger_01_02_JNT" -p "L_Finger_01_01_JNT";
 	rename -uid "4BBF530B-4535-FF5C-CC21-3D99DBAFA57B";
@@ -20830,6 +20850,7 @@ createNode joint -n "L_Finger_01_02_JNT" -p "L_Finger_01_01_JNT";
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "xzy";
 	setAttr ".jo" -type "double3" -2.7919664783866045 -1.3711959519143468 14.977104024591167 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.5;
 createNode joint -n "L_Finger_01_03_JNT" -p "L_Finger_01_02_JNT";
 	rename -uid "F8C6064F-46B8-F623-91C0-78BBEBA8DDF4";
@@ -20837,6 +20858,7 @@ createNode joint -n "L_Finger_01_03_JNT" -p "L_Finger_01_02_JNT";
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "xzy";
 	setAttr ".jo" -type "double3" -2.9377890011181198 -6.7263565310646447 19.134945043243345 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.5;
 createNode joint -n "L_Finger_01_04_JNT" -p "L_Finger_01_03_JNT";
 	rename -uid "D3255A23-4D87-4CD6-0C5A-9FB2A9FDF7C7";
@@ -20845,6 +20867,7 @@ createNode joint -n "L_Finger_01_04_JNT" -p "L_Finger_01_03_JNT";
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "none";
 	setAttr ".jo" -type "double3" 111.59135454573469 0 0 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.5;
 createNode parentConstraint -n "L_Finger_01_03_JNT_parentConstraint1" -p "L_Finger_01_03_JNT";
 	rename -uid "77466D60-413D-0AF0-45E2-1E90DBCC058B";
@@ -20866,7 +20889,7 @@ createNode parentConstraint -n "L_Finger_01_03_JNT_parentConstraint1" -p "L_Fing
 		-1.0658141036401503e-14 ;
 	setAttr ".tg[0].tor" -type "double3" -3.3793393490549861e-14 2.3854160110976376e-15 
 		4.3732626870123352e-15 ;
-	setAttr ".lr" -type "double3" 1.6896696745274934e-14 3.9259971849315324e-15 -2.9618915471128998e-14 ;
+	setAttr ".lr" -type "double3" -1.0138018047164951e-14 -2.9917092472516209e-14 -3.8489681262398345e-14 ;
 	setAttr ".rst" -type "double3" 0.41504953213040174 -2.6645352591003757e-15 -1.7763568394002505e-15 ;
 	setAttr ".rsrr" -type "double3" 3.4389747493324278e-14 -1.5405811738338885e-15 -8.4359243309129992e-15 ;
 	setAttr -k on ".w0";
@@ -20907,7 +20930,7 @@ createNode parentConstraint -n "L_Finger_01_02_JNT_parentConstraint1" -p "L_Fing
 	setAttr ".tg[0].tot" -type "double3" 0 -1.0658141036401503e-14 -1.0658141036401503e-14 ;
 	setAttr ".tg[0].tor" -type "double3" -3.4190962825732814e-14 -9.9392333795734919e-16 
 		4.0626616439006649e-15 ;
-	setAttr ".lr" -type "double3" 1.9580289757759769e-14 1.2771914892751941e-14 -3.812317203152657e-14 ;
+	setAttr ".lr" -type "double3" 1.2573130225160465e-14 -1.2921003393445552e-15 1.2548282141711531e-14 ;
 	setAttr ".rst" -type "double3" 0.61024799500323113 0 3.5527136788005009e-15 ;
 	setAttr ".rsrr" -type "double3" 3.4041874325039202e-14 1.0933156717530858e-15 -6.7524666772477397e-15 ;
 	setAttr -k on ".w0";
@@ -20948,7 +20971,7 @@ createNode parentConstraint -n "L_Finger_01_01_JNT_parentConstraint1" -p "L_Fing
 	setAttr ".tg[0].tot" -type "double3" 0 -3.5527136788005009e-15 -3.5527136788005009e-15 ;
 	setAttr ".tg[0].tor" -type "double3" -4.7907104889544237e-14 -4.7708320221952759e-15 
 		-1.2573130225160466e-14 ;
-	setAttr ".lr" -type "double3" 2.3456590775793441e-14 -4.7708320221952799e-15 1.9083328088781104e-14 ;
+	setAttr ".lr" -type "double3" 2.2263882770244621e-14 1.5902773407317537e-15 2.5444437451708134e-14 ;
 	setAttr ".rst" -type "double3" 0.32422061244298384 0.28337413546975343 -0.0026793006345560144 ;
 	setAttr ".rsrr" -type "double3" 4.8503458892318641e-14 3.1805546814635069e-15 2.544443745170814e-14 ;
 	setAttr -k on ".w0";
@@ -20974,9 +20997,9 @@ createNode joint -n "L_Finger_02_01_JNT" -p "L_Hand_JNT";
 	rename -uid "D6C896BC-464C-6B76-AFEB-79A9CC6315FB";
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
-	setAttr ".dla" yes;
 	setAttr ".jot" -type "string" "xzy";
 	setAttr ".jo" -type "double3" 89.847846925810018 -0.1410871808226537 7.0824449589375309 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.25;
 createNode joint -n "L_Finger_02_02_JNT" -p "L_Finger_02_01_JNT";
 	rename -uid "466B71DC-4681-5BF9-86C0-48A844697D27";
@@ -20984,6 +21007,7 @@ createNode joint -n "L_Finger_02_02_JNT" -p "L_Finger_02_01_JNT";
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "xzy";
 	setAttr ".jo" -type "double3" -0.84708529436381119 -4.1807361039913635 4.100421251344315 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.25;
 createNode joint -n "L_Finger_02_03_JNT" -p "L_Finger_02_02_JNT";
 	rename -uid "79910495-47A4-CD4E-0969-A39CF0E25ABB";
@@ -20991,6 +21015,7 @@ createNode joint -n "L_Finger_02_03_JNT" -p "L_Finger_02_02_JNT";
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "xzy";
 	setAttr ".jo" -type "double3" -0.30724741075275847 -2.7287575738684122 2.3109443178294895 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.25;
 createNode joint -n "L_Finger_02_04_JNT" -p "L_Finger_02_03_JNT";
 	rename -uid "2D16D47A-4B1D-29F0-8410-37A1AD76DDD9";
@@ -20999,6 +21024,7 @@ createNode joint -n "L_Finger_02_04_JNT" -p "L_Finger_02_03_JNT";
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "none";
 	setAttr ".jo" -type "double3" 140.02046596616879 0 0 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.256;
 createNode parentConstraint -n "L_Finger_02_03_JNT_parentConstraint1" -p "L_Finger_02_03_JNT";
 	rename -uid "B287937C-4973-7152-E101-C386B86953E6";
@@ -21020,7 +21046,7 @@ createNode parentConstraint -n "L_Finger_02_03_JNT_parentConstraint1" -p "L_Fing
 		-1.3322676295501878e-14 ;
 	setAttr ".tg[0].tor" -type "double3" -2.4202033279261447e-14 9.1440947092076103e-15 
 		1.9164084359990136e-15 ;
-	setAttr ".lr" -type "double3" 3.8203928302735604e-15 2.9740049877942507e-16 1.3832617454978293e-14 ;
+	setAttr ".lr" -type "double3" -6.8580710319057077e-15 -5.8260990661671796e-15 -1.0459490126785537e-15 ;
 	setAttr ".rst" -type "double3" 0.49557188266962982 -2.6645352591003757e-15 -1.9428902930940239e-16 ;
 	setAttr ".rsrr" -type "double3" 2.4195821258399214e-14 -9.2341690117099957e-15 -1.7944975265776847e-15 ;
 	setAttr -k on ".w0";
@@ -21062,7 +21088,7 @@ createNode parentConstraint -n "L_Finger_02_02_JNT_parentConstraint1" -p "L_Fing
 		-1.2823075934420558e-14 ;
 	setAttr ".tg[0].tor" -type "double3" -2.4351121779955049e-14 8.7465253740246703e-15 
 		2.919649805249712e-15 ;
-	setAttr ".lr" -type "double3" 2.4102640945465717e-15 1.1044973093051041e-14 3.1774486710324002e-15 ;
+	setAttr ".lr" -type "double3" -7.9762347871077257e-15 -2.888589700938546e-15 -2.9165437948185955e-15 ;
 	setAttr ".rst" -type "double3" 0.72241456400375625 1.7763568394002505e-15 -1.3322676295501878e-15 ;
 	setAttr ".rsrr" -type "double3" 2.4400817946852917e-14 -8.0166129227122404e-15 -4.1340998838163496e-15 ;
 	setAttr -k on ".w0";
@@ -21104,7 +21130,7 @@ createNode parentConstraint -n "L_Finger_02_01_JNT_parentConstraint1" -p "L_Fing
 		-1.2434497875801753e-14 ;
 	setAttr ".tg[0].tor" -type "double3" -3.1755850647737303e-14 6.477924473984815e-15 
 		-2.3357198441997705e-15 ;
-	setAttr ".lr" -type "double3" 1.8934239588087498e-14 3.180554681463516e-15 3.9756933518293967e-15 ;
+	setAttr ".lr" -type "double3" 1.2573130225160465e-14 -1.5902773407317588e-15 3.1805546814635168e-15 ;
 	setAttr ".rst" -type "double3" 1.4188537243746673 0.31838599587843786 -0.063080243292667149 ;
 	setAttr ".rsrr" -type "double3" 3.8141808094113269e-14 -4.7708320221952759e-15 3.1805546814635152e-15 ;
 	setAttr -k on ".w0";
@@ -21130,9 +21156,9 @@ createNode joint -n "L_Finger_03_01_JNT" -p "L_Hand_JNT";
 	rename -uid "149E61DA-4D3D-C20E-3180-A5BFEEA5AA17";
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
-	setAttr ".dla" yes;
 	setAttr ".jot" -type "string" "xzy";
 	setAttr ".jo" -type "double3" 89.771434550716066 -2.6028011985779833 -2.3538373391948095 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.25;
 createNode joint -n "L_Finger_03_02_JNT" -p "L_Finger_03_01_JNT";
 	rename -uid "77E1DF4E-456F-CC64-938B-7893F202B504";
@@ -21141,6 +21167,7 @@ createNode joint -n "L_Finger_03_02_JNT" -p "L_Finger_03_01_JNT";
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "xzy";
 	setAttr ".jo" -type "double3" -0.24428677915977678 -2.4907494188046453 5.8889991171575087 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.25;
 createNode joint -n "L_Finger_03_03_JNT" -p "L_Finger_03_02_JNT";
 	rename -uid "772CEDBF-4E04-FD26-2F38-B2BE06C99729";
@@ -21148,6 +21175,7 @@ createNode joint -n "L_Finger_03_03_JNT" -p "L_Finger_03_02_JNT";
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "xzy";
 	setAttr ".jo" -type "double3" 0.0097491531805289494 -1.3308589143765521 4.5931965622992355 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.25;
 createNode joint -n "L_Finger_03_04_JNT" -p "L_Finger_03_03_JNT";
 	rename -uid "E9A79F28-4954-D359-7236-45A1E3EF2AE3";
@@ -21156,6 +21184,7 @@ createNode joint -n "L_Finger_03_04_JNT" -p "L_Finger_03_03_JNT";
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "none";
 	setAttr ".jo" -type "double3" 106.11476531124126 0 0 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.25;
 createNode parentConstraint -n "L_Finger_03_03_JNT_parentConstraint1" -p "L_Finger_03_03_JNT";
 	rename -uid "32E94470-46B3-37B5-8245-02B9360AE0BC";
@@ -21177,7 +21206,7 @@ createNode parentConstraint -n "L_Finger_03_03_JNT_parentConstraint1" -p "L_Fing
 		-6.2172489379008766e-15 ;
 	setAttr ".tg[0].tor" -type "double3" -3.2468680041678586e-14 1.0933156717530839e-14 
 		1.7069905358222676e-14 ;
-	setAttr ".lr" -type "double3" 1.2523434058262599e-14 -4.8752716229415761e-15 7.0121097367239028e-15 ;
+	setAttr ".lr" -type "double3" 6.6530743434520047e-15 5.4960854578610295e-15 -1.1211047588289814e-14 ;
 	setAttr ".rst" -type "double3" 0.47995460169592086 1.7763568394002505e-15 -4.4408920985006262e-16 ;
 	setAttr ".rsrr" -type "double3" 3.2482657088618614e-14 -1.0678463862179263e-14 -1.7871789894993639e-14 ;
 	setAttr -k on ".w0";
@@ -21219,7 +21248,7 @@ createNode parentConstraint -n "L_Finger_03_01_JNT_parentConstraint1" -p "L_Fing
 		-8.4376949871511897e-15 ;
 	setAttr ".tg[0].tor" -type "double3" -3.7967871509970731e-14 4.5239041929214959e-15 
 		5.1684013573782151e-15 ;
-	setAttr ".lr" -type "double3" 1.9224651563396912e-14 5.8641476939483593e-15 -3.9756933518293861e-16 ;
+	setAttr ".lr" -type "double3" 1.9261923688570313e-14 7.5041212015779844e-15 -3.9756933518293831e-16 ;
 	setAttr ".rst" -type "double3" 1.4063196650890379 -0.00039438735318086948 -0.076327404780313302 ;
 	setAttr ".rsrr" -type "double3" 3.166111732958824e-14 -3.7769086842379244e-15 -3.9756933518293967e-15 ;
 	setAttr -k on ".w0";
@@ -21245,9 +21274,9 @@ createNode joint -n "L_Finger_04_01_JNT" -p "L_Hand_JNT";
 	rename -uid "C880A6DF-4A20-8A76-9FFC-D5976169F99F";
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
-	setAttr ".dla" yes;
 	setAttr ".jot" -type "string" "xzy";
 	setAttr ".jo" -type "double3" 90.295444645125272 -6.9556151320608457 -8.1644423818226812 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.25;
 createNode joint -n "L_Finger_04_02_JNT" -p "L_Finger_04_01_JNT";
 	rename -uid "8E3B7091-4D81-03A9-020A-34A2AE2E3EEA";
@@ -21255,6 +21284,7 @@ createNode joint -n "L_Finger_04_02_JNT" -p "L_Finger_04_01_JNT";
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "xzy";
 	setAttr ".jo" -type "double3" 0.21821124186571531 1.3965610543699818 3.668405377791224 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.25;
 createNode joint -n "L_Finger_04_03_JNT" -p "L_Finger_04_02_JNT";
 	rename -uid "0DEA87EF-42EA-6470-287F-CDBA8975E9AE";
@@ -21262,6 +21292,7 @@ createNode joint -n "L_Finger_04_03_JNT" -p "L_Finger_04_02_JNT";
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "xzy";
 	setAttr ".jo" -type "double3" 0.1959785940015821 1.7064246261151208 5.6051363469789104 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.25;
 createNode joint -n "L_Finger_04_04_JNT" -p "L_Finger_04_03_JNT";
 	rename -uid "996C7A38-453B-3B8A-9EFF-ED8E5247E83F";
@@ -21270,6 +21301,7 @@ createNode joint -n "L_Finger_04_04_JNT" -p "L_Finger_04_03_JNT";
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "none";
 	setAttr ".jo" -type "double3" -107.07497073517439 0 0 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.25;
 createNode parentConstraint -n "L_Finger_04_03_JNT_parentConstraint1" -p "L_Finger_04_03_JNT";
 	rename -uid "50A35402-4191-2BD8-809C-12A94D9CFC6C";
@@ -21291,7 +21323,7 @@ createNode parentConstraint -n "L_Finger_04_03_JNT_parentConstraint1" -p "L_Fing
 		-9.3258734068513149e-15 ;
 	setAttr ".tg[0].tor" -type "double3" -2.7829853462805777e-14 8.3489560388417319e-15 
 		1.7367257325589115e-14 ;
-	setAttr ".lr" -type "double3" 6.0256602363664271e-15 1.0948686769686308e-16 2.1562700915420017e-14 ;
+	setAttr ".lr" -type "double3" 3.5656999749219883e-15 1.3572489081372265e-14 -7.1280998137609165e-15 ;
 	setAttr ".rst" -type "double3" 0.48163460124035851 -1.7763568394002505e-15 0 ;
 	setAttr ".rsrr" -type "double3" 2.7891973671428101e-14 -8.1431828477802419e-15 -1.7067915570290239e-14 ;
 	setAttr -k on ".w0";
@@ -21332,7 +21364,7 @@ createNode parentConstraint -n "L_Finger_04_02_JNT_parentConstraint1" -p "L_Fing
 	setAttr ".tg[0].tot" -type "double3" -2.1316282072803006e-14 0 -8.8817841970012523e-15 ;
 	setAttr ".tg[0].tor" -type "double3" -1.490885006936024e-16 4.9696166897867451e-15 
 		1.2928768419523328e-14 ;
-	setAttr ".lr" -type "double3" -2.1667528767470207e-14 -8.8521297286826186e-16 1.1666951681882163e-14 ;
+	setAttr ".lr" -type "double3" -2.5779886578268741e-14 1.63422738833206e-14 -3.526098341925255e-15 ;
 	setAttr ".rst" -type "double3" 0.6712060344678239 -2.6645352591003757e-15 -2.2204460492503131e-16 ;
 	setAttr ".rsrr" -type "double3" 1.428764798313695e-16 -4.9936882706279006e-15 -1.2712512443256827e-14 ;
 	setAttr -k on ".w0";
@@ -21374,7 +21406,7 @@ createNode parentConstraint -n "L_Finger_04_01_JNT_parentConstraint1" -p "L_Fing
 		-6.2172489379008766e-15 ;
 	setAttr ".tg[0].tor" -type "double3" 2.0723301596410728e-14 5.4852144213521201e-15 
 		8.7465253740246703e-15 ;
-	setAttr ".lr" -type "double3" -3.8141808094113269e-14 6.7586786981099735e-15 -2.2496266571800565e-30 ;
+	setAttr ".lr" -type "double3" -3.7706966633756924e-14 1.0038625713369227e-14 3.1805546814635136e-15 ;
 	setAttr ".rst" -type "double3" 1.3945922928410255 -0.36893236631157222 -0.075911107340252748 ;
 	setAttr ".rsrr" -type "double3" -2.0213915885707584e-14 -6.8580710319057093e-15 
 		-7.9513867036587903e-15 ;
@@ -21401,9 +21433,9 @@ createNode joint -n "L_Finger_05_01_JNT" -p "L_Hand_JNT";
 	rename -uid "606BE8F3-4AE3-B566-0087-90B238A281D0";
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
-	setAttr ".dla" yes;
 	setAttr ".jot" -type "string" "xzy";
 	setAttr ".jo" -type "double3" 90.588892050424619 -3.3554108633668185 -16.720090717312612 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.25;
 createNode joint -n "L_Finger_05_02_JNT" -p "L_Finger_05_01_JNT";
 	rename -uid "75D38750-44B5-39E9-D269-66AC160B1160";
@@ -21411,6 +21443,7 @@ createNode joint -n "L_Finger_05_02_JNT" -p "L_Finger_05_01_JNT";
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "xzy";
 	setAttr ".jo" -type "double3" 0.87631672173303521 6.7904338108022735 4.2143105002419015 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.25;
 createNode joint -n "L_Finger_05_03_JNT" -p "L_Finger_05_02_JNT";
 	rename -uid "9303F28F-4D30-0F88-7FF5-ADAED42BD3E4";
@@ -21418,6 +21451,7 @@ createNode joint -n "L_Finger_05_03_JNT" -p "L_Finger_05_02_JNT";
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "xzy";
 	setAttr ".jo" -type "double3" 1.1637759675240931 -1.1803305072565766 13.023872512507282 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.25;
 createNode joint -n "L_Finger_05_04_JNT" -p "L_Finger_05_03_JNT";
 	rename -uid "DD6C524C-4ED8-D06B-EBD7-8388B1FDDB4F";
@@ -21426,6 +21460,7 @@ createNode joint -n "L_Finger_05_04_JNT" -p "L_Finger_05_03_JNT";
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "none";
 	setAttr ".jo" -type "double3" 93.925309798976613 0 0 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.25;
 createNode parentConstraint -n "L_Finger_05_03_JNT_parentConstraint1" -p "L_Finger_05_03_JNT";
 	rename -uid "D86A1110-4357-FB60-761B-16B464FC5239";
@@ -21447,7 +21482,7 @@ createNode parentConstraint -n "L_Finger_05_03_JNT_parentConstraint1" -p "L_Fing
 		-1.7763568394002505e-15 ;
 	setAttr ".tg[0].tor" -type "double3" 5.9635400277440939e-16 1.1927080055488187e-14 
 		1.4098181346838773e-14 ;
-	setAttr ".lr" -type "double3" -2.0002707176391648e-14 -4.4726550208080694e-15 8.2045265537948058e-15 ;
+	setAttr ".lr" -type "double3" -1.8586366419802426e-14 1.91578723391279e-14 -4.7754910378419531e-15 ;
 	setAttr ".rst" -type "double3" 0.28676158368894455 -8.8817841970012523e-16 8.8817841970012523e-16 ;
 	setAttr ".rsrr" -type "double3" -6.7089825312120926e-16 -1.1976776222386055e-14 
 		-1.2596425303393838e-14 ;
@@ -21489,7 +21524,7 @@ createNode parentConstraint -n "L_Finger_05_02_JNT_parentConstraint1" -p "L_Fing
 	setAttr ".tg[0].tot" -type "double3" -2.8421709430404007e-14 2.4868995751603507e-14 
 		-7.1054273576010019e-15 ;
 	setAttr ".tg[0].tor" -type "double3" 0 6.3611093629270335e-15 8.361380080566198e-15 ;
-	setAttr ".lr" -type "double3" -2.0474820761921391e-14 -1.1989200264110522e-14 1.2734642767578554e-15 ;
+	setAttr ".lr" -type "double3" -2.3208109941304094e-14 1.9148554307834548e-14 -3.1122224519789521e-15 ;
 	setAttr ".rst" -type "double3" 0.43393162463124213 0 0 ;
 	setAttr ".rsrr" -type "double3" 4.9696166897867936e-17 -6.4045935089626672e-15 -8.7216772905757382e-15 ;
 	setAttr -k on ".w0";
@@ -21531,7 +21566,7 @@ createNode parentConstraint -n "L_Finger_05_01_JNT_parentConstraint1" -p "L_Fing
 		-1.7763568394002505e-15 ;
 	setAttr ".tg[0].tor" -type "double3" -4.7807712555748502e-14 8.2992598719438644e-15 
 		1.3119788061037007e-14 ;
-	setAttr ".lr" -type "double3" 2.5245652784116658e-14 4.7708320221952759e-15 -7.9513867036587888e-15 ;
+	setAttr ".lr" -type "double3" 1.9480897423964037e-14 1.4312496066585824e-14 -3.1805546814635136e-15 ;
 	setAttr ".rst" -type "double3" 1.4032518992351637 -0.65969589062526779 -0.074842578631769463 ;
 	setAttr ".rsrr" -type "double3" 3.6775163504421911e-14 -5.5659706925611512e-15 -1.113194138512231e-14 ;
 	setAttr -k on ".w0";
@@ -21592,6 +21627,68 @@ createNode scaleConstraint -n "L_Hand_JNT_scaleConstraint1" -p "L_Hand_JNT";
 	setAttr ".erp" yes;
 	setAttr ".o" -type "double3" 0.99999999999999956 0.99999999999999978 1.0000000000000002 ;
 	setAttr -k on ".w0";
+createNode joint -n "L_Forearm_Twist_01_JNT" -p "L_Arm_02_RK_JNT";
+	rename -uid "DEAB2A38-49EC-6A36-6490-3C9F4B4B8264";
+	setAttr ".ove" yes;
+	setAttr ".ovc" 16;
+	setAttr ".s" -type "double3" 1.0000000000000002 1 0.99999999999999967 ;
+	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
+	setAttr ".mxrl" -type "double3" 360 360 360 ;
+	setAttr ".jot" -type "string" "xzy";
+	setAttr ".jo" -type "double3" 0.0018230494057140043 -0.0017066862207401022 -0.17793495604230861 ;
+	setAttr ".ssc" no;
+	setAttr ".radi" 0.25;
+createNode parentConstraint -n "L_Forearm_Twist_01_JNT_parentConstraint1" -p "L_Forearm_Twist_01_JNT";
+	rename -uid "0B582BB4-43C5-1F9E-4796-D1B0E47EB8DD";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "L_Forearm_Twist_Mid_LocW0" -dv 1 
+		-min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr ".lr" -type "double3" -0.00086706725563933816 0.00083829629514279474 0.087179296542630139 ;
+	setAttr ".rst" -type "double3" 2.4135061278191632 0.0038233445793062343 -3.2508573819534092e-05 ;
+	setAttr ".rsrr" -type "double3" -0.00086706725565186178 0.00083829629514176984 0.087179296542628557 ;
+	setAttr -k on ".w0";
+createNode joint -n "L_Forearm_Twist_02_JNT" -p "L_Arm_02_RK_JNT";
+	rename -uid "FA8707BC-4826-247D-6CD9-DFBE1F2E7AE0";
+	setAttr ".ove" yes;
+	setAttr ".ovc" 16;
+	setAttr ".s" -type "double3" 1.0000000000000002 1 0.99999999999999967 ;
+	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
+	setAttr ".mxrl" -type "double3" 360 360 360 ;
+	setAttr ".jot" -type "string" "xzy";
+	setAttr ".jo" -type "double3" 0.0018230494057140043 -0.0017066862207401022 -0.17793495604230861 ;
+	setAttr ".ssc" no;
+	setAttr ".radi" 0.25;
+createNode parentConstraint -n "L_Forearm_Twist_02_JNT_parentConstraint1" -p "L_Forearm_Twist_02_JNT";
+	rename -uid "B2799AB0-4BF8-943E-9D02-11B731F7722B";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "L_Forearm_Twist_Aim_LocW0" -dv 1 
+		-min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr ".lr" -type "double3" -0.00086706725563933816 0.00083829629514279474 0.087179296542630139 ;
+	setAttr ".rst" -type "double3" 4.8270001201290338 4.0404597680121501e-07 4.1877853291794054e-06 ;
+	setAttr ".rsrr" -type "double3" -0.00086706725565186178 0.00083829629514176984 0.087179296542628557 ;
+	setAttr -k on ".w0";
 createNode parentConstraint -n "L_Arm_02_RK_JNT_parentConstraint1" -p "L_Arm_02_RK_JNT";
 	rename -uid "287FBD5B-4E62-EF92-50C3-CCB990BC2841";
 	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "L_Arm_02_FK_JNTW0" -dv 1 -min 0 -at "double";
@@ -21615,7 +21712,7 @@ createNode parentConstraint -n "L_Arm_02_RK_JNT_parentConstraint1" -p "L_Arm_02_
 	setAttr ".tg[1].tot" -type "double3" 0.00024083238352101688 0.012829411589938888 
 		0.046477319604658618 ;
 	setAttr ".tg[1].tor" -type "double3" -9.9211984994767146 0.55173559242976 -0.152303751629425 ;
-	setAttr ".lr" -type "double3" -0.0018177404230851223 0.001712339553369179 0.17793490172799403 ;
+	setAttr ".lr" -type "double3" -0.0018177404230850978 0.0017123395533687816 0.17793490172799245 ;
 	setAttr ".rst" -type "double3" 5.0235513752319356 -1.7763568394002505e-15 6.6613381477509392e-16 ;
 	setAttr ".rsrr" -type "double3" 1.9083328088781101e-14 -1.1927080055488188e-15 -1.9862578341225716e-31 ;
 	setAttr -k on ".w0";
@@ -21640,6 +21737,80 @@ createNode scaleConstraint -n "L_Arm_02_RK_JNT_scaleConstraint1" -p "L_Arm_02_RK
 	setAttr ".o" -type "double3" 0.99999999999999956 0.99999999999999978 0.99999999999999978 ;
 	setAttr -k on ".w0";
 	setAttr -k on ".w1";
+createNode joint -n "L_Upper_Twist_01_JNT" -p "L_Arm_01_RK_JNT";
+	rename -uid "5AAE8CE5-4447-85BA-3782-C786BCBDCF1B";
+	setAttr ".ove" yes;
+	setAttr ".ovc" 16;
+	setAttr ".s" -type "double3" 0.99999999999999989 1 1.0000000000000002 ;
+	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
+	setAttr ".mxrl" -type "double3" 360 360 360 ;
+	setAttr ".jot" -type "string" "xzy";
+	setAttr ".jo" -type "double3" 0.00083322307471007473 0.087181567995302578 -0.00060379924168938641 ;
+	setAttr ".ssc" no;
+	setAttr ".radi" 0.25;
+createNode joint -n "L_Upper_Twist_01_Corrective_JNT" -p "L_Upper_Twist_01_JNT";
+	rename -uid "B81C0D8B-4940-BDE7-FD10-35BD256F60C7";
+	setAttr ".ove" yes;
+	setAttr ".ovc" 16;
+	setAttr ".t" -type "double3" 4.4408920985006262e-16 8.8817841970012523e-16 0 ;
+	setAttr ".s" -type "double3" 0.99999999999999989 1 1.0000000000000002 ;
+	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
+	setAttr ".mxrl" -type "double3" 360 360 360 ;
+	setAttr ".jot" -type "string" "xzy";
+	setAttr ".jo" -type "double3" 0.00083322307471003776 0.087181567995302162 -0.00060379924168938674 ;
+	setAttr ".ssc" no;
+	setAttr ".radi" 0.25;
+createNode parentConstraint -n "L_Upper_Twist_01_JNT_parentConstraint1" -p "L_Upper_Twist_01_JNT";
+	rename -uid "2EF48129-4A99-8DCB-3636-5B995CD5EF3E";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "L_Upper_Arm_Twist_Aim_LocW0" -dv 
+		1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr ".lr" -type "double3" -0.0008341427841390412 -0.087181559200490602 0.00060506777832458527 ;
+	setAttr ".rst" -type "double3" 0 8.8817841970012523e-16 0 ;
+	setAttr ".rsrr" -type "double3" -0.0008341427841390412 -0.087181559200490602 0.00060506777832458527 ;
+	setAttr -k on ".w0";
+createNode joint -n "L_Upper_Twist_02_JNT" -p "L_Arm_01_RK_JNT";
+	rename -uid "1D49EB25-4298-C30D-5E9D-818A0F7B3298";
+	setAttr ".ove" yes;
+	setAttr ".ovc" 16;
+	setAttr ".s" -type "double3" 0.99999999999999989 1 1.0000000000000002 ;
+	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
+	setAttr ".mxrl" -type "double3" 360 360 360 ;
+	setAttr ".jot" -type "string" "xzy";
+	setAttr ".jo" -type "double3" 0.00083322307471007538 0.08718156799530262 -0.00060379924168938641 ;
+	setAttr ".ssc" no;
+	setAttr ".radi" 0.25;
+createNode parentConstraint -n "L_Upper_Twist_02_JNT_parentConstraint1" -p "L_Upper_Twist_02_JNT";
+	rename -uid "EBB98D36-45CD-AE01-B9E4-E28B8EE37291";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "L_Upper_Arm_Twist_Mid_LocW0" -dv 
+		1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr ".lr" -type "double3" -0.00083414278413904174 -0.087181559200490644 0.00060506777832458527 ;
+	setAttr ".rst" -type "double3" 2.5119935969057208 -2.0818072048456315e-06 5.4414308370276387e-07 ;
+	setAttr ".rsrr" -type "double3" -0.00083414278413904174 -0.087181559200490644 0.00060506777832458527 ;
+	setAttr -k on ".w0";
 createNode parentConstraint -n "L_Arm_01_RK_JNT_parentConstraint1" -p "L_Arm_01_RK_JNT";
 	rename -uid "B2A46D64-42CB-00D2-BE78-08A2EB4EFFC5";
 	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "L_Arm_01_FK_JNTW0" -dv 1 -min 0 -at "double";
@@ -21663,7 +21834,7 @@ createNode parentConstraint -n "L_Arm_01_RK_JNT_parentConstraint1" -p "L_Arm_01_
 	setAttr ".tg[1].tot" -type "double3" 1.3322676295501878e-15 -5.3290705182007514e-15 
 		1.7312540290248535e-15 ;
 	setAttr ".tg[1].tor" -type "double3" -9.9210604884785187 0.14492418692051384 0.53048851155287957 ;
-	setAttr ".lr" -type "double3" -0.00083414278413562477 -0.087181559200491004 0.00060506777831547418 ;
+	setAttr ".lr" -type "double3" -0.000834142784138821 -0.087181559200487313 0.0006050677783360197 ;
 	setAttr ".rst" -type "double3" 1.0371095001674915 -3.5527136788005009e-15 0 ;
 	setAttr ".rsrr" -type "double3" -4.969616689786741e-16 -2.3854160110976364e-15 -9.5540880861150132e-15 ;
 	setAttr -k on ".w0";
@@ -21707,7 +21878,7 @@ createNode parentConstraint -n "L_Clav_JNT_parentConstraint1" -p "L_Clav_JNT";
 		-6.6613381477509392e-16 ;
 	setAttr ".tg[0].tor" -type "double3" -1.5047999336674265e-13 -7.1562480332929135e-15 
 		3.3395824155366921e-14 ;
-	setAttr ".lr" -type "double3" 6.0430538947806815e-14 1.9083328088781094e-14 1.2722218725854078e-14 ;
+	setAttr ".lr" -type "double3" 8.269442171805143e-14 1.9083328088781091e-14 6.3611093629270462e-15 ;
 	setAttr ".rst" -type "double3" 1.2203873387462796 -0.010225720651865444 1.8721266112622723 ;
 	setAttr ".rsrr" -type "double3" 1.5584717939171232e-13 4.3256281720891553e-29 -3.1805546814635168e-14 ;
 	setAttr -k on ".w0";
@@ -21732,9 +21903,9 @@ createNode joint -n "R_Clav_JNT" -p "Spine_03_JNT";
 	rename -uid "3BEE87EB-41F9-4B58-5E96-F894347B8430";
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
-	setAttr ".dla" yes;
 	setAttr ".jot" -type "string" "xzy";
 	setAttr ".jo" -type "double3" 117.79625803862164 -76.584231247520222 155.17824322822784 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.5;
 createNode joint -n "R_Arm_01_FK_JNT" -p "R_Clav_JNT";
 	rename -uid "E2E5396C-4DDD-1B74-9358-38B3EE91E4A2";
@@ -21744,6 +21915,7 @@ createNode joint -n "R_Arm_01_FK_JNT" -p "R_Clav_JNT";
 	setAttr ".dla" yes;
 	setAttr ".jot" -type "string" "xzy";
 	setAttr ".jo" -type "double3" 1.5870082420495957 4.5113622781322302 14.502295488003515 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.5;
 createNode joint -n "R_Arm_02_FK_JNT" -p "R_Arm_01_FK_JNT";
 	rename -uid "2C57AF63-41D4-B835-2F6E-85AF4F73BEB6";
@@ -21752,11 +21924,13 @@ createNode joint -n "R_Arm_02_FK_JNT" -p "R_Arm_01_FK_JNT";
 	setAttr ".dla" yes;
 	setAttr ".jot" -type "string" "xzy";
 	setAttr ".jo" -type "double3" -89.912946767511997 6.3773708563586879 -1.1660685943944975 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.5;
 createNode joint -n "R_Arm_03_FK_JNT" -p "R_Arm_02_FK_JNT";
 	rename -uid "2C9E9D03-4079-D10B-4158-2C9AA716812E";
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.5;
 createNode parentConstraint -n "R_Arm_03_FK_JNT_parentConstraint1" -p "R_Arm_03_FK_JNT";
 	rename -uid "28DC2691-4E5C-14E9-B275-9696172110F2";
@@ -21816,7 +21990,7 @@ createNode parentConstraint -n "R_Arm_02_FK_JNT_parentConstraint1" -p "R_Arm_02_
 		7.2938768198582693e-06 ;
 	setAttr ".tg[0].tor" -type "double3" 2.4788448048656295e-13 -1.0871036508908506e-15 
 		1.4312496066585827e-14 ;
-	setAttr ".lr" -type "double3" -2.6579994865324405e-13 3.2998254820183893e-14 -3.8166656177562283e-14 ;
+	setAttr ".lr" -type "double3" -2.6565086015255046e-13 3.5383670831281533e-14 -3.975693351829405e-14 ;
 	setAttr ".rst" -type "double3" -5.0235476320221863 5.7553021362011236e-06 0 ;
 	setAttr ".rsrr" -type "double3" -2.2954659490124974e-13 1.192708005548787e-15 -1.5902773407317587e-14 ;
 	setAttr -k on ".w0";
@@ -21858,7 +22032,7 @@ createNode parentConstraint -n "R_Arm_01_FK_JNT_parentConstraint1" -p "R_Arm_01_
 		2.6111136786077793e-07 ;
 	setAttr ".tg[0].tor" -type "double3" 2.2820479839500735e-13 -5.5659706925611543e-15 
 		-2.0897238180553263e-14 ;
-	setAttr ".lr" -type "double3" -2.4728812648378837e-13 -1.8760303003944979e-14 -1.1088457239086632e-14 ;
+	setAttr ".lr" -type "double3" -2.4897779615831586e-13 -1.6946392912172827e-14 -1.4362192233483654e-14 ;
 	setAttr ".rst" -type "double3" -1.0371093820772415 -2.6645352591003757e-15 1.0908566474565617e-06 ;
 	setAttr ".rsrr" -type "double3" -2.2780722905982434e-13 3.950845268380504e-15 2.123889932797609e-14 ;
 	setAttr -k on ".w0";
@@ -21885,28 +22059,31 @@ createNode joint -n "R_Arm_01_IK_JNT" -p "R_Clav_JNT";
 	setAttr ".v" no;
 	setAttr ".ove" yes;
 	setAttr ".ovc" 13;
-	setAttr ".r" -type "double3" 9.9215262768557189 -0.13849823275788023 -0.54689198682773188 ;
+	setAttr ".r" -type "double3" 9.9215238296775432 -0.13846619456293691 -0.54689438342809671 ;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".dla" yes;
 	setAttr ".jot" -type "string" "xzy";
 	setAttr ".jo" -type "double3" 1.5870082420495968 4.5113622781322302 14.502295488003515 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.5;
 createNode joint -n "R_Arm_02_IK_JNT" -p "R_Arm_01_IK_JNT";
 	rename -uid "1E27AC24-4F26-0A2A-6B8A-DC83D4FA920A";
 	setAttr ".t" -type "double3" -5.0240001678466797 5.7553021370893021e-06 0 ;
-	setAttr ".r" -type "double3" 3.1559221649976879e-08 0.032323350306027669 0.17490022296057214 ;
+	setAttr ".r" -type "double3" 3.1547624778852087e-08 0.032311472645292626 0.17483595346217112 ;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".dla" yes;
 	setAttr ".jot" -type "string" "xzy";
 	setAttr ".jo" -type "double3" -89.912946767511997 6.3773708563586844 -1.1660685943944979 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.5;
 createNode joint -n "R_Arm_03_IK_JNT" -p "R_Arm_02_IK_JNT";
 	rename -uid "1C768CDB-4534-556B-F9AF-6F933EB0B9E4";
 	setAttr ".t" -type "double3" -4.8270001411437988 4.7128891627334912e-06 0 ;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.5;
 createNode orientConstraint -n "R_Arm_03_IK_JNT_orientConstraint1" -p "R_Arm_03_IK_JNT";
 	rename -uid "B2AD2EF7-4442-6D37-B6A8-1EB08FB7BEC6";
@@ -21923,7 +22100,7 @@ createNode orientConstraint -n "R_Arm_03_IK_JNT_orientConstraint1" -p "R_Arm_03_
 	setAttr -k off ".sy";
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
-	setAttr ".lr" -type "double3" -100.05283945196024 1.1409563910425153 -5.166220200931531 ;
+	setAttr ".lr" -type "double3" -100.05283764089774 1.1409602184652194 -5.1661869714506619 ;
 	setAttr ".o" -type "double3" 90.12042267771524 -4.7433532919283845 -1.4559577990441921 ;
 	setAttr ".rsrr" -type "double3" 4.9696166897867449e-17 1.3914926731402886e-15 6.0346375168654512e-34 ;
 	setAttr -k on ".w0";
@@ -21955,22 +22132,23 @@ createNode joint -n "R_Arm_01_RK_JNT" -p "R_Clav_JNT";
 	setAttr ".ovc" 14;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
-	setAttr ".dla" yes;
 	setAttr ".jot" -type "string" "xzy";
 	setAttr ".jo" -type "double3" 1.5870082420495968 4.5113622781322302 14.502295488003515 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.5;
 createNode joint -n "R_Arm_02_RK_JNT" -p "R_Arm_01_RK_JNT";
 	rename -uid "AD4153C5-4693-0721-C4FD-6C8FD682E024";
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
-	setAttr ".dla" yes;
 	setAttr ".jot" -type "string" "xzy";
 	setAttr ".jo" -type "double3" -89.912946767511997 6.3773708563586844 -1.1660685943944979 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.5;
 createNode joint -n "R_Arm_03_RK_JNT" -p "R_Arm_02_RK_JNT";
 	rename -uid "30FEBFA2-4B1E-E274-65FA-73B84DED47B0";
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.5;
 createNode joint -n "R_Hand_JNT" -p "R_Arm_03_RK_JNT";
 	rename -uid "22009753-4E6C-33B3-61B9-559772A24C64";
@@ -21978,16 +22156,16 @@ createNode joint -n "R_Hand_JNT" -p "R_Arm_03_RK_JNT";
 	setAttr ".ovc" 6;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
-	setAttr ".dla" yes;
 	setAttr ".jo" -type "double3" 9.6659044616352254e-15 3.5105682897696683e-14 -2.7034714792439897e-14 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.75;
 createNode joint -n "R_Finger_01_01_JNT" -p "R_Hand_JNT";
 	rename -uid "9A21F3B8-4004-99A2-A106-E386FE0C22A3";
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
-	setAttr ".dla" yes;
 	setAttr ".jot" -type "string" "xzy";
 	setAttr ".jo" -type "double3" -179.05278279150946 -9.6172658989175712 39.899545102756669 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.5;
 createNode joint -n "R_Finger_01_02_JNT" -p "R_Finger_01_01_JNT";
 	rename -uid "97109884-4822-60C7-9749-8DAEE4202AD5";
@@ -21995,6 +22173,7 @@ createNode joint -n "R_Finger_01_02_JNT" -p "R_Finger_01_01_JNT";
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "xzy";
 	setAttr ".jo" -type "double3" -2.7919664783861915 -1.3711959519143919 14.97710402459118 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.5;
 createNode joint -n "R_Finger_01_03_JNT" -p "R_Finger_01_02_JNT";
 	rename -uid "FD9B5D5D-44A9-BAB1-9AAA-33BBFC44FC90";
@@ -22002,6 +22181,7 @@ createNode joint -n "R_Finger_01_03_JNT" -p "R_Finger_01_02_JNT";
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "xzy";
 	setAttr ".jo" -type "double3" -2.9377890011179044 -6.7263565310645683 19.134945043243356 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.5;
 createNode joint -n "R_Finger_01_04_JNT" -p "R_Finger_01_03_JNT";
 	rename -uid "2668EB3B-4906-F212-BED2-4494289CE1CC";
@@ -22010,6 +22190,7 @@ createNode joint -n "R_Finger_01_04_JNT" -p "R_Finger_01_03_JNT";
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "none";
 	setAttr ".jo" -type "double3" 111.59135454573425 1.4260179459355595e-14 3.1654430057696656e-14 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.5;
 createNode parentConstraint -n "R_Finger_01_03_JNT_parentConstraint1" -p "R_Finger_01_03_JNT";
 	rename -uid "ABBCED43-4239-6748-6542-43AF3FC003FF";
@@ -22030,7 +22211,7 @@ createNode parentConstraint -n "R_Finger_01_03_JNT_parentConstraint1" -p "R_Fing
 	setAttr ".tg[0].tot" -type "double3" -1.6054645454843808e-05 -2.9422417629376696e-05 
 		-4.8557282026351345e-06 ;
 	setAttr ".tg[0].tor" -type "double3" -6.0484763797267247 -7.0972931493592606 34.453070441931814 ;
-	setAttr ".lr" -type "double3" 2.3695132376903198e-13 3.9061187181723905e-14 -4.4863214667049762e-14 ;
+	setAttr ".lr" -type "double3" 2.1528379500156174e-13 3.8017567676868766e-14 -9.1515491342422855e-14 ;
 	setAttr ".rst" -type "double3" -0.41506661334303274 -1.7763568394002505e-15 -3.5527136788005009e-15 ;
 	setAttr ".rsrr" -type "double3" 1.9878466759146992e-16 2.3854160110976376e-15 6.4232295715493679e-15 ;
 	setAttr -k on ".w0";
@@ -22113,7 +22294,7 @@ createNode parentConstraint -n "R_Finger_01_01_JNT_parentConstraint1" -p "R_Fing
 		-5.029564745129278e-06 ;
 	setAttr ".tg[0].tor" -type "double3" 2.04350638284031e-13 1.5584717939171232e-13 
 		6.212020862233431e-15 ;
-	setAttr ".lr" -type "double3" -2.6637145457256954e-14 1.5902773407317584e-15 -3.6966465246170084e-31 ;
+	setAttr ".lr" -type "double3" -2.2661452105427561e-14 -3.1805546814635211e-15 -1.9083328088781101e-14 ;
 	setAttr ".rst" -type "double3" -0.32418773961149405 -0.28337762361868735 0.0026797794337944936 ;
 	setAttr ".rsrr" -type "double3" -2.0395306894884801e-13 -1.5743745673244406e-13 
 		6.3611093629273136e-15 ;
@@ -22140,9 +22321,9 @@ createNode joint -n "R_Finger_02_01_JNT" -p "R_Hand_JNT";
 	rename -uid "993B931A-47D0-6D0B-3A38-C7A4B8CE852E";
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
-	setAttr ".dla" yes;
 	setAttr ".jot" -type "string" "xzy";
 	setAttr ".jo" -type "double3" 89.847846925810003 -0.14108718082260599 7.0824449589375291 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.25;
 createNode joint -n "R_Finger_02_02_JNT" -p "R_Finger_02_01_JNT";
 	rename -uid "C347C39E-4C9F-C098-534A-1697F2EA4BB9";
@@ -22150,6 +22331,7 @@ createNode joint -n "R_Finger_02_02_JNT" -p "R_Finger_02_01_JNT";
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "xzy";
 	setAttr ".jo" -type "double3" -0.8470852943632855 -4.1807361039913058 4.1004212513442786 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.25;
 createNode joint -n "R_Finger_02_03_JNT" -p "R_Finger_02_02_JNT";
 	rename -uid "33ABE029-486B-E7D2-4CCB-F2BAD7267944";
@@ -22157,6 +22339,7 @@ createNode joint -n "R_Finger_02_03_JNT" -p "R_Finger_02_02_JNT";
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "xzy";
 	setAttr ".jo" -type "double3" -0.30724741075420364 -2.7287575738683851 2.3109443178295206 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.25;
 createNode joint -n "R_Finger_02_04_JNT" -p "R_Finger_02_03_JNT";
 	rename -uid "86A17599-4C73-5CB6-7FCF-7F94BD8715D3";
@@ -22165,6 +22348,7 @@ createNode joint -n "R_Finger_02_04_JNT" -p "R_Finger_02_03_JNT";
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "none";
 	setAttr ".jo" -type "double3" 140.0204659661697 -7.7980040951807299e-14 1.3536690386187304e-13 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.256;
 createNode parentConstraint -n "R_Finger_02_03_JNT_parentConstraint1" -p "R_Finger_02_03_JNT";
 	rename -uid "0A3D37DB-495F-1658-C9F4-8A98FA446257";
@@ -22185,7 +22369,7 @@ createNode parentConstraint -n "R_Finger_02_03_JNT_parentConstraint1" -p "R_Fing
 	setAttr ".tg[0].tot" -type "double3" 1.8913631626205074e-05 9.0258586906699634e-06 
 		3.9570515475428891e-06 ;
 	setAttr ".tg[0].tor" -type "double3" -1.3271692249488973 -6.8715027171256882 6.4658516024856558 ;
-	setAttr ".lr" -type "double3" 2.3863478142269728e-13 1.1383528230042509e-15 1.2219821538620943e-14 ;
+	setAttr ".lr" -type "double3" 2.5057428551990992e-13 1.1103987291240694e-16 7.15935404372403e-15 ;
 	setAttr ".rst" -type "double3" -0.49553371747967745 -1.7763568394002505e-15 2.2204460492503131e-16 ;
 	setAttr ".rsrr" -type "double3" 1.6151254241806922e-16 -8.5415286855709717e-18 3.1774486710324002e-15 ;
 	setAttr -k on ".w0";
@@ -22268,7 +22452,7 @@ createNode parentConstraint -n "R_Finger_02_01_JNT_parentConstraint1" -p "R_Fing
 		-4.0715423657022853e-06 ;
 	setAttr ".tg[0].tor" -type "double3" 1.7270660401181381e-12 1.0984939735187112e-14 
 		2.7904397713152574e-14 ;
-	setAttr ".lr" -type "double3" -1.4882014139235387e-12 1.3517357396220034e-14 6.7586786981097976e-15 ;
+	setAttr ".lr" -type "double3" -1.4883008062573345e-12 1.9083328088781205e-14 7.9513867036585442e-15 ;
 	setAttr ".rst" -type "double3" -1.418861127052951 -0.31838971841267938 0.063077918855365844 ;
 	setAttr ".rsrr" -type "double3" -1.709622685536987e-12 -1.0336802714756845e-14 -2.7829853462805619e-14 ;
 	setAttr -k on ".w0";
@@ -22294,9 +22478,9 @@ createNode joint -n "R_Finger_03_01_JNT" -p "R_Hand_JNT";
 	rename -uid "5527FE4A-4C95-DC51-5199-9389E1276329";
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
-	setAttr ".dla" yes;
 	setAttr ".jot" -type "string" "xzy";
 	setAttr ".jo" -type "double3" 89.771434550716066 -2.6028011985779504 -2.3538373391948224 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.25;
 createNode joint -n "R_Finger_03_02_JNT" -p "R_Finger_03_01_JNT";
 	rename -uid "A6D008D4-4730-AE02-2D5E-E4A63326CB76";
@@ -22304,6 +22488,7 @@ createNode joint -n "R_Finger_03_02_JNT" -p "R_Finger_03_01_JNT";
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "xzy";
 	setAttr ".jo" -type "double3" -0.24428677915977362 -2.4907494188046035 5.8889991171574616 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.25;
 createNode joint -n "R_Finger_03_03_JNT" -p "R_Finger_03_02_JNT";
 	rename -uid "8C8490E2-4172-668D-BB59-2CBA339013FD";
@@ -22311,6 +22496,7 @@ createNode joint -n "R_Finger_03_03_JNT" -p "R_Finger_03_02_JNT";
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "xzy";
 	setAttr ".jo" -type "double3" 0.0097491531920760651 -1.3308589143765597 4.5931965622992328 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.25;
 createNode joint -n "R_Finger_03_04_JNT" -p "R_Finger_03_03_JNT";
 	rename -uid "BD0DF21A-4D3C-81B6-E6F6-848B19C67CEE";
@@ -22319,6 +22505,7 @@ createNode joint -n "R_Finger_03_04_JNT" -p "R_Finger_03_03_JNT";
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "none";
 	setAttr ".jo" -type "double3" 106.1147653112297 3.3570679565645783e-14 9.1167749224279541e-14 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.25;
 createNode parentConstraint -n "R_Finger_03_03_JNT_parentConstraint1" -p "R_Finger_03_03_JNT";
 	rename -uid "16F7181B-4684-E0AC-C2C5-089BD31CE16F";
@@ -22340,7 +22527,7 @@ createNode parentConstraint -n "R_Finger_03_03_JNT_parentConstraint1" -p "R_Fing
 		6.8143706037915308e-06 ;
 	setAttr ".tg[0].tor" -type "double3" 1.0045261704655306e-11 -1.3934805198162033e-13 
 		179.99999999999991 ;
-	setAttr ".lr" -type "double3" -9.8136325297599918e-12 1.0772653628502668e-13 -2.5197121371139691e-14 ;
+	setAttr ".lr" -type "double3" -9.8016557535376063e-12 1.0425479312564554e-13 -3.0107432674256991e-14 ;
 	setAttr ".rst" -type "double3" -0.48000348524355729 1.2404212490046973e-05 0 ;
 	setAttr ".rsrr" -type "double3" -1.0045309847816988e-11 1.3933562793989551e-13 -4.2184474795985757e-15 ;
 	setAttr -k on ".w0";
@@ -22382,7 +22569,7 @@ createNode parentConstraint -n "R_Finger_03_02_JNT_parentConstraint1" -p "R_Fing
 		8.3391707885738242e-06 ;
 	setAttr ".tg[0].tor" -type "double3" 1.3180914346321383e-12 -4.1347210859025709e-14 
 		179.99999999999997 ;
-	setAttr ".lr" -type "double3" -1.083028565205225e-12 3.0539071061347218e-14 -1.059809584227441e-14 ;
+	setAttr ".lr" -type "double3" -1.0717475353194091e-12 2.6370805062788496e-14 -2.0398335255055382e-14 ;
 	setAttr ".rst" -type "double3" -0.70407037658728022 -8.8817841970012523e-16 2.5041348634680105e-06 ;
 	setAttr ".rsrr" -type "double3" -1.3181162827155871e-12 4.2223882303208474e-14 5.6750693089536417e-15 ;
 	setAttr -k on ".w0";
@@ -22424,7 +22611,7 @@ createNode parentConstraint -n "R_Finger_03_01_JNT_parentConstraint1" -p "R_Fing
 		1.2784093491813309e-05 ;
 	setAttr ".tg[0].tor" -type "double3" 3.239693120071979e-13 -1.3425730088502007e-14 
 		179.99999999999997 ;
-	setAttr ".lr" -type "double3" -9.5147970541613902e-14 2.7183803293133484e-14 -1.3119788061037029e-14 ;
+	setAttr ".lr" -type "double3" -6.9790501381977043e-14 2.3630527359935963e-14 -1.431249606658584e-14 ;
 	setAttr ".rst" -type "double3" -1.4063104340766248 0.00039267664962447379 0.076324363818267571 ;
 	setAttr ".rsrr" -type "double3" -3.2460526764296906e-13 1.2970699560343379e-14 -8.7465253740247082e-15 ;
 	setAttr -k on ".w0";
@@ -22450,9 +22637,9 @@ createNode joint -n "R_Finger_04_01_JNT" -p "R_Hand_JNT";
 	rename -uid "74AFE063-45AD-DBEB-EF85-F692E0A8D4CF";
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
-	setAttr ".dla" yes;
 	setAttr ".jot" -type "string" "xzy";
 	setAttr ".jo" -type "double3" 90.295444645125215 -6.955615132060827 -8.1644423818226812 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.25;
 createNode joint -n "R_Finger_04_02_JNT" -p "R_Finger_04_01_JNT";
 	rename -uid "9D9F0692-463F-2AF7-94A1-ABB2005B0919";
@@ -22460,6 +22647,7 @@ createNode joint -n "R_Finger_04_02_JNT" -p "R_Finger_04_01_JNT";
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "xzy";
 	setAttr ".jo" -type "double3" 0.21821124187621738 1.3965610543699518 3.6684053777911343 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.25;
 createNode joint -n "R_Finger_04_03_JNT" -p "R_Finger_04_02_JNT";
 	rename -uid "72C59992-4561-C87B-3FDA-49AA7FE61BBA";
@@ -22467,6 +22655,7 @@ createNode joint -n "R_Finger_04_03_JNT" -p "R_Finger_04_02_JNT";
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "xzy";
 	setAttr ".jo" -type "double3" 0.19597859401135573 1.7064246261161871 5.6051363469787123 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.25;
 createNode joint -n "R_Finger_04_04_JNT" -p "R_Finger_04_03_JNT";
 	rename -uid "6A0EF57B-4428-0515-83F6-A1AC506AD4E0";
@@ -22475,6 +22664,7 @@ createNode joint -n "R_Finger_04_04_JNT" -p "R_Finger_04_03_JNT";
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "none";
 	setAttr ".jo" -type "double3" -107.07497073519463 1.3995360704807076e-14 -4.0325838334704766e-14 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.25;
 createNode parentConstraint -n "R_Finger_04_03_JNT_parentConstraint1" -p "R_Finger_04_03_JNT";
 	rename -uid "16D34C88-45EC-1A43-B7A0-AC8E18023C4D";
@@ -22495,7 +22685,7 @@ createNode parentConstraint -n "R_Finger_04_03_JNT_parentConstraint1" -p "R_Fing
 	setAttr ".tg[0].tot" -type "double3" -6.9822166484101444e-06 8.6821434663875152e-06 
 		2.3175274577180716e-06 ;
 	setAttr ".tg[0].tor" -type "double3" 0.54998497152071057 3.0749614421667739 9.2856500802269988 ;
-	setAttr ".lr" -type "double3" 2.2939750640055615e-13 -4.4702478627239528e-14 -1.0027754676860406e-14 ;
+	setAttr ".lr" -type "double3" 2.4081520074534121e-13 -5.4829625637895555e-14 -2.4155637248446758e-14 ;
 	setAttr ".rst" -type "double3" -0.48164868529175919 1.7763568394002505e-15 1.0586153147418287e-06 ;
 	setAttr ".rsrr" -type "double3" 6.2120208622334312e-17 -6.0023651581330524e-16 -7.9358566515032083e-16 ;
 	setAttr -k on ".w0";
@@ -22578,7 +22768,7 @@ createNode parentConstraint -n "R_Finger_04_01_JNT_parentConstraint1" -p "R_Fing
 		9.1597530871290189e-07 ;
 	setAttr ".tg[0].tor" -type "double3" -5.5237289506979671e-13 -1.1156789468571242e-14 
 		-4.3732626870123355e-14 ;
-	setAttr ".lr" -type "double3" 8.038851957399037e-13 7.5538173684757273e-15 1.7493050748049391e-14 ;
+	setAttr ".lr" -type "double3" 8.0285400027677294e-13 -2.9817700138728265e-16 1.1131941385122304e-14 ;
 	setAttr ".rst" -type "double3" -1.3945921479750627 0.36892779433047296 0.075907505562801347 ;
 	setAttr ".rsrr" -type "double3" 5.5570253825195362e-13 1.0933156717530621e-14 4.4527765540489273e-14 ;
 	setAttr -k on ".w0";
@@ -22604,9 +22794,9 @@ createNode joint -n "R_Finger_05_01_JNT" -p "R_Hand_JNT";
 	rename -uid "130EBCC9-4230-178D-B3F4-C4913EC71A96";
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
-	setAttr ".dla" yes;
 	setAttr ".jot" -type "string" "xzy";
 	setAttr ".jo" -type "double3" 90.588892050424619 -3.3554108633668265 -16.720090717312608 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.25;
 createNode joint -n "R_Finger_05_02_JNT" -p "R_Finger_05_01_JNT";
 	rename -uid "FB88A788-4094-920D-D653-94BD337883DF";
@@ -22614,6 +22804,7 @@ createNode joint -n "R_Finger_05_02_JNT" -p "R_Finger_05_01_JNT";
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "xzy";
 	setAttr ".jo" -type "double3" 0.87631672173477793 6.7904338108022388 4.2143105002418606 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.25;
 createNode joint -n "R_Finger_05_03_JNT" -p "R_Finger_05_02_JNT";
 	rename -uid "75688ED2-4612-C1F2-D791-21A8AAC09D9B";
@@ -22621,6 +22812,7 @@ createNode joint -n "R_Finger_05_03_JNT" -p "R_Finger_05_02_JNT";
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "xzy";
 	setAttr ".jo" -type "double3" 1.163775967522179 -1.1803305072561407 13.023872512507298 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.25;
 createNode joint -n "R_Finger_05_04_JNT" -p "R_Finger_05_03_JNT";
 	rename -uid "86D3EF2B-4BD1-9215-0479-3993732CC4FE";
@@ -22629,6 +22821,7 @@ createNode joint -n "R_Finger_05_04_JNT" -p "R_Finger_05_03_JNT";
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
 	setAttr ".jot" -type "string" "none";
 	setAttr ".jo" -type "double3" 93.925309798976841 2.7239299329883193e-14 3.7688110815337647e-14 ;
+	setAttr ".ssc" no;
 	setAttr ".radi" 0.25;
 createNode parentConstraint -n "R_Finger_05_03_JNT_parentConstraint1" -p "R_Finger_05_03_JNT";
 	rename -uid "ABD14C3B-478C-0107-AA0F-61BB28AC548A";
@@ -22649,7 +22842,7 @@ createNode parentConstraint -n "R_Finger_05_03_JNT_parentConstraint1" -p "R_Fing
 	setAttr ".tg[0].tot" -type "double3" -2.1731767073873698e-05 7.3141138310361953e-06 
 		4.5301804987296634e-06 ;
 	setAttr ".tg[0].tor" -type "double3" 3.5488675185015968 5.2382954601228917 17.270781676703066 ;
-	setAttr ".lr" -type "double3" 2.1816617268163805e-13 -6.5052282469308439e-14 -2.0676711439944097e-14 ;
+	setAttr ".lr" -type "double3" 2.2947205065090289e-13 -7.327699809090548e-14 -2.8662264258345191e-14 ;
 	setAttr ".rst" -type "double3" -0.28681038197081676 3.4525293743925545e-06 4.2231395100955638e-06 ;
 	setAttr ".rsrr" -type "double3" -8.1998675381481235e-16 2.8575295966273776e-15 1.1114858327751165e-14 ;
 	setAttr -k on ".w0";
@@ -22733,7 +22926,7 @@ createNode parentConstraint -n "R_Finger_05_01_JNT_parentConstraint1" -p "R_Fing
 		-7.9442727365375276e-06 ;
 	setAttr ".tg[0].tor" -type "double3" 2.3883977811115093e-13 -1.1181637552020177e-15 
 		-6.9972202992197375e-14 ;
-	setAttr ".lr" -type "double3" 1.7890620083232296e-15 2.5444437451708134e-14 6.3611093629270335e-15 ;
+	setAttr ".lr" -type "double3" 5.9635400277440959e-16 1.2722218725854067e-14 1.5902773407317584e-15 ;
 	setAttr ".rst" -type "double3" -1.4031998753497863 0.65968682443451121 0.074845125498329779 ;
 	setAttr ".rsrr" -type "double3" -2.4331243313195902e-13 6.3611093629271787e-15 6.8381925651465603e-14 ;
 	setAttr -k on ".w0";
@@ -22818,7 +23011,7 @@ createNode parentConstraint -n "R_Arm_03_RK_JNT_parentConstraint1" -p "R_Arm_03_
 		2.0892088326007752e-07 ;
 	setAttr ".tg[1].tor" -type "double3" -4.7708320221952761e-14 -3.3793393490549849e-14 
 		2.2512363604733983e-14 ;
-	setAttr ".lr" -type "double3" 0.00095283338389340116 -0.00087069374175382478 -0.090712114805266933 ;
+	setAttr ".lr" -type "double3" 0.00095465530111835887 -0.00087281301858072068 -0.090678769366442077 ;
 	setAttr ".rst" -type "double3" -4.8265831761493878 4.7128891629000247e-06 1.7763568394002505e-15 ;
 	setAttr ".rsrr" -type "double3" 2.3107455790770724e-14 1.7031031696420734e-14 -1.1265499833660325e-14 ;
 	setAttr -k on ".w0";
@@ -22843,6 +23036,68 @@ createNode scaleConstraint -n "R_Arm_03_RK_JNT_scaleConstraint1" -p "R_Arm_03_RK
 	setAttr ".o" -type "double3" 0.99999999999999978 0.99999999999999978 1 ;
 	setAttr -k on ".w0";
 	setAttr -k on ".w1";
+createNode joint -n "R_Forearm_Twist_01_JNT" -p "R_Arm_02_RK_JNT";
+	rename -uid "3BBCF5E0-422C-1951-4C9B-8B80AE30EBC4";
+	setAttr ".ove" yes;
+	setAttr ".ovc" 16;
+	setAttr ".s" -type "double3" 1.0000000000000009 1.0000000000000004 1.0000000000000002 ;
+	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
+	setAttr ".mxrl" -type "double3" 360 360 360 ;
+	setAttr ".jot" -type "string" "xzy";
+	setAttr ".jo" -type "double3" 0.0018220247221584847 -0.0017057188174102865 -0.1778445010562428 ;
+	setAttr ".ssc" no;
+	setAttr ".radi" 0.25;
+createNode parentConstraint -n "R_Forearm_Twist_01_JNT_parentConstraint1" -p "R_Forearm_Twist_01_JNT";
+	rename -uid "98A2A619-41F4-E07E-450C-10919D4CC6AA";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "R_Forearm_Twist_Mid_LocW0" -dv 1 
+		-min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr ".lr" -type "double3" -0.00086659526861433385 0.00083779394376160921 0.087132359669542206 ;
+	setAttr ".rst" -type "double3" -2.4135061730503207 -0.003816794476716831 3.2530749317416507e-05 ;
+	setAttr ".rsrr" -type "double3" -0.00086659526861960167 0.00083779394376265752 0.087132359669542206 ;
+	setAttr -k on ".w0";
+createNode joint -n "R_Forearm_Twist_02_JNT" -p "R_Arm_02_RK_JNT";
+	rename -uid "A04CC1D6-4B9F-3587-D07B-3D95252F25E7";
+	setAttr ".ove" yes;
+	setAttr ".ovc" 16;
+	setAttr ".s" -type "double3" 1.0000000000000009 1.0000000000000004 1.0000000000000002 ;
+	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
+	setAttr ".mxrl" -type "double3" 360 360 360 ;
+	setAttr ".jot" -type "string" "xzy";
+	setAttr ".jo" -type "double3" 0.001822024722158486 -0.0017057188174102865 -0.17784450105624272 ;
+	setAttr ".ssc" no;
+	setAttr ".radi" 0.25;
+createNode parentConstraint -n "R_Forearm_Twist_02_JNT_parentConstraint1" -p "R_Forearm_Twist_02_JNT";
+	rename -uid "D8DEE8AC-4301-F21A-4C5B-24AC2DE728DE";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "R_Forearm_Twist_Aim_LocW0" -dv 1 
+		-min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr ".lr" -type "double3" -0.00086659526861433505 0.00083779394376160921 0.087132359669542137 ;
+	setAttr ".rst" -type "double3" -4.8270001203216513 4.3128504127604161e-06 -4.1458910802205651e-06 ;
+	setAttr ".rsrr" -type "double3" -0.00086659526861960286 0.00083779394376265752 0.087132359669542137 ;
+	setAttr -k on ".w0";
 createNode parentConstraint -n "R_Arm_02_RK_JNT_parentConstraint1" -p "R_Arm_02_RK_JNT";
 	rename -uid "BF95B4F7-4EEF-47B0-AFC0-FDBE21330EFA";
 	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "R_Arm_02_FK_JNTW0" -dv 1 -min 0 -at "double";
@@ -22867,7 +23122,7 @@ createNode parentConstraint -n "R_Arm_02_RK_JNT_parentConstraint1" -p "R_Arm_02_
 	setAttr ".tg[1].tot" -type "double3" -0.00024077617228090986 -0.012828077490475209 
 		-0.046474699441199085 ;
 	setAttr ".tg[1].tor" -type "double3" -9.9207486417389923 0.55171605673950519 -0.15228920362605189 ;
-	setAttr ".lr" -type "double3" -0.0018167214505919905 0.0017113661043884393 0.17784444680422831 ;
+	setAttr ".lr" -type "double3" -0.0018160367262453972 0.001710736210973972 0.17777909560712052 ;
 	setAttr ".rst" -type "double3" -5.0235476320221881 5.7553021379774805e-06 0 ;
 	setAttr ".rsrr" -type "double3" -2.4848083448933712e-17 3.4483642953516834e-34 1.5902773407317576e-15 ;
 	setAttr -k on ".w0";
@@ -22892,6 +23147,80 @@ createNode scaleConstraint -n "R_Arm_02_RK_JNT_scaleConstraint1" -p "R_Arm_02_RK
 	setAttr ".o" -type "double3" 0.99999999999999978 1 0.99999999999999978 ;
 	setAttr -k on ".w0";
 	setAttr -k on ".w1";
+createNode joint -n "R_Upper_Twist_01_JNT" -p "R_Arm_01_RK_JNT";
+	rename -uid "A0073D7E-4D5C-7AAC-6C9F-6ABD38CF95C8";
+	setAttr ".ove" yes;
+	setAttr ".ovc" 16;
+	setAttr ".s" -type "double3" 0.99999999999999878 0.99999999999999978 0.99999999999999933 ;
+	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
+	setAttr ".mxrl" -type "double3" 360 360 360 ;
+	setAttr ".jot" -type "string" "xzy";
+	setAttr ".jo" -type "double3" 0.00083278588942586754 0.087134629589242799 -0.00060342476300113089 ;
+	setAttr ".ssc" no;
+	setAttr ".radi" 0.25;
+createNode joint -n "R_Upper_Twist_01_Corrective_JNT" -p "R_Upper_Twist_01_JNT";
+	rename -uid "A2A5F310-4635-6128-2FC6-AA98C8BF2033";
+	setAttr ".ove" yes;
+	setAttr ".ovc" 16;
+	setAttr ".t" -type "double3" 0 -8.8817841970012523e-16 0 ;
+	setAttr ".s" -type "double3" 0.99999999999999878 0.99999999999999978 0.99999999999999933 ;
+	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
+	setAttr ".mxrl" -type "double3" 360 360 360 ;
+	setAttr ".jot" -type "string" "xzy";
+	setAttr ".jo" -type "double3" 0.00083278588942584521 0.087134629589242382 -0.00060342476300073321 ;
+	setAttr ".ssc" no;
+	setAttr ".radi" 0.25;
+createNode parentConstraint -n "R_Upper_Twist_01_JNT_parentConstraint1" -p "R_Upper_Twist_01_JNT";
+	rename -uid "DEE7EFCE-4760-F003-DB67-0090503C70EB";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "R_Upper_Arm_Twist_Aim_LocW0" -dv 
+		1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr ".lr" -type "double3" -0.00083370453315709681 -0.087134620804504251 0.00060469195098238364 ;
+	setAttr ".rst" -type "double3" 8.8817841970012523e-16 -8.8817841970012523e-16 0 ;
+	setAttr ".rsrr" -type "double3" -0.00083370453315709681 -0.087134620804504251 0.00060469195098238364 ;
+	setAttr -k on ".w0";
+createNode joint -n "R_Upper_Twist_02_JNT" -p "R_Arm_01_RK_JNT";
+	rename -uid "BCCE234B-4929-C3F2-8824-4A9827CFA8C7";
+	setAttr ".ove" yes;
+	setAttr ".ovc" 16;
+	setAttr ".s" -type "double3" 0.99999999999999878 0.99999999999999978 0.99999999999999933 ;
+	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
+	setAttr ".mxrl" -type "double3" 360 360 360 ;
+	setAttr ".jot" -type "string" "xzy";
+	setAttr ".jo" -type "double3" 0.00083278588942586754 0.087134629589242799 -0.00060342476300113068 ;
+	setAttr ".ssc" no;
+	setAttr ".radi" 0.25;
+createNode parentConstraint -n "R_Upper_Twist_02_JNT_parentConstraint1" -p "R_Upper_Twist_02_JNT";
+	rename -uid "9565B382-4963-EEED-9ADD-4A895362C882";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "R_Upper_Arm_Twist_Mid_LocW0" -dv 
+		1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr ".lr" -type "double3" -0.00083370453315709681 -0.087134620804504251 0.00060469195098238342 ;
+	setAttr ".rst" -type "double3" -2.5119936007891726 4.9772640418055403e-06 -5.4568761331807991e-07 ;
+	setAttr ".rsrr" -type "double3" -0.00083370453315709681 -0.087134620804504251 0.00060469195098238342 ;
+	setAttr -k on ".w0";
 createNode parentConstraint -n "R_Arm_01_RK_JNT_parentConstraint1" -p "R_Arm_01_RK_JNT";
 	rename -uid "04EBE6A7-4496-E090-ED93-87B6651EFFD7";
 	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "R_Arm_01_FK_JNTW0" -dv 1 -min 0 -at "double";
@@ -22916,7 +23245,7 @@ createNode parentConstraint -n "R_Arm_01_RK_JNT_parentConstraint1" -p "R_Arm_01_
 	setAttr ".tg[1].tot" -type "double3" 4.0254975353093414e-08 2.0234319286771552e-07 
 		-5.3405659776462056e-08 ;
 	setAttr ".tg[1].tor" -type "double3" -9.9206110779393679 0.14492106506106836 0.53046030638320274 ;
-	setAttr ".lr" -type "double3" -0.00083370453600049236 -0.087134620788025544 0.00060469194804213988 ;
+	setAttr ".lr" -type "double3" -0.00083584545763314437 -0.08710256067189269 0.00060229268821017617 ;
 	setAttr ".rst" -type "double3" -1.0371093820772419 8.8817841970012523e-16 1.0908566476786064e-06 ;
 	setAttr ".rsrr" -type "double3" -3.6775163504421902e-15 -3.727212517340058e-16 -1.3666445896913542e-16 ;
 	setAttr -k on ".w0";
@@ -22960,7 +23289,7 @@ createNode parentConstraint -n "R_Clav_JNT_parentConstraint1" -p "R_Clav_JNT";
 		1.4611799992181318e-07 ;
 	setAttr ".tg[0].tor" -type "double3" 1.7990012417028018e-13 4.7708320221952755e-14 
 		-3.1805546814635176e-15 ;
-	setAttr ".lr" -type "double3" -1.7811106216195686e-13 -6.0430538947806866e-14 -3.81666561775621e-14 ;
+	setAttr ".lr" -type "double3" -1.1449996853268657e-13 -5.4069429584879807e-14 -3.1805546814635105e-14 ;
 	setAttr ".rst" -type "double3" 1.2203989361568617 -0.010224001003368954 -1.8721215041448476 ;
 	setAttr ".rsrr" -type "double3" -1.717499527990299e-13 -4.4527765540489254e-14 -1.2722218725854001e-14 ;
 	setAttr -k on ".w0";
@@ -23000,7 +23329,7 @@ createNode parentConstraint -n "Spine_03_JNT_parentConstraint1" -p "Spine_03_JNT
 		-3.6040066059544323e-16 ;
 	setAttr ".tg[0].tor" -type "double3" -7.807805001732469e-15 -1.4211211007683626e-16 
 		1.9811217267129297e-14 ;
-	setAttr ".lr" -type "double3" -2.5290357798510224e-14 -3.5233155395549845e-14 -3.180556261818319e-14 ;
+	setAttr ".lr" -type "double3" -2.5290345665656975e-14 -3.5233166252093935e-14 -3.4986117299641907e-14 ;
 	setAttr ".rst" -type "double3" 2.3202993655701971 -1.5543122344752192e-15 -2.7105054312137611e-20 ;
 	setAttr ".rsrr" -type "double3" 7.8078034851258112e-15 1.4210691868344609e-16 -1.2722214640552364e-14 ;
 	setAttr -k on ".w0";
@@ -23105,8 +23434,8 @@ createNode joint -n "Hip_JNT" -p "COG_JNT";
 	setAttr ".ovc" 6;
 	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
 	setAttr ".mxrl" -type "double3" 360 360 360 ;
-	setAttr ".dla" yes;
 	setAttr ".jo" -type "double3" 0 -89.999999999999986 0 ;
+	setAttr ".ssc" no;
 createNode parentConstraint -n "Hip_JNT_parentConstraint1" -p "Hip_JNT";
 	rename -uid "CEBD1B7A-4161-EB51-0946-2AB45AA0A49E";
 	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "Hip_CTRLW0" -dv 1 -min 0 -at "double";
@@ -23212,6 +23541,22 @@ createNode scaleConstraint -n "Transform_JNT_scaleConstraint1" -p "Transform_JNT
 	setAttr -k off ".sz";
 	setAttr ".erp" yes;
 	setAttr -k on ".w0";
+createNode scaleConstraint -n "Skeleton_scaleConstraint1" -p "Skeleton";
+	rename -uid "83F3CBDA-449B-4167-CB27-FDA4DFC22B41";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "Transform_CTRlW0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr -k on ".w0";
 createNode transform -n "Controls" -p "Monolith";
 	rename -uid "0C43FCCA-41E7-23FA-5AEB-7A876280F566";
 createNode transform -n "Transform_CTRL_grp" -p "Controls";
@@ -23221,12 +23566,18 @@ createNode transform -n "Transform_CTRl" -p "Transform_CTRL_grp";
 	rename -uid "B2F8829F-4BE1-ADE5-45F2-378214DC8C53";
 	addAttr -ci true -sn "LArmIKFK" -ln "LArmIKFK" -min 0 -max 1 -at "double";
 	addAttr -ci true -sn "RArmIKFK" -ln "RArmIKFK" -min 0 -max 1 -at "double";
+	addAttr -ci true -sn "MasterScale" -ln "MasterScale" -dv 1 -at "double";
+	setAttr -l on -k off ".v";
 	setAttr ".ove" yes;
 	setAttr ".ovc" 28;
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
 	setAttr ".rp" -type "double3" -4.4408920985006262e-16 1.1102230246251565e-16 0 ;
 	setAttr ".sp" -type "double3" -4.4408920985006262e-16 1.1102230246251565e-16 0 ;
 	setAttr -k on ".LArmIKFK";
 	setAttr -k on ".RArmIKFK";
+	setAttr -k on ".MasterScale";
 createNode nurbsCurve -n "Transform_CTRlShape" -p "Transform_CTRl";
 	rename -uid "25B45AE9-4ED6-45A0-CB53-F0820B64F543";
 	setAttr -k off ".v";
@@ -23632,7 +23983,7 @@ createNode transform -n "L_Arm_IK_CTRL" -p "L_Arm_IK_CTRL_grp";
 	setAttr ".ove" yes;
 	setAttr ".ovc" 13;
 	setAttr ".t" -type "double3" 0 -8.8817841970012523e-16 -2.8633824918566219e-17 ;
-	setAttr -k on ".Stretch" 1;
+	setAttr -k on ".Stretch";
 	setAttr -k on ".MaxStretch" 3;
 	setAttr -k on ".ArmLength";
 	setAttr -k on ".UpperArmLength";
@@ -23760,6 +24111,7 @@ createNode transform -n "R_Arm_IK_CTRL" -p "R_Arm_IK_CTRL_grp";
 	addAttr -ci true -sn "ArmLength" -ln "ArmLength" -min -9.9 -max 20 -at "double";
 	addAttr -ci true -sn "UpperArmLength" -ln "UpperArmLength" -min -9.9 -max 20 -at "double";
 	addAttr -ci true -sn "LowerArmLength" -ln "LowerArmLength" -min -9.9 -max 20 -at "double";
+	setAttr ".t" -type "double3" 1.7763568394002505e-15 0 2.2204460492503151e-16 ;
 	setAttr -k on ".Stretch";
 	setAttr -k on ".MaxStretch" 3;
 	setAttr -k on ".ArmLength";
@@ -23786,7 +24138,6 @@ createNode nurbsCurve -n "R_Arm_IK_CTRLShape" -p "R_Arm_IK_CTRL";
 		;
 createNode ikHandle -n "R_Arm_IK_Handle" -p "R_Arm_IK_CTRL";
 	rename -uid "1596AD05-4987-1618-A4D3-A4A18E02B013";
-	setAttr ".t" -type "double3" -3.3425541801079817e-07 -3.8490455622763875e-07 -1.0991004550930938e-08 ;
 	setAttr ".r" -type "double3" 0 180 0 ;
 	setAttr ".s" -type "double3" 1 1.0000000000000002 -1 ;
 	setAttr ".roc" yes;
@@ -24439,7 +24790,7 @@ createNode parentConstraint -n "L_Hand_CTRL_grp_parentConstraint1" -p "L_Hand_CT
 		1.0658141036401503e-14 ;
 	setAttr ".tg[0].tor" -type "double3" 2.5916551037237871e-14 -1.1583865902849793e-14 
 		1.669791207768347e-14 ;
-	setAttr ".lr" -type "double3" 90.120422677715197 -4.7433532919283872 -1.4559577990441757 ;
+	setAttr ".lr" -type "double3" 90.120422677715226 -4.7433532919283836 -1.455957799044177 ;
 	setAttr ".rst" -type "double3" 12.705687820911413 4.5187676548957763 0.98533579707145558 ;
 	setAttr ".rsrr" -type "double3" 90.120422677715197 -4.7433532919283543 -1.4559577990441503 ;
 	setAttr -k on ".w0";
@@ -24959,7 +25310,7 @@ createNode parentConstraint -n "R_Hand_CTRL_grp_parentConstraint1" -p "R_Hand_CT
 		-4.4408920985006262e-15 ;
 	setAttr ".tg[0].tor" -type "double3" -2.3675253910144052e-13 3.9447885480397845e-14 
 		-4.9298597562684508e-14 ;
-	setAttr ".lr" -type "double3" -89.879577322284774 4.7433532919283836 1.455957799044193 ;
+	setAttr ".lr" -type "double3" -89.879577322284746 4.7433532919283792 1.4559577990441921 ;
 	setAttr ".rst" -type "double3" -12.705698301505963 4.5187746324089817 0.98533147805127297 ;
 	setAttr ".rsrr" -type "double3" -89.879577322284803 4.7433532919284094 1.4559577990442274 ;
 	setAttr -k on ".w0";
@@ -24980,7 +25331,10 @@ createNode scaleConstraint -n "R_Hand_CTRL_grp_scaleConstraint1" -p "R_Hand_CTRL
 	setAttr ".erp" yes;
 	setAttr ".o" -type "double3" 0.99999999999999911 0.99999999999999967 1.0000000000000002 ;
 	setAttr -k on ".w0";
-createNode transform -n "Stretch_Locators" -p "Controls";
+createNode transform -n "Deformers" -p "Monolith";
+	rename -uid "484AB49B-4BC0-8963-F582-C8851B809669";
+	setAttr ".v" no;
+createNode transform -n "Stretch_Locators" -p "Deformers";
 	rename -uid "9E200783-4E4B-958F-A58C-7AA9A427BFF4";
 	setAttr ".v" no;
 createNode transform -n "R_Arm_IK_Dist_01_Loc" -p "Stretch_Locators";
@@ -25087,20 +25441,822 @@ createNode parentConstraint -n "L_Arm_IK_Dist_02_Loc_parentConstraint1" -p "L_Ar
 	setAttr ".rst" -type "double3" 12.705686569213869 5.4110164642333967 1.1861201524734497 ;
 	setAttr ".rsrr" -type "double3" -7.016709298534876e-15 360 -7.016709298534876e-15 ;
 	setAttr -k on ".w0";
+createNode transform -n "Limb_Twist_Loc_grp" -p "Deformers";
+	rename -uid "9FDFC155-44C9-EDE8-BFC7-10BEA960D09F";
+createNode transform -n "R_Forearm_Twist_Aim_Loc_grp" -p "Limb_Twist_Loc_grp";
+	rename -uid "FEB26330-4202-E036-064D-3E95419A2814";
+createNode transform -n "R_Forearm_Twist_Up_Loc" -p "R_Forearm_Twist_Aim_Loc_grp";
+	rename -uid "BC4AEEE8-471D-E958-DC6F-54BF9D6A99A3";
+createNode locator -n "R_Forearm_Twist_Up_LocShape" -p "R_Forearm_Twist_Up_Loc";
+	rename -uid "04C9EE11-497B-F305-A1D3-46A92A919855";
+	setAttr -k off ".v";
+createNode parentConstraint -n "R_Forearm_Twist_Up_Loc_parentConstraint1" -p "R_Forearm_Twist_Up_Loc";
+	rename -uid "D44E2FF1-4C66-F7BE-BD48-4FA4A58759CB";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "R_Hand_JNTW0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr ".tg[0].tot" -type "double3" -7.1054273576010019e-15 -3.0000000000000031 
+		-1.7763568394002505e-15 ;
+	setAttr ".tg[0].tor" -type "double3" 0 0 1.4033418597069752e-14 ;
+	setAttr ".lr" -type "double3" 1.8224268022665303e-06 -2.1187255925100454e-06 360.00003334545664 ;
+	setAttr ".rst" -type "double3" -1.7763568394002505e-15 -2.9999999999999978 0 ;
+	setAttr ".rsrr" -type "double3" 0 0 360 ;
+	setAttr -k on ".w0";
+createNode transform -n "R_Forearm_Twist_Target_Loc" -p "R_Forearm_Twist_Aim_Loc_grp";
+	rename -uid "A507D69F-4F29-82F7-3EF4-56A4C021D6A2";
+	setAttr ".t" -type "double3" 4.8269939447742125 2.2204460492503131e-16 4.0766001685454967e-17 ;
+createNode locator -n "R_Forearm_Twist_Target_LocShape" -p "R_Forearm_Twist_Target_Loc";
+	rename -uid "72C2A7A0-4769-DC16-5AFD-8DAB718236AC";
+	setAttr -k off ".v";
+createNode transform -n "R_Forearm_Twist_Aim_Loc" -p "R_Forearm_Twist_Aim_Loc_grp";
+	rename -uid "773CE0CA-4E2D-7626-ECC3-04AD2F959AC4";
+createNode locator -n "R_Forearm_Twist_Aim_LocShape" -p "R_Forearm_Twist_Aim_Loc";
+	rename -uid "6678781E-4FC4-1F62-8185-EC8371303905";
+	setAttr -k off ".v";
+createNode aimConstraint -n "R_Forearm_Twist_Aim_Loc_aimConstraint1" -p "R_Forearm_Twist_Aim_Loc";
+	rename -uid "96C22E2C-44C9-3C34-5A58-9EA25A85E315";
+	addAttr -dcb 0 -ci true -sn "w0" -ln "R_Forearm_Twist_Target_LocW0" -dv 1 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr ".u" -type "double3" 0 -1 0 ;
+	setAttr ".wut" 1;
+	setAttr -k on ".w0";
+createNode pointConstraint -n "R_Forearm_Twist_Aim_Loc_pointConstraint1" -p "R_Forearm_Twist_Aim_Loc";
+	rename -uid "A3C78878-469F-0F1A-BF77-93BE4B2AA5C1";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "R_Hand_JNTW0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr ".rst" -type "double3" 7.1054273576010019e-15 4.3576253716537394e-15 2.6645352591003757e-15 ;
+	setAttr -k on ".w0";
+createNode transform -n "R_Forearm_Twist_Mid_Loc" -p "R_Forearm_Twist_Aim_Loc_grp";
+	rename -uid "98979928-4CA7-4430-908F-31A729B1676F";
+createNode locator -n "R_Forearm_Twist_Mid_LocShape" -p "R_Forearm_Twist_Mid_Loc";
+	rename -uid "6DF8F1B8-4620-BC45-83B6-EFBA87DA1BE0";
+	setAttr -k off ".v";
+createNode pointConstraint -n "R_Forearm_Twist_Mid_Loc_pointConstraint1" -p "R_Forearm_Twist_Mid_Loc";
+	rename -uid "EDE08901-4626-D237-87BE-B0A4B9CC8688";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "R_Forearm_Twist_Aim_LocW0" -dv 1 
+		-min 0 -at "double";
+	addAttr -dcb 0 -ci true -k true -sn "w1" -ln "R_Forearm_Twist_Target_LocW1" -dv 
+		1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr -s 2 ".tg";
+	setAttr ".rst" -type "double3" 2.4134969723871116 2.0261570199409107e-15 1.7763568394002505e-15 ;
+	setAttr -k on ".w0";
+	setAttr -k on ".w1";
+createNode parentConstraint -n "R_Forearm_Twist_Aim_Loc_grp_parentConstraint1" -p
+		 "R_Forearm_Twist_Aim_Loc_grp";
+	rename -uid "97D2BCDA-4910-CE69-A769-1BA38201CBB2";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "R_Arm_02_RK_JNTW0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr ".tg[0].tot" -type "double3" -4.8270001203216575 4.3128504084860575e-06 
+		-4.1458910828851003e-06 ;
+	setAttr ".tg[0].tor" -type "double3" 0.0009528333810491698 -0.0008706937384497037 
+		-0.090712114787854778 ;
+	setAttr ".lr" -type "double3" -89.879579326331452 4.7433199509983819 1.4559556027177487 ;
+	setAttr ".rst" -type "double3" -12.705691655406342 5.411016571865864 1.186120157743185 ;
+	setAttr ".rsrr" -type "double3" -89.879577322284746 4.7433532919283827 1.4559577990441936 ;
+	setAttr -k on ".w0";
+createNode scaleConstraint -n "R_Forearm_Twist_Aim_Loc_grp_scaleConstraint1" -p "R_Forearm_Twist_Aim_Loc_grp";
+	rename -uid "BF957B81-4AB8-4393-D5AE-D397F52FCE1C";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "R_Arm_02_RK_JNTW0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr ".o" -type "double3" 1 0.99999999999999956 1 ;
+	setAttr -k on ".w0";
+createNode transform -n "R_Upper_Arm_Twist_Aim_grp" -p "Limb_Twist_Loc_grp";
+	rename -uid "3C63D14B-4B33-8A63-9679-229552315DD7";
+createNode transform -n "R_Upper_Arm_Twist_Aim_Loc_grp" -p "R_Upper_Arm_Twist_Aim_grp";
+	rename -uid "89C068B3-41CE-A440-74B0-73936D1BF791";
+createNode transform -n "R_Upper_Arm_Twist_Aim_Loc" -p "R_Upper_Arm_Twist_Aim_Loc_grp";
+	rename -uid "E891BE8B-4861-7764-3902-B283377298B2";
+createNode locator -n "R_Upper_Arm_Twist_Aim_LocShape" -p "R_Upper_Arm_Twist_Aim_Loc";
+	rename -uid "E52FA767-4BC4-AD9F-5130-B58F115F0F7C";
+	setAttr -k off ".v";
+createNode aimConstraint -n "R_Upper_Arm_Twist_Aim_Loc_aimConstraint1" -p "R_Upper_Arm_Twist_Aim_Loc";
+	rename -uid "08025A6D-4875-A5C7-8055-318DA40F6872";
+	addAttr -dcb 0 -ci true -sn "w0" -ln "R_Upper_Arm_Twist_Target_LocW0" -dv 1 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr ".a" -type "double3" -1 0 0 ;
+	setAttr ".u" -type "double3" 0 0 -1 ;
+	setAttr ".wut" 1;
+	setAttr -k on ".w0";
+createNode transform -n "R_Upper_Arm_Twist_Target_Loc" -p "R_Upper_Arm_Twist_Aim_Loc_grp";
+	rename -uid "E207FD85-44BE-48A2-BB67-53A2B90B865A";
+createNode locator -n "R_Upper_Arm_Twist_Target_LocShape" -p "R_Upper_Arm_Twist_Target_Loc";
+	rename -uid "A28F3B9B-4D22-4ACC-6FCE-4194CD0BEA1F";
+	setAttr -k off ".v";
+createNode parentConstraint -n "R_Upper_Arm_Twist_Target_Loc_parentConstraint1" -p
+		 "R_Upper_Arm_Twist_Target_Loc";
+	rename -uid "0EC77A77-4066-93A3-8847-F69CE17850BC";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "R_Arm_02_RK_JNTW0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr ".lr" -type "double3" -89.911116206227064 -0.10003431290125088 -1.1158411416527534 ;
+	setAttr ".rst" -type "double3" -5.0239872015783469 9.9545280836110805e-06 -1.0913752286345613e-06 ;
+	setAttr ".rsrr" -type "double3" -89.914929514118185 6.5552176959832558 -1.1675192321781651 ;
+	setAttr -k on ".w0";
+createNode transform -n "R_Upper_Arm_Twist_Up_Loc" -p "R_Upper_Arm_Twist_Aim_Loc_grp";
+	rename -uid "40DCEEA7-4111-92B4-5CF8-DA9E927F2FC8";
+createNode locator -n "R_Upper_Arm_Twist_Up_LocShape" -p "R_Upper_Arm_Twist_Up_Loc";
+	rename -uid "9DA9B6DE-41F2-3ACF-468D-4CBA41B25EFA";
+	setAttr -k off ".v";
+createNode parentConstraint -n "R_Upper_Arm_Twist_Up_Loc_parentConstraint1" -p "R_Upper_Arm_Twist_Up_Loc";
+	rename -uid "044BE3DE-49C9-1368-E27A-5A826F4498B3";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "R_Upper_Arm_Twist_Ik_01_JNTW0" -dv 
+		1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr ".tg[0].tot" -type "double3" 4.1925863378643289 0.050962358623420911 -2.6924200584167997 ;
+	setAttr ".tg[0].tor" -type "double3" -1.2074416779345576 -26.129695772314047 -179.46844519322912 ;
+	setAttr ".lr" -type "double3" 2.1597292936571952e-06 -5.8589576258346596e-06 -4.3392911725229568e-08 ;
+	setAttr ".rst" -type "double3" -5.0231265461052503 0 -3.0000000000000009 ;
+	setAttr ".rsrr" -type "double3" 3.975693351829396e-15 3.1805546814635164e-15 8.8956138747182728e-15 ;
+	setAttr -k on ".w0";
+createNode transform -n "R_Upper_Arm_Twist_Mid_Loc" -p "R_Upper_Arm_Twist_Aim_Loc_grp";
+	rename -uid "4B513B0B-4820-1900-E7AA-16A6ED2389DB";
+createNode locator -n "R_Upper_Arm_Twist_Mid_LocShape" -p "R_Upper_Arm_Twist_Mid_Loc";
+	rename -uid "1D29FBDF-481A-2D3D-CD86-D7A626A17138";
+	setAttr -k off ".v";
+createNode pointConstraint -n "R_Upper_Arm_Twist_Mid_Loc_pointConstraint1" -p "R_Upper_Arm_Twist_Mid_Loc";
+	rename -uid "7E06A5C7-4A0D-D052-58AB-61AEF21ECFB6";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "R_Upper_Arm_Twist_Aim_LocW0" -dv 
+		1 -min 0 -at "double";
+	addAttr -dcb 0 -ci true -k true -sn "w1" -ln "R_Upper_Arm_Twist_Target_LocW1" -dv 
+		1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr -s 2 ".tg";
+	setAttr ".rst" -type "double3" -2.5119936007891734 4.9772640418055403e-06 -5.4568761420625833e-07 ;
+	setAttr -k on ".w0";
+	setAttr -k on ".w1";
+createNode parentConstraint -n "R_Upper_Arm_Twist_Aim_Loc_grp_parentConstraint1" 
+		-p "R_Upper_Arm_Twist_Aim_Loc_grp";
+	rename -uid "C1F5064B-47D8-A940-D57A-F8B8A6AABA18";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "R_Arm_01_RK_JNTW0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr ".lr" -type "double3" -0.00085303120857164159 -1.7214575983715164 2.6193953173067075 ;
+	setAttr ".rst" -type "double3" -2.8809394504243091 5.7626626205977152 0.93027900006194264 ;
+	setAttr ".rsrr" -type "double3" -0.00085095874467536301 -1.7214896585034067 2.6193977176596865 ;
+	setAttr -k on ".w0";
+createNode scaleConstraint -n "R_Upper_Arm_Twist_Aim_Loc_grp_scaleConstraint1" -p
+		 "R_Upper_Arm_Twist_Aim_Loc_grp";
+	rename -uid "51A262EA-4715-78EE-0D63-89A95A043F77";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "R_Arm_01_RK_JNTW0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr -k on ".w0";
+createNode transform -n "R_Upper_Arm_Twist_IK_Grp" -p "R_Upper_Arm_Twist_Aim_grp";
+	rename -uid "EE551A06-4508-AE59-9F7F-1A8A448159F3";
+createNode transform -n "R_Upper_Arm_Twist_IK_JNT_grp" -p "R_Upper_Arm_Twist_IK_Grp";
+	rename -uid "DC285490-45CA-2A70-4394-839EC778F0FD";
+	setAttr ".t" -type "double3" -2.8809394504243091 5.7626626205977152 -1.5 ;
+	setAttr ".r" -type "double3" -1.0861327511284251 -24.487924475958579 -177.38117608770074 ;
+	setAttr ".s" -type "double3" 0.99999999999999878 0.99999999999999978 0.99999999999999933 ;
+createNode joint -n "R_Upper_Arm_Twist_Ik_01_JNT" -p "R_Upper_Arm_Twist_IK_JNT_grp";
+	rename -uid "D7681C00-4F74-5022-2997-34B8BD384E1B";
+	setAttr ".ove" yes;
+	setAttr ".ovc" 14;
+	setAttr ".t" -type "double3" 2.2204460492503131e-16 0 0 ;
+	setAttr ".r" -type "double3" 0.0031093497051880065 0.074644766688224867 0.0018321483347947549 ;
+	setAttr ".s" -type "double3" 0.99999999999999878 0.99999999999999978 0.99999999999999933 ;
+	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
+	setAttr ".mxrl" -type "double3" 360 360 360 ;
+	setAttr ".jot" -type "string" "xzy";
+	setAttr ".jo" -type "double3" -3.975693351829395e-16 0 -5.9635400277440851e-16 ;
+	setAttr ".is" -type "double3" 1 1.0000000000000002 0.99999999999999978 ;
+	setAttr ".radi" 0.5;
+createNode joint -n "R_Upper_Arm_Twist_Ik_02_JNT" -p "R_Upper_Arm_Twist_Ik_01_JNT";
+	rename -uid "65A57B44-4F00-8C35-0E40-9498515DCFD8";
+	setAttr ".t" -type "double3" 2.5000000000000018 0 0 ;
+	setAttr ".s" -type "double3" 1.0000000000000009 1.0000000000000004 1.0000000000000002 ;
+	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
+	setAttr ".mxrl" -type "double3" 360 360 360 ;
+	setAttr ".jot" -type "string" "none";
+	setAttr -av ".is" -type "double3" 0.99999999999999867 0.99999999999999978 0.99999999999999933 ;
+	setAttr -av ".is";
+	setAttr ".radi" 0.5;
+createNode ikEffector -n "effector4" -p "R_Upper_Arm_Twist_Ik_01_JNT";
+	rename -uid "BE41D5B8-4180-AB28-D260-4F9EFDA54ECF";
+	setAttr ".v" no;
+	setAttr ".hd" yes;
+createNode transform -n "R_Upper_Arm_Twist_PV_Loc" -p "R_Upper_Arm_Twist_IK_Grp";
+	rename -uid "0882C23E-4811-A5DD-CFCD-04B42B587CD2";
+	setAttr ".t" -type "double3" -2.8809394836425781 7.5 -1.5 ;
+createNode locator -n "R_Upper_Arm_Twist_PV_LocShape" -p "R_Upper_Arm_Twist_PV_Loc";
+	rename -uid "E38BEAFF-4025-C570-F342-BAB67BE3CE51";
+	setAttr -k off ".v";
+createNode ikHandle -n "R_Upper_Arm_Twist_IK_Handle" -p "R_Upper_Arm_Twist_IK_Grp";
+	rename -uid "190ECD22-413B-1F10-D577-8EA20C61F5C7";
+	setAttr ".roc" yes;
+createNode pointConstraint -n "R_Upper_Arm_Twist_IK_Handle_pointConstraint1" -p "R_Upper_Arm_Twist_IK_Handle";
+	rename -uid "33A38396-4F8F-BE0B-392E-CDB74C556F59";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "R_Arm_02_RK_JNTW0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr ".rst" -type "double3" -7.8974126429158087 5.5331739952556438 0.77935159507528162 ;
+	setAttr -k on ".w0";
+createNode poleVectorConstraint -n "R_Upper_Arm_Twist_IK_Handle_poleVectorConstraint1" 
+		-p "R_Upper_Arm_Twist_IK_Handle";
+	rename -uid "383190A3-46F3-5385-E04C-3B96D74CD5D5";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "R_Upper_Arm_Twist_PV_LocW0" -dv 1 
+		-min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr ".rst" -type "double3" -3.321826902435987e-08 1.7373373794022848 0 ;
+	setAttr -k on ".w0";
+createNode parentConstraint -n "R_Upper_Arm_Twist_IK_Grp_parentConstraint1" -p "R_Upper_Arm_Twist_IK_Grp";
+	rename -uid "D32B5976-4EF5-AC5C-AAD6-A0A97E4312D9";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "R_Clav_JNTW0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr ".tg[0].tot" -type "double3" 2.8378593370957339 -5.0486974132412694 -1.3670334620225999 ;
+	setAttr ".tg[0].tor" -type "double3" 1.3077920671039664 6.2113457749000789 11.914563009426754 ;
+	setAttr ".lr" -type "double3" 3.1805546814635164e-15 -3.1805546814635176e-15 1.5902773407317584e-14 ;
+	setAttr ".rst" -type "double3" 4.4408920985006262e-16 8.8817841970012523e-16 -2.2204460492503131e-16 ;
+	setAttr ".rsrr" -type "double3" 3.1805546814635164e-15 -3.1805546814635176e-15 1.5902773407317584e-14 ;
+	setAttr -k on ".w0";
+createNode scaleConstraint -n "R_Upper_Arm_Twist_IK_Grp_scaleConstraint1" -p "R_Upper_Arm_Twist_IK_Grp";
+	rename -uid "09BA6334-4F29-5743-D74D-4EA1B381AB28";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "R_Clav_JNTW0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr ".o" -type "double3" 1.0000000000000004 0.99999999999999978 1.0000000000000002 ;
+	setAttr -k on ".w0";
+createNode transform -n "L_Forearm_Twist_Aim_Loc_grp" -p "Limb_Twist_Loc_grp";
+	rename -uid "AC5A4C01-4EA0-E00E-FFF5-16A5DA6A6A7B";
+createNode transform -n "L_Forearm_Twist_Up_Loc" -p "L_Forearm_Twist_Aim_Loc_grp";
+	rename -uid "9DB7B4BE-47B4-8116-63DD-3DA51DEC6C01";
+createNode locator -n "L_Forearm_Twist_Up_LocShape" -p "L_Forearm_Twist_Up_Loc";
+	rename -uid "44F2D99C-41FA-9202-29FA-5FA8809A05D9";
+	setAttr -k off ".v";
+createNode parentConstraint -n "L_Forearm_Twist_Up_Loc_parentConstraint1" -p "L_Forearm_Twist_Up_Loc";
+	rename -uid "5C8272F3-42EB-FED2-5607-65BD81B8E40D";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "L_Hand_JNTW0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr ".tg[0].tot" -type "double3" 1.4210854715202004e-14 2.9999999999999898 -7.1054273576010019e-15 ;
+	setAttr ".rst" -type "double3" 1.7763568394002505e-15 3.0000000000000013 8.8817841970012523e-16 ;
+	setAttr -k on ".w0";
+createNode transform -n "L_Forearm_Twist_Target_Loc" -p "L_Forearm_Twist_Aim_Loc_grp";
+	rename -uid "B52B06EC-4469-18AF-4C0D-E4851E688CED";
+	setAttr ".t" -type "double3" -4.8269940406579419 7.7715611723760958e-16 -9.8445557261683803e-17 ;
+createNode locator -n "L_Forearm_Twist_Target_LocShape" -p "L_Forearm_Twist_Target_Loc";
+	rename -uid "4FB9EB8E-47FA-6932-624E-308B007EE09B";
+	setAttr -k off ".v";
+createNode transform -n "L_Forearm_Twist_Aim_Loc" -p "L_Forearm_Twist_Aim_Loc_grp";
+	rename -uid "C41797B3-43D1-1DBD-576A-12937EAFD3E7";
+createNode locator -n "L_Forearm_Twist_Aim_LocShape" -p "L_Forearm_Twist_Aim_Loc";
+	rename -uid "7EBEBC50-450A-69AD-3FE5-D2855AF573AA";
+	setAttr -k off ".v";
+createNode aimConstraint -n "L_Forearm_Twist_Aim_Loc_aimConstraint1" -p "L_Forearm_Twist_Aim_Loc";
+	rename -uid "971C13D6-4582-F1AB-FCED-9182A53EECCE";
+	addAttr -dcb 0 -ci true -sn "w0" -ln "L_Forearm_Twist_Target_LocW0" -dv 1 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr ".a" -type "double3" -1 0 0 ;
+	setAttr ".wut" 1;
+	setAttr -k on ".w0";
+createNode pointConstraint -n "L_Forearm_Twist_Aim_Loc_pointConstraint1" -p "L_Forearm_Twist_Aim_Loc";
+	rename -uid "EC819268-421C-FE2E-AFBB-D4B947636202";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "L_Hand_JNTW0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr ".rst" -type "double3" -1.2434497875801753e-14 9.3258734068513149e-15 7.9936057773011271e-15 ;
+	setAttr -k on ".w0";
+createNode transform -n "L_Forearm_Twist_Mid_Loc" -p "L_Forearm_Twist_Aim_Loc_grp";
+	rename -uid "0932EECC-4923-60E5-AE7F-3AA832309F2C";
+createNode locator -n "L_Forearm_Twist_Mid_LocShape" -p "L_Forearm_Twist_Mid_Loc";
+	rename -uid "3C3D1968-4AAF-01E4-C9F3-A5B1C6611400";
+	setAttr -k off ".v";
+createNode pointConstraint -n "L_Forearm_Twist_Mid_Loc_pointConstraint1" -p "L_Forearm_Twist_Mid_Loc";
+	rename -uid "FD27D4EF-47C3-A72D-3075-BEBA7C12941C";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "L_Forearm_Twist_Target_LocW0" -dv 
+		1 -min 0 -at "double";
+	addAttr -dcb 0 -ci true -k true -sn "w1" -ln "L_Forearm_Twist_Aim_LocW1" -dv 1 -min 
+		0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr -s 2 ".tg";
+	setAttr ".rst" -type "double3" -2.4134970203289754 4.9960036108132044e-15 1.7763568394002505e-15 ;
+	setAttr -k on ".w0";
+	setAttr -k on ".w1";
+createNode parentConstraint -n "L_Forearm_Twist_Aim_Loc_grp_parentConstraint1" -p
+		 "L_Forearm_Twist_Aim_Loc_grp";
+	rename -uid "7BACFFBF-4B67-F552-D4B1-CD8B22D97789";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "L_Arm_02_RK_JNTW0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr ".tg[0].tot" -type "double3" 4.8270001201290471 4.0404596693410788e-07 4.1877853194094428e-06 ;
+	setAttr ".tg[0].tor" -type "double3" 0.00095338320480906134 -0.0008711618388830615 
+		-0.090755632869941913 ;
+	setAttr ".lr" -type "double3" 90.12042267771524 -4.7433532919283854 -1.4559577990441788 ;
+	setAttr ".rst" -type "double3" 12.705678663441155 5.4110095946429624 1.186124476553025 ;
+	setAttr ".rsrr" -type "double3" 90.120422677715226 -4.7433532919283854 -1.4559577990441781 ;
+	setAttr -k on ".w0";
+createNode scaleConstraint -n "L_Forearm_Twist_Aim_Loc_grp_scaleConstraint1" -p "L_Forearm_Twist_Aim_Loc_grp";
+	rename -uid "88F42A05-40A5-59E8-963E-E68B76BF123E";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "L_Arm_02_RK_JNTW0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr ".o" -type "double3" 1.0000000000000002 1.0000000000000004 1.0000000000000002 ;
+	setAttr -k on ".w0";
+createNode transform -n "L_Upper_Arm_Twist_Aim_grp" -p "Limb_Twist_Loc_grp";
+	rename -uid "96B90D93-4D14-8B38-6654-DA9758FCD8FF";
+createNode transform -n "L_Upper_Arm_Twist_Aim_Loc_grp" -p "L_Upper_Arm_Twist_Aim_grp";
+	rename -uid "5DA0DF62-417A-EA74-F595-F29150471F1F";
+createNode transform -n "L_Upper_Arm_Twist_Aim_Loc" -p "L_Upper_Arm_Twist_Aim_Loc_grp";
+	rename -uid "7F9FFB24-42A6-8390-8D43-D6A4CCCD0317";
+createNode locator -n "L_Upper_Arm_Twist_Aim_LocShape" -p "L_Upper_Arm_Twist_Aim_Loc";
+	rename -uid "BF0E3330-4B85-7BE3-733B-C08C1A2AFE65";
+	setAttr -k off ".v";
+createNode aimConstraint -n "L_Upper_Arm_Twist_Aim_Loc_aimConstraint1" -p "L_Upper_Arm_Twist_Aim_Loc";
+	rename -uid "829B4724-4B4E-E895-AE87-C1B1C651DF4A";
+	addAttr -dcb 0 -ci true -sn "w0" -ln "L_Upper_Arm_Twist_Target_LocW0" -dv 1 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr ".u" -type "double3" 0 0 1 ;
+	setAttr ".wut" 1;
+	setAttr -k on ".w0";
+createNode transform -n "L_Upper_Arm_Twist_Target_Loc" -p "L_Upper_Arm_Twist_Aim_Loc_grp";
+	rename -uid "58FCA3F4-4DF2-0113-FF24-C8BFACAB95FA";
+createNode locator -n "L_Upper_Arm_Twist_Target_LocShape" -p "L_Upper_Arm_Twist_Target_Loc";
+	rename -uid "337DB1AE-48A4-2B07-5AB6-D7B2B073B115";
+	setAttr -k off ".v";
+createNode parentConstraint -n "L_Upper_Arm_Twist_Target_Loc_parentConstraint1" -p
+		 "L_Upper_Arm_Twist_Target_Loc";
+	rename -uid "BDB49044-46F2-DE38-E6A7-ED970936003C";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "L_Arm_02_RK_JNTW0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr ".lr" -type "double3" -89.914930631891693 6.555308152280185 -1.1675200739575264 ;
+	setAttr ".rst" -type "double3" 5.0239871938114442 -4.1636144114676199e-06 1.0882861667393939e-06 ;
+	setAttr ".rsrr" -type "double3" -89.914930631891693 6.555308152280185 -1.1675200739575264 ;
+	setAttr -k on ".w0";
+createNode transform -n "L_Upper_Arm_Twist_Up_Loc" -p "L_Upper_Arm_Twist_Aim_Loc_grp";
+	rename -uid "04A1A125-49E7-BF1E-5AE6-F1A5642615C3";
+createNode locator -n "L_Upper_Arm_Twist_Up_LocShape" -p "L_Upper_Arm_Twist_Up_Loc";
+	rename -uid "F3BB7797-4580-BB28-E96D-79A7B15D116E";
+	setAttr -k off ".v";
+createNode parentConstraint -n "L_Upper_Arm_Twist_Up_Loc_parentConstraint1" -p "L_Upper_Arm_Twist_Up_Loc";
+	rename -uid "42E26961-4A56-4DFB-590D-D38F6644DD1C";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "L_Upper_Arm_Twist_Ik_01_JNTW0" -dv 
+		1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr ".tg[0].tot" -type "double3" 4.1925829259242313 2.692419319181746 -0.050957820087912609 ;
+	setAttr ".tg[0].tor" -type "double3" -90.973363760319458 0.47717277694389632 26.130680686983187 ;
+	setAttr ".lr" -type "double3" -1.2324649390671127e-14 6.8415547619777456e-31 6.3611093629270335e-15 ;
+	setAttr ".rst" -type "double3" 5.0231252017135306 -4.4408920985006262e-15 2.9999999999999991 ;
+	setAttr ".rsrr" -type "double3" -1.2324649390671127e-14 6.8415547619777456e-31 6.3611093629270335e-15 ;
+	setAttr -k on ".w0";
+createNode transform -n "L_Upper_Arm_Twist_Mid_Loc" -p "L_Upper_Arm_Twist_Aim_Loc_grp";
+	rename -uid "B67F98EE-47C0-88AD-14A3-C1BEA460BD8C";
+createNode locator -n "L_Upper_Arm_Twist_Mid_LocShape" -p "L_Upper_Arm_Twist_Mid_Loc";
+	rename -uid "2D5052F6-425A-4EA0-BA73-B499E66EA72C";
+	setAttr -k off ".v";
+createNode pointConstraint -n "L_Upper_Arm_Twist_Mid_Loc_pointConstraint1" -p "L_Upper_Arm_Twist_Mid_Loc";
+	rename -uid "1AACC756-46B2-0473-BD78-498C42F922DB";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "L_Upper_Arm_Twist_Aim_LocW0" -dv 
+		1 -min 0 -at "double";
+	addAttr -dcb 0 -ci true -k true -sn "w1" -ln "L_Upper_Arm_Twist_Target_LocW1" -dv 
+		1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr -s 2 ".tg";
+	setAttr ".rst" -type "double3" 2.5119935969057217 -2.08180720573381e-06 5.4414308348071927e-07 ;
+	setAttr -k on ".w0";
+	setAttr -k on ".w1";
+createNode parentConstraint -n "L_Upper_Arm_Twist_Loc_grp_parentConstraint1" -p "L_Upper_Arm_Twist_Aim_Loc_grp";
+	rename -uid "78CCE6A9-4624-C149-41F0-5A852BA65E14";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "L_Arm_01_RK_JNTW0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr ".lr" -type "double3" 179.99914859227982 1.7215365968993559 -2.6193980936704055 ;
+	setAttr ".rst" -type "double3" 2.8809275627136257 5.7626614570617738 0.93027907609939553 ;
+	setAttr ".rsrr" -type "double3" 179.99914859227982 1.7215365968993559 -2.6193980936704055 ;
+	setAttr -k on ".w0";
+createNode scaleConstraint -n "L_Upper_Arm_Twist_Loc_grp_scaleConstraint1" -p "L_Upper_Arm_Twist_Aim_Loc_grp";
+	rename -uid "6FC41F65-4388-EC95-629D-F9807E2F1092";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "L_Arm_01_RK_JNTW0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr -k on ".w0";
+createNode transform -n "L_Upper_Arm_Twist_IK_Grp" -p "L_Upper_Arm_Twist_Aim_grp";
+	rename -uid "DABEBB01-4B8D-0611-A70E-2C8E5EA2B185";
+createNode transform -n "L_Upper_Arm_Twist_IK_JNT_grp" -p "L_Upper_Arm_Twist_IK_Grp";
+	rename -uid "50253CB2-4368-9A61-B3CB-DD8622729BF0";
+	setAttr ".t" -type "double3" 2.8809275627136257 5.7626614570617738 -1.5 ;
+	setAttr ".r" -type "double3" -88.916758987241394 -24.413194262760875 -2.6193521112729079 ;
+	setAttr ".s" -type "double3" 0.99999999999999989 1 1.0000000000000002 ;
+createNode joint -n "L_Upper_Arm_Twist_Ik_01_JNT" -p "L_Upper_Arm_Twist_IK_JNT_grp";
+	rename -uid "0A1DD145-4461-B3A4-0DC7-ADA247241E53";
+	setAttr ".ove" yes;
+	setAttr ".ovc" 14;
+	setAttr ".t" -type "double3" -2.2204460492503131e-16 -4.4408920985006262e-16 -8.8817841970012523e-16 ;
+	setAttr ".s" -type "double3" 0.99999999999999989 1 1.0000000000000002 ;
+	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
+	setAttr ".mxrl" -type "double3" 360 360 360 ;
+	setAttr ".jot" -type "string" "xzy";
+	setAttr ".jo" -type "double3" 5.9635400277440967e-15 -7.4544250346801185e-15 0 ;
+	setAttr ".is" -type "double3" 0.99999999999999978 1 0.99999999999999933 ;
+	setAttr ".radi" 0.5;
+createNode joint -n "L_Upper_Arm_Twist_Ik_02_JNT" -p "L_Upper_Arm_Twist_Ik_01_JNT";
+	rename -uid "E14E1AB6-408D-2DEB-62B4-71AD6DD89CB2";
+	setAttr ".t" -type "double3" 2.5 2.7755575615628702e-16 9.8965974304476371e-16 ;
+	setAttr ".s" -type "double3" 0.99999999999999922 0.99999999999999944 0.999999999999999 ;
+	setAttr ".mnrl" -type "double3" -360 -360 -360 ;
+	setAttr ".mxrl" -type "double3" 360 360 360 ;
+	setAttr ".jot" -type "string" "none";
+	setAttr -av ".is" -type "double3" 0.99999999999999978 1 1.0000000000000002 ;
+	setAttr -av ".is";
+	setAttr ".radi" 0.5;
+createNode ikEffector -n "effector3" -p "L_Upper_Arm_Twist_Ik_01_JNT";
+	rename -uid "87B7A5C5-4B9F-E8D1-1705-1ABCF3CA2A0E";
+	setAttr ".v" no;
+	setAttr ".hd" yes;
+createNode transform -n "L_Upper_Arm_Twist_PV_Loc" -p "L_Upper_Arm_Twist_IK_Grp";
+	rename -uid "15781EBA-4649-5E7F-6A52-B5A2EC9E1844";
+	setAttr ".t" -type "double3" 2.880927562713623 7.5 -1.5 ;
+createNode locator -n "L_Upper_Arm_Twist_PV_LocShape" -p "L_Upper_Arm_Twist_PV_Loc";
+	rename -uid "4F1666F7-48B3-6083-DC96-06BD4491DE4A";
+	setAttr -k off ".v";
+createNode ikHandle -n "L_Upper_Arm_Twist_IK_Handle" -p "L_Upper_Arm_Twist_IK_Grp";
+	rename -uid "6B21FA8E-4DF0-8491-8545-088EB2DCF95F";
+	setAttr ".roc" yes;
+createNode pointConstraint -n "L_Upper_Arm_Twist_IK_Handle_pointConstraint1" -p "L_Upper_Arm_Twist_IK_Handle";
+	rename -uid "CBCFF69C-4D08-B38E-FCDC-AD9A00131523";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "L_Arm_02_RK_JNTW0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr ".rst" -type "double3" 7.8974003578707084 5.5331670199366476 0.77934756057856136 ;
+	setAttr -k on ".w0";
+createNode poleVectorConstraint -n "L_Upper_Arm_Twist_IK_Handle_poleVectorConstraint1" 
+		-p "L_Upper_Arm_Twist_IK_Handle";
+	rename -uid "2B3ED9D2-4DE4-BC7C-D554-28ABFAC2BBAF";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "L_Upper_Arm_Twist_PV_LocW0" -dv 1 
+		-min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr ".rst" -type "double3" -2.2204460492503131e-15 1.7373385429382271 -2.2204460492503131e-16 ;
+	setAttr -k on ".w0";
+createNode parentConstraint -n "L_Upper_Arm_Twist_IK_Grp_parentConstraint1" -p "L_Upper_Arm_Twist_IK_Grp";
+	rename -uid "F3B0C8EC-48E8-A0FA-5A4D-F48CB026386C";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "L_Clav_JNTW0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr ".tg[0].tot" -type "double3" -2.8378474099036408 5.0486987143258553 1.3670333159046029 ;
+	setAttr ".tg[0].tor" -type "double3" -178.69220793289603 6.2113457749001428 11.914563009426788 ;
+	setAttr ".lr" -type "double3" -6.3611093629270351e-15 -1.2722218725854067e-14 1.2722218725854067e-14 ;
+	setAttr ".rst" -type "double3" 0 8.8817841970012523e-16 4.4408920985006262e-16 ;
+	setAttr ".rsrr" -type "double3" -6.3611093629270351e-15 -1.2722218725854067e-14 
+		1.2722218725854067e-14 ;
+	setAttr -k on ".w0";
+createNode scaleConstraint -n "L_Upper_Arm_Twist_IK_Grp_scaleConstraint1" -p "L_Upper_Arm_Twist_IK_Grp";
+	rename -uid "AF38B288-40CE-939B-054D-91A7D7E04CC1";
+	addAttr -dcb 0 -ci true -k true -sn "w0" -ln "L_Clav_JNTW0" -dv 1 -min 0 -at "double";
+	setAttr -k on ".nds";
+	setAttr -k off ".v";
+	setAttr -k off ".tx";
+	setAttr -k off ".ty";
+	setAttr -k off ".tz";
+	setAttr -k off ".rx";
+	setAttr -k off ".ry";
+	setAttr -k off ".rz";
+	setAttr -k off ".sx";
+	setAttr -k off ".sy";
+	setAttr -k off ".sz";
+	setAttr ".erp" yes;
+	setAttr ".o" -type "double3" 1.0000000000000007 1 1.0000000000000007 ;
+	setAttr -k on ".w0";
 createNode transform -n "persp1";
 	rename -uid "78636FA2-45BC-FE1D-C671-8A8D649CF646";
-	setAttr ".t" -type "double3" -3.3669056037332457 7.0909457935696203 25.286676783072551 ;
-	setAttr ".r" -type "double3" -1096.7999999982826 -10.799999999999992 -2.0236918217558627e-16 ;
+	setAttr ".t" -type "double3" 2.2168397722335751 17.45420986860595 43.883291813866137 ;
+	setAttr ".r" -type "double3" -1098.5999999972792 360.80000000002752 2.4850505776603767e-17 ;
 	setAttr ".rpt" -type "double3" 1.2497040753771984e-16 1.6093103318458392e-16 2.1920397805205291e-16 ;
 createNode camera -n "persp1Shape" -p "persp1";
 	rename -uid "0C3666DD-4E7C-DEA4-5068-2A912C3CCC6C";
 	setAttr -k off ".v";
 	setAttr ".fl" 34.999999999999979;
-	setAttr ".coi" 33.451479813103731;
+	setAttr ".coi" 40.223223630737031;
 	setAttr ".imn" -type "string" "persp";
 	setAttr ".den" -type "string" "persp_depth";
 	setAttr ".man" -type "string" "persp_mask";
-	setAttr ".tp" -type "double3" 0 -2.4651903288156619e-32 3.3306690738754696e-16 ;
+	setAttr ".tp" -type "double3" 4.3126729510705291 5.6586258190516467 -0.69304066672222131 ;
 	setAttr ".hc" -type "string" "viewSet -p %camera";
 createNode lightLinker -s -n "lightLinker1";
 	rename -uid "DBAB5A83-46ED-3552-E0EC-F08F4BC94DAA";
@@ -25144,43 +26300,43 @@ createNode script -n "uiConfigurationScriptNode";
 		"// Maya Mel UI Configuration File.\n//\n//  This script is machine generated.  Edit at your own risk.\n//\n//\n\nglobal string $gMainPane;\nif (`paneLayout -exists $gMainPane`) {\n\n\tglobal int $gUseScenePanelConfig;\n\tint    $useSceneConfig = $gUseScenePanelConfig;\n\tint    $nodeEditorPanelVisible = stringArrayContains(\"nodeEditorPanel1\", `getPanel -vis`);\n\tint    $nodeEditorWorkspaceControlOpen = (`workspaceControl -exists nodeEditorPanel1Window` && `workspaceControl -q -visible nodeEditorPanel1Window`);\n\tint    $menusOkayInPanels = `optionVar -q allowMenusInPanels`;\n\tint    $nVisPanes = `paneLayout -q -nvp $gMainPane`;\n\tint    $nPanes = 0;\n\tstring $editorName;\n\tstring $panelName;\n\tstring $itemFilterName;\n\tstring $panelConfig;\n\n\t//\n\t//  get current state of the UI\n\t//\n\tsceneUIReplacement -update $gMainPane;\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"modelPanel\" (localizedPanelLabel(\"Top View\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tmodelPanel -edit -l (localizedPanelLabel(\"Top View\")) -mbv $menusOkayInPanels  $panelName;\n"
 		+ "\t\t$editorName = $panelName;\n        modelEditor -e \n            -camera \"|top\" \n            -useInteractiveMode 0\n            -displayLights \"default\" \n            -displayAppearance \"smoothShaded\" \n            -activeOnly 0\n            -ignorePanZoom 0\n            -wireframeOnShaded 0\n            -headsUpDisplay 1\n            -holdOuts 1\n            -selectionHiliteDisplay 1\n            -useDefaultMaterial 0\n            -bufferMode \"double\" \n            -twoSidedLighting 0\n            -backfaceCulling 0\n            -xray 0\n            -jointXray 1\n            -activeComponentsXray 0\n            -displayTextures 0\n            -smoothWireframe 0\n            -lineWidth 1\n            -textureAnisotropic 0\n            -textureHilight 1\n            -textureSampling 2\n            -textureDisplay \"modulate\" \n            -textureMaxSize 32768\n            -fogging 0\n            -fogSource \"fragment\" \n            -fogMode \"linear\" \n            -fogStart 0\n            -fogEnd 100\n            -fogDensity 0.1\n            -fogColor 0.5 0.5 0.5 1 \n"
 		+ "            -depthOfFieldPreview 1\n            -maxConstantTransparency 1\n            -rendererName \"vp2Renderer\" \n            -objectFilterShowInHUD 1\n            -isFiltered 0\n            -colorResolution 256 256 \n            -bumpResolution 512 512 \n            -textureCompression 0\n            -transparencyAlgorithm \"frontAndBackCull\" \n            -transpInShadows 0\n            -cullingOverride \"none\" \n            -lowQualityLighting 0\n            -maximumNumHardwareLights 1\n            -occlusionCulling 0\n            -shadingModel 0\n            -useBaseRenderer 0\n            -useReducedRenderer 0\n            -smallObjectCulling 0\n            -smallObjectThreshold -1 \n            -interactiveDisableShadows 0\n            -interactiveBackFaceCull 0\n            -sortTransparent 1\n            -controllers 1\n            -nurbsCurves 1\n            -nurbsSurfaces 1\n            -polymeshes 1\n            -subdivSurfaces 1\n            -planes 1\n            -lights 1\n            -cameras 1\n            -controlVertices 1\n"
-		+ "            -hulls 1\n            -grid 1\n            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 1\n            -height 1\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"modelPanel\" (localizedPanelLabel(\"Side View\")) `;\n"
+		+ "            -hulls 1\n            -grid 1\n            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 576\n            -height 353\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"modelPanel\" (localizedPanelLabel(\"Side View\")) `;\n"
 		+ "\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tmodelPanel -edit -l (localizedPanelLabel(\"Side View\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        modelEditor -e \n            -camera \"|side\" \n            -useInteractiveMode 0\n            -displayLights \"default\" \n            -displayAppearance \"smoothShaded\" \n            -activeOnly 0\n            -ignorePanZoom 0\n            -wireframeOnShaded 0\n            -headsUpDisplay 1\n            -holdOuts 1\n            -selectionHiliteDisplay 1\n            -useDefaultMaterial 0\n            -bufferMode \"double\" \n            -twoSidedLighting 0\n            -backfaceCulling 0\n            -xray 0\n            -jointXray 1\n            -activeComponentsXray 0\n            -displayTextures 0\n            -smoothWireframe 0\n            -lineWidth 1\n            -textureAnisotropic 0\n            -textureHilight 1\n            -textureSampling 2\n            -textureDisplay \"modulate\" \n            -textureMaxSize 32768\n            -fogging 0\n"
 		+ "            -fogSource \"fragment\" \n            -fogMode \"linear\" \n            -fogStart 0\n            -fogEnd 100\n            -fogDensity 0.1\n            -fogColor 0.5 0.5 0.5 1 \n            -depthOfFieldPreview 1\n            -maxConstantTransparency 1\n            -rendererName \"vp2Renderer\" \n            -objectFilterShowInHUD 1\n            -isFiltered 0\n            -colorResolution 256 256 \n            -bumpResolution 512 512 \n            -textureCompression 0\n            -transparencyAlgorithm \"frontAndBackCull\" \n            -transpInShadows 0\n            -cullingOverride \"none\" \n            -lowQualityLighting 0\n            -maximumNumHardwareLights 1\n            -occlusionCulling 0\n            -shadingModel 0\n            -useBaseRenderer 0\n            -useReducedRenderer 0\n            -smallObjectCulling 0\n            -smallObjectThreshold -1 \n            -interactiveDisableShadows 0\n            -interactiveBackFaceCull 0\n            -sortTransparent 1\n            -controllers 1\n            -nurbsCurves 1\n"
-		+ "            -nurbsSurfaces 1\n            -polymeshes 1\n            -subdivSurfaces 1\n            -planes 1\n            -lights 1\n            -cameras 1\n            -controlVertices 1\n            -hulls 1\n            -grid 1\n            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 1\n            -height 1\n            -sceneRenderFilter 0\n"
+		+ "            -nurbsSurfaces 1\n            -polymeshes 1\n            -subdivSurfaces 1\n            -planes 1\n            -lights 1\n            -cameras 1\n            -controlVertices 1\n            -hulls 1\n            -grid 1\n            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 576\n            -height 353\n            -sceneRenderFilter 0\n"
 		+ "            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"modelPanel\" (localizedPanelLabel(\"Front View\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tmodelPanel -edit -l (localizedPanelLabel(\"Front View\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        modelEditor -e \n            -camera \"|front\" \n            -useInteractiveMode 0\n            -displayLights \"default\" \n            -displayAppearance \"smoothShaded\" \n            -activeOnly 0\n            -ignorePanZoom 0\n            -wireframeOnShaded 1\n            -headsUpDisplay 1\n            -holdOuts 1\n            -selectionHiliteDisplay 1\n            -useDefaultMaterial 0\n            -bufferMode \"double\" \n            -twoSidedLighting 0\n            -backfaceCulling 0\n            -xray 0\n            -jointXray 1\n            -activeComponentsXray 0\n            -displayTextures 0\n"
 		+ "            -smoothWireframe 0\n            -lineWidth 1\n            -textureAnisotropic 0\n            -textureHilight 1\n            -textureSampling 2\n            -textureDisplay \"modulate\" \n            -textureMaxSize 32768\n            -fogging 0\n            -fogSource \"fragment\" \n            -fogMode \"linear\" \n            -fogStart 0\n            -fogEnd 100\n            -fogDensity 0.1\n            -fogColor 0.5 0.5 0.5 1 \n            -depthOfFieldPreview 1\n            -maxConstantTransparency 1\n            -rendererName \"vp2Renderer\" \n            -objectFilterShowInHUD 1\n            -isFiltered 0\n            -colorResolution 256 256 \n            -bumpResolution 512 512 \n            -textureCompression 0\n            -transparencyAlgorithm \"frontAndBackCull\" \n            -transpInShadows 0\n            -cullingOverride \"none\" \n            -lowQualityLighting 0\n            -maximumNumHardwareLights 1\n            -occlusionCulling 0\n            -shadingModel 0\n            -useBaseRenderer 0\n            -useReducedRenderer 0\n"
 		+ "            -smallObjectCulling 0\n            -smallObjectThreshold -1 \n            -interactiveDisableShadows 0\n            -interactiveBackFaceCull 0\n            -sortTransparent 1\n            -controllers 1\n            -nurbsCurves 1\n            -nurbsSurfaces 1\n            -polymeshes 1\n            -subdivSurfaces 1\n            -planes 1\n            -lights 1\n            -cameras 1\n            -controlVertices 1\n            -hulls 1\n            -grid 1\n            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n"
-		+ "            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 1\n            -height 1\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"modelPanel\" (localizedPanelLabel(\"Persp View\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tmodelPanel -edit -l (localizedPanelLabel(\"Persp View\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        modelEditor -e \n            -camera \"|persp1\" \n            -useInteractiveMode 0\n            -displayLights \"default\" \n            -displayAppearance \"smoothShaded\" \n            -activeOnly 0\n            -ignorePanZoom 0\n            -wireframeOnShaded 1\n            -headsUpDisplay 1\n            -holdOuts 1\n            -selectionHiliteDisplay 1\n            -useDefaultMaterial 0\n"
-		+ "            -bufferMode \"double\" \n            -twoSidedLighting 0\n            -backfaceCulling 0\n            -xray 0\n            -jointXray 1\n            -activeComponentsXray 0\n            -displayTextures 0\n            -smoothWireframe 0\n            -lineWidth 1\n            -textureAnisotropic 0\n            -textureHilight 1\n            -textureSampling 2\n            -textureDisplay \"modulate\" \n            -textureMaxSize 32768\n            -fogging 0\n            -fogSource \"fragment\" \n            -fogMode \"linear\" \n            -fogStart 0\n            -fogEnd 100\n            -fogDensity 0.1\n            -fogColor 0.5 0.5 0.5 1 \n            -depthOfFieldPreview 1\n            -maxConstantTransparency 1\n            -rendererName \"vp2Renderer\" \n            -objectFilterShowInHUD 1\n            -isFiltered 0\n            -colorResolution 256 256 \n            -bumpResolution 512 512 \n            -textureCompression 0\n            -transparencyAlgorithm \"frontAndBackCull\" \n            -transpInShadows 0\n            -cullingOverride \"none\" \n"
-		+ "            -lowQualityLighting 0\n            -maximumNumHardwareLights 1\n            -occlusionCulling 0\n            -shadingModel 0\n            -useBaseRenderer 0\n            -useReducedRenderer 0\n            -smallObjectCulling 0\n            -smallObjectThreshold -1 \n            -interactiveDisableShadows 0\n            -interactiveBackFaceCull 0\n            -sortTransparent 1\n            -controllers 1\n            -nurbsCurves 1\n            -nurbsSurfaces 1\n            -polymeshes 1\n            -subdivSurfaces 1\n            -planes 1\n            -lights 1\n            -cameras 1\n            -controlVertices 1\n            -hulls 1\n            -grid 0\n            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n"
-		+ "            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 1159\n            -height 753\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"outlinerPanel\" (localizedPanelLabel(\"ToggledOutliner\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\toutlinerPanel -edit -l (localizedPanelLabel(\"ToggledOutliner\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        outlinerEditor -e \n            -docTag \"isolOutln_fromSeln\" \n            -showShapes 0\n            -showAssignedMaterials 0\n            -showTimeEditor 1\n"
-		+ "            -showReferenceNodes 1\n            -showReferenceMembers 1\n            -showAttributes 0\n            -showConnected 0\n            -showAnimCurvesOnly 0\n            -showMuteInfo 0\n            -organizeByLayer 1\n            -organizeByClip 1\n            -showAnimLayerWeight 1\n            -autoExpandLayers 1\n            -autoExpand 0\n            -showDagOnly 1\n            -showAssets 1\n            -showContainedOnly 1\n            -showPublishedAsConnected 0\n            -showParentContainers 0\n            -showContainerContents 1\n            -ignoreDagHierarchy 0\n            -expandConnections 0\n            -showUpstreamCurves 1\n            -showUnitlessCurves 1\n            -showCompounds 1\n            -showLeafs 1\n            -showNumericAttrsOnly 0\n            -highlightActive 1\n            -autoSelectNewObjects 0\n            -doNotSelectNewObjects 0\n            -dropIsParent 1\n            -transmitFilters 0\n            -setFilter \"defaultSetFilter\" \n            -showSetMembers 1\n            -allowMultiSelection 1\n"
-		+ "            -alwaysToggleSelect 0\n            -directSelect 0\n            -isSet 0\n            -isSetMember 0\n            -showUfeItems 1\n            -displayMode \"DAG\" \n            -expandObjects 0\n            -setsIgnoreFilters 1\n            -containersIgnoreFilters 0\n            -editAttrName 0\n            -showAttrValues 0\n            -highlightSecondary 0\n            -showUVAttrsOnly 0\n            -showTextureNodesOnly 0\n            -attrAlphaOrder \"default\" \n            -animLayerFilterOptions \"allAffecting\" \n            -sortOrder \"none\" \n            -longNames 0\n            -niceNames 1\n            -selectCommand \"print(\\\"\\\")\" \n            -showNamespace 1\n            -showPinIcons 0\n            -mapMotionTrails 0\n            -ignoreHiddenAttribute 0\n            -ignoreOutlinerColor 0\n            -renderFilterVisible 0\n            -renderFilterIndex 0\n            -selectionOrder \"chronological\" \n            -expandAttribute 0\n            $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n"
-		+ "\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"outlinerPanel\" (localizedPanelLabel(\"Outliner\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\toutlinerPanel -edit -l (localizedPanelLabel(\"Outliner\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        outlinerEditor -e \n            -docTag \"isolOutln_fromSeln\" \n            -showShapes 0\n            -showAssignedMaterials 0\n            -showTimeEditor 1\n            -showReferenceNodes 0\n            -showReferenceMembers 0\n            -showAttributes 0\n            -showConnected 0\n            -showAnimCurvesOnly 0\n            -showMuteInfo 0\n            -organizeByLayer 1\n            -organizeByClip 1\n            -showAnimLayerWeight 1\n            -autoExpandLayers 1\n            -autoExpand 0\n            -showDagOnly 1\n            -showAssets 1\n            -showContainedOnly 1\n            -showPublishedAsConnected 0\n            -showParentContainers 0\n            -showContainerContents 1\n            -ignoreDagHierarchy 0\n"
-		+ "            -expandConnections 0\n            -showUpstreamCurves 1\n            -showUnitlessCurves 1\n            -showCompounds 1\n            -showLeafs 1\n            -showNumericAttrsOnly 0\n            -highlightActive 1\n            -autoSelectNewObjects 0\n            -doNotSelectNewObjects 0\n            -dropIsParent 1\n            -transmitFilters 0\n            -setFilter \"defaultSetFilter\" \n            -showSetMembers 1\n            -allowMultiSelection 1\n            -alwaysToggleSelect 0\n            -directSelect 0\n            -showUfeItems 1\n            -displayMode \"DAG\" \n            -expandObjects 0\n            -setsIgnoreFilters 1\n            -containersIgnoreFilters 0\n            -editAttrName 0\n            -showAttrValues 0\n            -highlightSecondary 0\n            -showUVAttrsOnly 0\n            -showTextureNodesOnly 0\n            -attrAlphaOrder \"default\" \n            -animLayerFilterOptions \"allAffecting\" \n            -sortOrder \"none\" \n            -longNames 0\n            -niceNames 1\n            -showNamespace 1\n"
-		+ "            -showPinIcons 0\n            -mapMotionTrails 0\n            -ignoreHiddenAttribute 0\n            -ignoreOutlinerColor 0\n            -renderFilterVisible 0\n            $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"graphEditor\" (localizedPanelLabel(\"Graph Editor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Graph Editor\")) -mbv $menusOkayInPanels  $panelName;\n\n\t\t\t$editorName = ($panelName+\"OutlineEd\");\n            outlinerEditor -e \n                -showShapes 1\n                -showAssignedMaterials 0\n                -showTimeEditor 1\n                -showReferenceNodes 0\n                -showReferenceMembers 0\n                -showAttributes 1\n                -showConnected 1\n                -showAnimCurvesOnly 1\n                -showMuteInfo 0\n                -organizeByLayer 1\n                -organizeByClip 1\n                -showAnimLayerWeight 1\n"
-		+ "                -autoExpandLayers 1\n                -autoExpand 1\n                -showDagOnly 0\n                -showAssets 1\n                -showContainedOnly 0\n                -showPublishedAsConnected 0\n                -showParentContainers 0\n                -showContainerContents 0\n                -ignoreDagHierarchy 0\n                -expandConnections 1\n                -showUpstreamCurves 1\n                -showUnitlessCurves 1\n                -showCompounds 0\n                -showLeafs 1\n                -showNumericAttrsOnly 1\n                -highlightActive 0\n                -autoSelectNewObjects 1\n                -doNotSelectNewObjects 0\n                -dropIsParent 1\n                -transmitFilters 1\n                -setFilter \"0\" \n                -showSetMembers 0\n                -allowMultiSelection 1\n                -alwaysToggleSelect 0\n                -directSelect 0\n                -showUfeItems 1\n                -displayMode \"DAG\" \n                -expandObjects 0\n                -setsIgnoreFilters 1\n"
-		+ "                -containersIgnoreFilters 0\n                -editAttrName 0\n                -showAttrValues 0\n                -highlightSecondary 0\n                -showUVAttrsOnly 0\n                -showTextureNodesOnly 0\n                -attrAlphaOrder \"default\" \n                -animLayerFilterOptions \"allAffecting\" \n                -sortOrder \"none\" \n                -longNames 0\n                -niceNames 1\n                -showNamespace 1\n                -showPinIcons 1\n                -mapMotionTrails 1\n                -ignoreHiddenAttribute 0\n                -ignoreOutlinerColor 0\n                -renderFilterVisible 0\n                $editorName;\n\n\t\t\t$editorName = ($panelName+\"GraphEd\");\n            animCurveEditor -e \n                -displayValues 0\n                -snapTime \"integer\" \n                -snapValue \"none\" \n                -showPlayRangeShades \"on\" \n                -lockPlayRangeShades \"off\" \n                -smoothness \"fine\" \n                -resultSamples 1\n                -resultScreenSamples 0\n"
-		+ "                -resultUpdate \"delayed\" \n                -showUpstreamCurves 1\n                -tangentScale 1\n                -tangentLineThickness 1\n                -keyMinScale 1\n                -stackedCurvesMin -1\n                -stackedCurvesMax 1\n                -stackedCurvesSpace 0.2\n                -preSelectionHighlight 0\n                -limitToSelectedCurves 0\n                -constrainDrag 0\n                -valueLinesToggle 0\n                -outliner \"graphEditor1OutlineEd\" \n                -highlightAffectedCurves 0\n                $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"dopeSheetPanel\" (localizedPanelLabel(\"Dope Sheet\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Dope Sheet\")) -mbv $menusOkayInPanels  $panelName;\n\n\t\t\t$editorName = ($panelName+\"OutlineEd\");\n            outlinerEditor -e \n                -showShapes 1\n                -showAssignedMaterials 0\n"
-		+ "                -showTimeEditor 1\n                -showReferenceNodes 0\n                -showReferenceMembers 0\n                -showAttributes 1\n                -showConnected 1\n                -showAnimCurvesOnly 1\n                -showMuteInfo 0\n                -organizeByLayer 1\n                -organizeByClip 1\n                -showAnimLayerWeight 1\n                -autoExpandLayers 1\n                -autoExpand 1\n                -showDagOnly 0\n                -showAssets 1\n                -showContainedOnly 0\n                -showPublishedAsConnected 0\n                -showParentContainers 0\n                -showContainerContents 0\n                -ignoreDagHierarchy 0\n                -expandConnections 1\n                -showUpstreamCurves 1\n                -showUnitlessCurves 0\n                -showCompounds 0\n                -showLeafs 1\n                -showNumericAttrsOnly 1\n                -highlightActive 0\n                -autoSelectNewObjects 0\n                -doNotSelectNewObjects 1\n                -dropIsParent 1\n"
-		+ "                -transmitFilters 0\n                -setFilter \"0\" \n                -showSetMembers 1\n                -allowMultiSelection 1\n                -alwaysToggleSelect 0\n                -directSelect 0\n                -showUfeItems 1\n                -displayMode \"DAG\" \n                -expandObjects 0\n                -setsIgnoreFilters 1\n                -containersIgnoreFilters 0\n                -editAttrName 0\n                -showAttrValues 0\n                -highlightSecondary 0\n                -showUVAttrsOnly 0\n                -showTextureNodesOnly 0\n                -attrAlphaOrder \"default\" \n                -animLayerFilterOptions \"allAffecting\" \n                -sortOrder \"none\" \n                -longNames 0\n                -niceNames 1\n                -showNamespace 1\n                -showPinIcons 0\n                -mapMotionTrails 1\n                -ignoreHiddenAttribute 0\n                -ignoreOutlinerColor 0\n                -renderFilterVisible 0\n                $editorName;\n\n\t\t\t$editorName = ($panelName+\"DopeSheetEd\");\n"
-		+ "            dopeSheetEditor -e \n                -displayValues 0\n                -snapTime \"none\" \n                -snapValue \"none\" \n                -outliner \"dopeSheetPanel1OutlineEd\" \n                -hierarchyBelow 0\n                -selectionWindow 0 0 0 0 \n                $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"timeEditorPanel\" (localizedPanelLabel(\"Time Editor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Time Editor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"clipEditorPanel\" (localizedPanelLabel(\"Trax Editor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Trax Editor\")) -mbv $menusOkayInPanels  $panelName;\n\n\t\t\t$editorName = clipEditorNameFromPanel($panelName);\n"
-		+ "            clipEditor -e \n                -displayValues 0\n                -snapTime \"none\" \n                -snapValue \"none\" \n                -initialized 0\n                -manageSequencer 0 \n                $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"sequenceEditorPanel\" (localizedPanelLabel(\"Camera Sequencer\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Camera Sequencer\")) -mbv $menusOkayInPanels  $panelName;\n\n\t\t\t$editorName = sequenceEditorNameFromPanel($panelName);\n            clipEditor -e \n                -displayValues 0\n                -snapTime \"none\" \n                -snapValue \"none\" \n                -initialized 0\n                -manageSequencer 1 \n                $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"hyperGraphPanel\" (localizedPanelLabel(\"Hypergraph Hierarchy\")) `;\n"
+		+ "            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 576\n            -height 353\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"modelPanel\" (localizedPanelLabel(\"Persp View\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tmodelPanel -edit -l (localizedPanelLabel(\"Persp View\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        modelEditor -e \n            -camera \"|persp1\" \n            -useInteractiveMode 0\n            -displayLights \"default\" \n            -displayAppearance \"smoothShaded\" \n            -activeOnly 0\n            -ignorePanZoom 0\n            -wireframeOnShaded 1\n            -headsUpDisplay 1\n            -holdOuts 1\n            -selectionHiliteDisplay 1\n"
+		+ "            -useDefaultMaterial 0\n            -bufferMode \"double\" \n            -twoSidedLighting 0\n            -backfaceCulling 0\n            -xray 0\n            -jointXray 1\n            -activeComponentsXray 0\n            -displayTextures 0\n            -smoothWireframe 0\n            -lineWidth 1\n            -textureAnisotropic 0\n            -textureHilight 1\n            -textureSampling 2\n            -textureDisplay \"modulate\" \n            -textureMaxSize 32768\n            -fogging 0\n            -fogSource \"fragment\" \n            -fogMode \"linear\" \n            -fogStart 0\n            -fogEnd 100\n            -fogDensity 0.1\n            -fogColor 0.5 0.5 0.5 1 \n            -depthOfFieldPreview 1\n            -maxConstantTransparency 1\n            -rendererName \"vp2Renderer\" \n            -objectFilterShowInHUD 1\n            -isFiltered 0\n            -colorResolution 256 256 \n            -bumpResolution 512 512 \n            -textureCompression 0\n            -transparencyAlgorithm \"frontAndBackCull\" \n            -transpInShadows 0\n"
+		+ "            -cullingOverride \"none\" \n            -lowQualityLighting 0\n            -maximumNumHardwareLights 1\n            -occlusionCulling 0\n            -shadingModel 0\n            -useBaseRenderer 0\n            -useReducedRenderer 0\n            -smallObjectCulling 0\n            -smallObjectThreshold -1 \n            -interactiveDisableShadows 0\n            -interactiveBackFaceCull 0\n            -sortTransparent 1\n            -controllers 1\n            -nurbsCurves 1\n            -nurbsSurfaces 1\n            -polymeshes 1\n            -subdivSurfaces 1\n            -planes 1\n            -lights 1\n            -cameras 1\n            -controlVertices 1\n            -hulls 1\n            -grid 0\n            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n"
+		+ "            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 1159\n            -height 753\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"outlinerPanel\" (localizedPanelLabel(\"ToggledOutliner\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\toutlinerPanel -edit -l (localizedPanelLabel(\"ToggledOutliner\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        outlinerEditor -e \n            -docTag \"isolOutln_fromSeln\" \n            -showShapes 0\n"
+		+ "            -showAssignedMaterials 0\n            -showTimeEditor 1\n            -showReferenceNodes 1\n            -showReferenceMembers 1\n            -showAttributes 0\n            -showConnected 0\n            -showAnimCurvesOnly 0\n            -showMuteInfo 0\n            -organizeByLayer 1\n            -organizeByClip 1\n            -showAnimLayerWeight 1\n            -autoExpandLayers 1\n            -autoExpand 0\n            -showDagOnly 1\n            -showAssets 1\n            -showContainedOnly 1\n            -showPublishedAsConnected 0\n            -showParentContainers 0\n            -showContainerContents 1\n            -ignoreDagHierarchy 0\n            -expandConnections 0\n            -showUpstreamCurves 1\n            -showUnitlessCurves 1\n            -showCompounds 1\n            -showLeafs 1\n            -showNumericAttrsOnly 0\n            -highlightActive 1\n            -autoSelectNewObjects 0\n            -doNotSelectNewObjects 0\n            -dropIsParent 1\n            -transmitFilters 0\n            -setFilter \"defaultSetFilter\" \n"
+		+ "            -showSetMembers 1\n            -allowMultiSelection 1\n            -alwaysToggleSelect 0\n            -directSelect 0\n            -isSet 0\n            -isSetMember 0\n            -showUfeItems 1\n            -displayMode \"DAG\" \n            -expandObjects 0\n            -setsIgnoreFilters 1\n            -containersIgnoreFilters 0\n            -editAttrName 0\n            -showAttrValues 0\n            -highlightSecondary 0\n            -showUVAttrsOnly 0\n            -showTextureNodesOnly 0\n            -attrAlphaOrder \"default\" \n            -animLayerFilterOptions \"allAffecting\" \n            -sortOrder \"none\" \n            -longNames 0\n            -niceNames 1\n            -selectCommand \"print(\\\"\\\")\" \n            -showNamespace 1\n            -showPinIcons 0\n            -mapMotionTrails 0\n            -ignoreHiddenAttribute 0\n            -ignoreOutlinerColor 0\n            -renderFilterVisible 0\n            -renderFilterIndex 0\n            -selectionOrder \"chronological\" \n            -expandAttribute 0\n            $editorName;\n"
+		+ "\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"outlinerPanel\" (localizedPanelLabel(\"Outliner\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\toutlinerPanel -edit -l (localizedPanelLabel(\"Outliner\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        outlinerEditor -e \n            -docTag \"isolOutln_fromSeln\" \n            -showShapes 0\n            -showAssignedMaterials 0\n            -showTimeEditor 1\n            -showReferenceNodes 0\n            -showReferenceMembers 0\n            -showAttributes 0\n            -showConnected 0\n            -showAnimCurvesOnly 0\n            -showMuteInfo 0\n            -organizeByLayer 1\n            -organizeByClip 1\n            -showAnimLayerWeight 1\n            -autoExpandLayers 1\n            -autoExpand 0\n            -showDagOnly 1\n            -showAssets 1\n            -showContainedOnly 1\n            -showPublishedAsConnected 0\n            -showParentContainers 0\n"
+		+ "            -showContainerContents 1\n            -ignoreDagHierarchy 0\n            -expandConnections 0\n            -showUpstreamCurves 1\n            -showUnitlessCurves 1\n            -showCompounds 1\n            -showLeafs 1\n            -showNumericAttrsOnly 0\n            -highlightActive 1\n            -autoSelectNewObjects 0\n            -doNotSelectNewObjects 0\n            -dropIsParent 1\n            -transmitFilters 0\n            -setFilter \"defaultSetFilter\" \n            -showSetMembers 1\n            -allowMultiSelection 1\n            -alwaysToggleSelect 0\n            -directSelect 0\n            -showUfeItems 1\n            -displayMode \"DAG\" \n            -expandObjects 0\n            -setsIgnoreFilters 1\n            -containersIgnoreFilters 0\n            -editAttrName 0\n            -showAttrValues 0\n            -highlightSecondary 0\n            -showUVAttrsOnly 0\n            -showTextureNodesOnly 0\n            -attrAlphaOrder \"default\" \n            -animLayerFilterOptions \"allAffecting\" \n            -sortOrder \"none\" \n"
+		+ "            -longNames 0\n            -niceNames 1\n            -showNamespace 1\n            -showPinIcons 0\n            -mapMotionTrails 0\n            -ignoreHiddenAttribute 0\n            -ignoreOutlinerColor 0\n            -renderFilterVisible 0\n            $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"graphEditor\" (localizedPanelLabel(\"Graph Editor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Graph Editor\")) -mbv $menusOkayInPanels  $panelName;\n\n\t\t\t$editorName = ($panelName+\"OutlineEd\");\n            outlinerEditor -e \n                -showShapes 1\n                -showAssignedMaterials 0\n                -showTimeEditor 1\n                -showReferenceNodes 0\n                -showReferenceMembers 0\n                -showAttributes 1\n                -showConnected 1\n                -showAnimCurvesOnly 1\n                -showMuteInfo 0\n                -organizeByLayer 1\n"
+		+ "                -organizeByClip 1\n                -showAnimLayerWeight 1\n                -autoExpandLayers 1\n                -autoExpand 1\n                -showDagOnly 0\n                -showAssets 1\n                -showContainedOnly 0\n                -showPublishedAsConnected 0\n                -showParentContainers 0\n                -showContainerContents 0\n                -ignoreDagHierarchy 0\n                -expandConnections 1\n                -showUpstreamCurves 1\n                -showUnitlessCurves 1\n                -showCompounds 0\n                -showLeafs 1\n                -showNumericAttrsOnly 1\n                -highlightActive 0\n                -autoSelectNewObjects 1\n                -doNotSelectNewObjects 0\n                -dropIsParent 1\n                -transmitFilters 1\n                -setFilter \"0\" \n                -showSetMembers 0\n                -allowMultiSelection 1\n                -alwaysToggleSelect 0\n                -directSelect 0\n                -showUfeItems 1\n                -displayMode \"DAG\" \n"
+		+ "                -expandObjects 0\n                -setsIgnoreFilters 1\n                -containersIgnoreFilters 0\n                -editAttrName 0\n                -showAttrValues 0\n                -highlightSecondary 0\n                -showUVAttrsOnly 0\n                -showTextureNodesOnly 0\n                -attrAlphaOrder \"default\" \n                -animLayerFilterOptions \"allAffecting\" \n                -sortOrder \"none\" \n                -longNames 0\n                -niceNames 1\n                -showNamespace 1\n                -showPinIcons 1\n                -mapMotionTrails 1\n                -ignoreHiddenAttribute 0\n                -ignoreOutlinerColor 0\n                -renderFilterVisible 0\n                $editorName;\n\n\t\t\t$editorName = ($panelName+\"GraphEd\");\n            animCurveEditor -e \n                -displayValues 0\n                -snapTime \"integer\" \n                -snapValue \"none\" \n                -showPlayRangeShades \"on\" \n                -lockPlayRangeShades \"off\" \n                -smoothness \"fine\" \n"
+		+ "                -resultSamples 1\n                -resultScreenSamples 0\n                -resultUpdate \"delayed\" \n                -showUpstreamCurves 1\n                -tangentScale 1\n                -tangentLineThickness 1\n                -keyMinScale 1\n                -stackedCurvesMin -1\n                -stackedCurvesMax 1\n                -stackedCurvesSpace 0.2\n                -preSelectionHighlight 0\n                -limitToSelectedCurves 0\n                -constrainDrag 0\n                -valueLinesToggle 0\n                -outliner \"graphEditor1OutlineEd\" \n                -highlightAffectedCurves 0\n                $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"dopeSheetPanel\" (localizedPanelLabel(\"Dope Sheet\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Dope Sheet\")) -mbv $menusOkayInPanels  $panelName;\n\n\t\t\t$editorName = ($panelName+\"OutlineEd\");\n"
+		+ "            outlinerEditor -e \n                -showShapes 1\n                -showAssignedMaterials 0\n                -showTimeEditor 1\n                -showReferenceNodes 0\n                -showReferenceMembers 0\n                -showAttributes 1\n                -showConnected 1\n                -showAnimCurvesOnly 1\n                -showMuteInfo 0\n                -organizeByLayer 1\n                -organizeByClip 1\n                -showAnimLayerWeight 1\n                -autoExpandLayers 1\n                -autoExpand 1\n                -showDagOnly 0\n                -showAssets 1\n                -showContainedOnly 0\n                -showPublishedAsConnected 0\n                -showParentContainers 0\n                -showContainerContents 0\n                -ignoreDagHierarchy 0\n                -expandConnections 1\n                -showUpstreamCurves 1\n                -showUnitlessCurves 0\n                -showCompounds 0\n                -showLeafs 1\n                -showNumericAttrsOnly 1\n                -highlightActive 0\n"
+		+ "                -autoSelectNewObjects 0\n                -doNotSelectNewObjects 1\n                -dropIsParent 1\n                -transmitFilters 0\n                -setFilter \"0\" \n                -showSetMembers 1\n                -allowMultiSelection 1\n                -alwaysToggleSelect 0\n                -directSelect 0\n                -showUfeItems 1\n                -displayMode \"DAG\" \n                -expandObjects 0\n                -setsIgnoreFilters 1\n                -containersIgnoreFilters 0\n                -editAttrName 0\n                -showAttrValues 0\n                -highlightSecondary 0\n                -showUVAttrsOnly 0\n                -showTextureNodesOnly 0\n                -attrAlphaOrder \"default\" \n                -animLayerFilterOptions \"allAffecting\" \n                -sortOrder \"none\" \n                -longNames 0\n                -niceNames 1\n                -showNamespace 1\n                -showPinIcons 0\n                -mapMotionTrails 1\n                -ignoreHiddenAttribute 0\n                -ignoreOutlinerColor 0\n"
+		+ "                -renderFilterVisible 0\n                $editorName;\n\n\t\t\t$editorName = ($panelName+\"DopeSheetEd\");\n            dopeSheetEditor -e \n                -displayValues 0\n                -snapTime \"none\" \n                -snapValue \"none\" \n                -outliner \"dopeSheetPanel1OutlineEd\" \n                -hierarchyBelow 0\n                -selectionWindow 0 0 0 0 \n                $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"timeEditorPanel\" (localizedPanelLabel(\"Time Editor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Time Editor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"clipEditorPanel\" (localizedPanelLabel(\"Trax Editor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Trax Editor\")) -mbv $menusOkayInPanels  $panelName;\n"
+		+ "\n\t\t\t$editorName = clipEditorNameFromPanel($panelName);\n            clipEditor -e \n                -displayValues 0\n                -snapTime \"none\" \n                -snapValue \"none\" \n                -initialized 0\n                -manageSequencer 0 \n                $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"sequenceEditorPanel\" (localizedPanelLabel(\"Camera Sequencer\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Camera Sequencer\")) -mbv $menusOkayInPanels  $panelName;\n\n\t\t\t$editorName = sequenceEditorNameFromPanel($panelName);\n            clipEditor -e \n                -displayValues 0\n                -snapTime \"none\" \n                -snapValue \"none\" \n                -initialized 0\n                -manageSequencer 1 \n                $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"hyperGraphPanel\" (localizedPanelLabel(\"Hypergraph Hierarchy\")) `;\n"
 		+ "\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Hypergraph Hierarchy\")) -mbv $menusOkayInPanels  $panelName;\n\n\t\t\t$editorName = ($panelName+\"HyperGraphEd\");\n            hyperGraph -e \n                -graphLayoutStyle \"hierarchicalLayout\" \n                -orientation \"horiz\" \n                -mergeConnections 0\n                -zoom 1\n                -animateTransition 0\n                -showRelationships 1\n                -showShapes 0\n                -showDeformers 0\n                -showExpressions 0\n                -showConstraints 0\n                -showConnectionFromSelected 0\n                -showConnectionToSelected 0\n                -showConstraintLabels 0\n                -showUnderworld 0\n                -showInvisible 0\n                -transitionFrames 1\n                -opaqueContainers 0\n                -freeform 0\n                -imagePosition 0 0 \n                -imageScale 1\n                -imageEnabled 0\n                -graphType \"DAG\" \n"
 		+ "                -heatMapDisplay 0\n                -updateSelection 1\n                -updateNodeAdded 1\n                -useDrawOverrideColor 0\n                -limitGraphTraversal -1\n                -range 0 0 \n                -iconSize \"smallIcons\" \n                -showCachedConnections 0\n                $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"hyperShadePanel\" (localizedPanelLabel(\"Hypershade\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Hypershade\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"visorPanel\" (localizedPanelLabel(\"Visor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Visor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n"
-		+ "\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"nodeEditorPanel\" (localizedPanelLabel(\"Node Editor\")) `;\n\tif ($nodeEditorPanelVisible || $nodeEditorWorkspaceControlOpen) {\n\t\tif (\"\" == $panelName) {\n\t\t\tif ($useSceneConfig) {\n\t\t\t\t$panelName = `scriptedPanel -unParent  -type \"nodeEditorPanel\" -l (localizedPanelLabel(\"Node Editor\")) -mbv $menusOkayInPanels `;\n\n\t\t\t$editorName = ($panelName+\"NodeEditorEd\");\n            nodeEditor -e \n                -allAttributes 0\n                -allNodes 0\n                -autoSizeNodes 1\n                -consistentNameSize 1\n                -createNodeCommand \"nodeEdCreateNodeCommand\" \n                -connectNodeOnCreation 0\n                -connectOnDrop 0\n                -copyConnectionsOnPaste 0\n                -connectionStyle \"bezier\" \n                -connectionMinSegment 0.03\n                -connectionOffset 0.03\n                -connectionRoundness 0.8\n                -connectionTension -100\n                -defaultPinnedState 0\n"
-		+ "                -additiveGraphingMode 0\n                -connectedGraphingMode 1\n                -settingsChangedCallback \"nodeEdSyncControls\" \n                -traversalDepthLimit -1\n                -keyPressCommand \"nodeEdKeyPressCommand\" \n                -nodeTitleMode \"name\" \n                -gridSnap 0\n                -gridVisibility 1\n                -crosshairOnEdgeDragging 0\n                -popupMenuScript \"nodeEdBuildPanelMenus\" \n                -showNamespace 1\n                -showShapes 1\n                -showSGShapes 0\n                -showTransforms 1\n                -useAssets 1\n                -syncedSelection 1\n                -extendToShapes 1\n                -showUnitConversions 0\n                -editorMode \"default\" \n                -hasWatchpoint 0\n                $editorName;\n\t\t\t}\n\t\t} else {\n\t\t\t$label = `panel -q -label $panelName`;\n\t\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Node Editor\")) -mbv $menusOkayInPanels  $panelName;\n\n\t\t\t$editorName = ($panelName+\"NodeEditorEd\");\n            nodeEditor -e \n"
-		+ "                -allAttributes 0\n                -allNodes 0\n                -autoSizeNodes 1\n                -consistentNameSize 1\n                -createNodeCommand \"nodeEdCreateNodeCommand\" \n                -connectNodeOnCreation 0\n                -connectOnDrop 0\n                -copyConnectionsOnPaste 0\n                -connectionStyle \"bezier\" \n                -connectionMinSegment 0.03\n                -connectionOffset 0.03\n                -connectionRoundness 0.8\n                -connectionTension -100\n                -defaultPinnedState 0\n                -additiveGraphingMode 0\n                -connectedGraphingMode 1\n                -settingsChangedCallback \"nodeEdSyncControls\" \n                -traversalDepthLimit -1\n                -keyPressCommand \"nodeEdKeyPressCommand\" \n                -nodeTitleMode \"name\" \n                -gridSnap 0\n                -gridVisibility 1\n                -crosshairOnEdgeDragging 0\n                -popupMenuScript \"nodeEdBuildPanelMenus\" \n                -showNamespace 1\n"
-		+ "                -showShapes 1\n                -showSGShapes 0\n                -showTransforms 1\n                -useAssets 1\n                -syncedSelection 1\n                -extendToShapes 1\n                -showUnitConversions 0\n                -editorMode \"default\" \n                -hasWatchpoint 0\n                $editorName;\n\t\t\tif (!$useSceneConfig) {\n\t\t\t\tpanel -e -l $label $panelName;\n\t\t\t}\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"createNodePanel\" (localizedPanelLabel(\"Create Node\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Create Node\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"polyTexturePlacementPanel\" (localizedPanelLabel(\"UV Editor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"UV Editor\")) -mbv $menusOkayInPanels  $panelName;\n"
-		+ "\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"renderWindowPanel\" (localizedPanelLabel(\"Render View\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Render View\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"shapePanel\" (localizedPanelLabel(\"Shape Editor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tshapePanel -edit -l (localizedPanelLabel(\"Shape Editor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"posePanel\" (localizedPanelLabel(\"Pose Editor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tposePanel -edit -l (localizedPanelLabel(\"Pose Editor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n"
-		+ "\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"dynRelEdPanel\" (localizedPanelLabel(\"Dynamic Relationships\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Dynamic Relationships\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"relationshipPanel\" (localizedPanelLabel(\"Relationship Editor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Relationship Editor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"referenceEditorPanel\" (localizedPanelLabel(\"Reference Editor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Reference Editor\")) -mbv $menusOkayInPanels  $panelName;\n"
-		+ "\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"dynPaintScriptedPanelType\" (localizedPanelLabel(\"Paint Effects\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Paint Effects\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"scriptEditorPanel\" (localizedPanelLabel(\"Script Editor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Script Editor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"profilerPanel\" (localizedPanelLabel(\"Profiler Tool\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Profiler Tool\")) -mbv $menusOkayInPanels  $panelName;\n"
-		+ "\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"contentBrowserPanel\" (localizedPanelLabel(\"Content Browser\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Content Browser\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"Stereo\" (localizedPanelLabel(\"Stereo\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Stereo\")) -mbv $menusOkayInPanels  $panelName;\n{ string $editorName = ($panelName+\"Editor\");\n            stereoCameraView -e \n                -editorChanged \"updateModelPanelBar\" \n                -camera \"|persp\" \n                -useInteractiveMode 0\n                -displayLights \"default\" \n                -displayAppearance \"wireframe\" \n                -activeOnly 0\n                -ignorePanZoom 0\n"
-		+ "                -wireframeOnShaded 0\n                -headsUpDisplay 1\n                -holdOuts 1\n                -selectionHiliteDisplay 1\n                -useDefaultMaterial 0\n                -bufferMode \"double\" \n                -twoSidedLighting 1\n                -backfaceCulling 0\n                -xray 0\n                -jointXray 0\n                -activeComponentsXray 0\n                -displayTextures 0\n                -smoothWireframe 0\n                -lineWidth 1\n                -textureAnisotropic 0\n                -textureHilight 1\n                -textureSampling 2\n                -textureDisplay \"modulate\" \n                -textureMaxSize 32768\n                -fogging 0\n                -fogSource \"fragment\" \n                -fogMode \"linear\" \n                -fogStart 0\n                -fogEnd 100\n                -fogDensity 0.1\n                -fogColor 0.5 0.5 0.5 1 \n                -depthOfFieldPreview 1\n                -maxConstantTransparency 1\n                -objectFilterShowInHUD 1\n                -isFiltered 0\n"
-		+ "                -colorResolution 4 4 \n                -bumpResolution 4 4 \n                -textureCompression 0\n                -transparencyAlgorithm \"frontAndBackCull\" \n                -transpInShadows 0\n                -cullingOverride \"none\" \n                -lowQualityLighting 0\n                -maximumNumHardwareLights 0\n                -occlusionCulling 0\n                -shadingModel 0\n                -useBaseRenderer 0\n                -useReducedRenderer 0\n                -smallObjectCulling 0\n                -smallObjectThreshold -1 \n                -interactiveDisableShadows 0\n                -interactiveBackFaceCull 0\n                -sortTransparent 1\n                -controllers 1\n                -nurbsCurves 1\n                -nurbsSurfaces 1\n                -polymeshes 1\n                -subdivSurfaces 1\n                -planes 1\n                -lights 1\n                -cameras 1\n                -controlVertices 1\n                -hulls 1\n                -grid 1\n                -imagePlane 1\n"
-		+ "                -joints 1\n                -ikHandles 1\n                -deformers 1\n                -dynamics 1\n                -particleInstancers 1\n                -fluids 1\n                -hairSystems 1\n                -follicles 1\n                -nCloths 1\n                -nParticles 1\n                -nRigids 1\n                -dynamicConstraints 1\n                -locators 1\n                -manipulators 1\n                -pluginShapes 1\n                -dimensions 1\n                -handles 1\n                -pivots 1\n                -textures 1\n                -strokes 1\n                -motionTrails 1\n                -clipGhosts 1\n                -bluePencil 1\n                -greasePencils 0\n                -excludeObjectPreset \"All\" \n                -shadows 0\n                -captureSequenceNumber -1\n                -width 0\n                -height 0\n                -sceneRenderFilter 0\n                -displayMode \"centerEye\" \n                -viewColor 0 0 0 1 \n                -useCustomBackground 1\n"
-		+ "                $editorName;\n            stereoCameraView -e -viewSelected 0 $editorName; };\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\tif ($useSceneConfig) {\n        string $configName = `getPanel -cwl (localizedPanelLabel(\"Current Layout\"))`;\n        if (\"\" != $configName) {\n\t\t\tpanelConfiguration -edit -label (localizedPanelLabel(\"Current Layout\")) \n\t\t\t\t-userCreated false\n\t\t\t\t-defaultImage \"vacantCell.xP:/\"\n\t\t\t\t-image \"\"\n\t\t\t\t-sc false\n\t\t\t\t-configString \"global string $gMainPane; paneLayout -e -cn \\\"single\\\" -ps 1 100 100 $gMainPane;\"\n\t\t\t\t-removeAllPanels\n\t\t\t\t-ap false\n\t\t\t\t\t(localizedPanelLabel(\"Persp View\")) \n\t\t\t\t\t\"modelPanel\"\n"
+		+ "\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"nodeEditorPanel\" (localizedPanelLabel(\"Node Editor\")) `;\n\tif ($nodeEditorPanelVisible || $nodeEditorWorkspaceControlOpen) {\n\t\tif (\"\" == $panelName) {\n\t\t\tif ($useSceneConfig) {\n\t\t\t\t$panelName = `scriptedPanel -unParent  -type \"nodeEditorPanel\" -l (localizedPanelLabel(\"Node Editor\")) -mbv $menusOkayInPanels `;\n\n\t\t\t$editorName = ($panelName+\"NodeEditorEd\");\n            nodeEditor -e \n                -allAttributes 0\n                -allNodes 0\n                -autoSizeNodes 1\n                -consistentNameSize 1\n                -createNodeCommand \"nodeEdCreateNodeCommand\" \n                -connectNodeOnCreation 0\n                -connectOnDrop 0\n                -copyConnectionsOnPaste 0\n                -connectionStyle \"bezier\" \n                -defaultPinnedState 0\n                -additiveGraphingMode 0\n                -connectedGraphingMode 1\n                -settingsChangedCallback \"nodeEdSyncControls\" \n                -traversalDepthLimit 0\n"
+		+ "                -keyPressCommand \"nodeEdKeyPressCommand\" \n                -nodeTitleMode \"name\" \n                -gridSnap 0\n                -gridVisibility 1\n                -crosshairOnEdgeDragging 0\n                -popupMenuScript \"nodeEdBuildPanelMenus\" \n                -showNamespace 1\n                -showShapes 1\n                -showSGShapes 0\n                -showTransforms 1\n                -useAssets 1\n                -syncedSelection 1\n                -extendToShapes 1\n                -showUnitConversions 0\n                -editorMode \"default\" \n                -hasWatchpoint 0\n                $editorName;\n\t\t\t}\n\t\t} else {\n\t\t\t$label = `panel -q -label $panelName`;\n\t\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Node Editor\")) -mbv $menusOkayInPanels  $panelName;\n\n\t\t\t$editorName = ($panelName+\"NodeEditorEd\");\n            nodeEditor -e \n                -allAttributes 0\n                -allNodes 0\n                -autoSizeNodes 1\n                -consistentNameSize 1\n                -createNodeCommand \"nodeEdCreateNodeCommand\" \n"
+		+ "                -connectNodeOnCreation 0\n                -connectOnDrop 0\n                -copyConnectionsOnPaste 0\n                -connectionStyle \"bezier\" \n                -defaultPinnedState 0\n                -additiveGraphingMode 0\n                -connectedGraphingMode 1\n                -settingsChangedCallback \"nodeEdSyncControls\" \n                -traversalDepthLimit 0\n                -keyPressCommand \"nodeEdKeyPressCommand\" \n                -nodeTitleMode \"name\" \n                -gridSnap 0\n                -gridVisibility 1\n                -crosshairOnEdgeDragging 0\n                -popupMenuScript \"nodeEdBuildPanelMenus\" \n                -showNamespace 1\n                -showShapes 1\n                -showSGShapes 0\n                -showTransforms 1\n                -useAssets 1\n                -syncedSelection 1\n                -extendToShapes 1\n                -showUnitConversions 0\n                -editorMode \"default\" \n                -hasWatchpoint 0\n                $editorName;\n\t\t\tif (!$useSceneConfig) {\n"
+		+ "\t\t\t\tpanel -e -l $label $panelName;\n\t\t\t}\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"createNodePanel\" (localizedPanelLabel(\"Create Node\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Create Node\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"polyTexturePlacementPanel\" (localizedPanelLabel(\"UV Editor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"UV Editor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"renderWindowPanel\" (localizedPanelLabel(\"Render View\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Render View\")) -mbv $menusOkayInPanels  $panelName;\n"
+		+ "\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"shapePanel\" (localizedPanelLabel(\"Shape Editor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tshapePanel -edit -l (localizedPanelLabel(\"Shape Editor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"posePanel\" (localizedPanelLabel(\"Pose Editor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tposePanel -edit -l (localizedPanelLabel(\"Pose Editor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"dynRelEdPanel\" (localizedPanelLabel(\"Dynamic Relationships\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Dynamic Relationships\")) -mbv $menusOkayInPanels  $panelName;\n"
+		+ "\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"relationshipPanel\" (localizedPanelLabel(\"Relationship Editor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Relationship Editor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"referenceEditorPanel\" (localizedPanelLabel(\"Reference Editor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Reference Editor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"dynPaintScriptedPanelType\" (localizedPanelLabel(\"Paint Effects\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Paint Effects\")) -mbv $menusOkayInPanels  $panelName;\n"
+		+ "\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"scriptEditorPanel\" (localizedPanelLabel(\"Script Editor\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Script Editor\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"profilerPanel\" (localizedPanelLabel(\"Profiler Tool\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Profiler Tool\")) -mbv $menusOkayInPanels  $panelName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"contentBrowserPanel\" (localizedPanelLabel(\"Content Browser\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Content Browser\")) -mbv $menusOkayInPanels  $panelName;\n"
+		+ "\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextScriptedPanel \"Stereo\" (localizedPanelLabel(\"Stereo\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Stereo\")) -mbv $menusOkayInPanels  $panelName;\n{ string $editorName = ($panelName+\"Editor\");\n            stereoCameraView -e \n                -editorChanged \"updateModelPanelBar\" \n                -camera \"|persp\" \n                -useInteractiveMode 0\n                -displayLights \"default\" \n                -displayAppearance \"wireframe\" \n                -activeOnly 0\n                -ignorePanZoom 0\n                -wireframeOnShaded 0\n                -headsUpDisplay 1\n                -holdOuts 1\n                -selectionHiliteDisplay 1\n                -useDefaultMaterial 0\n                -bufferMode \"double\" \n                -twoSidedLighting 1\n                -backfaceCulling 0\n                -xray 0\n                -jointXray 0\n"
+		+ "                -activeComponentsXray 0\n                -displayTextures 0\n                -smoothWireframe 0\n                -lineWidth 1\n                -textureAnisotropic 0\n                -textureHilight 1\n                -textureSampling 2\n                -textureDisplay \"modulate\" \n                -textureMaxSize 32768\n                -fogging 0\n                -fogSource \"fragment\" \n                -fogMode \"linear\" \n                -fogStart 0\n                -fogEnd 100\n                -fogDensity 0.1\n                -fogColor 0.5 0.5 0.5 1 \n                -depthOfFieldPreview 1\n                -maxConstantTransparency 1\n                -objectFilterShowInHUD 1\n                -isFiltered 0\n                -colorResolution 4 4 \n                -bumpResolution 4 4 \n                -textureCompression 0\n                -transparencyAlgorithm \"frontAndBackCull\" \n                -transpInShadows 0\n                -cullingOverride \"none\" \n                -lowQualityLighting 0\n                -maximumNumHardwareLights 0\n"
+		+ "                -occlusionCulling 0\n                -shadingModel 0\n                -useBaseRenderer 0\n                -useReducedRenderer 0\n                -smallObjectCulling 0\n                -smallObjectThreshold -1 \n                -interactiveDisableShadows 0\n                -interactiveBackFaceCull 0\n                -sortTransparent 1\n                -controllers 1\n                -nurbsCurves 1\n                -nurbsSurfaces 1\n                -polymeshes 1\n                -subdivSurfaces 1\n                -planes 1\n                -lights 1\n                -cameras 1\n                -controlVertices 1\n                -hulls 1\n                -grid 1\n                -imagePlane 1\n                -joints 1\n                -ikHandles 1\n                -deformers 1\n                -dynamics 1\n                -particleInstancers 1\n                -fluids 1\n                -hairSystems 1\n                -follicles 1\n                -nCloths 1\n                -nParticles 1\n                -nRigids 1\n                -dynamicConstraints 1\n"
+		+ "                -locators 1\n                -manipulators 1\n                -pluginShapes 1\n                -dimensions 1\n                -handles 1\n                -pivots 1\n                -textures 1\n                -strokes 1\n                -motionTrails 1\n                -clipGhosts 1\n                -bluePencil 1\n                -greasePencils 0\n                -excludeObjectPreset \"All\" \n                -shadows 0\n                -captureSequenceNumber -1\n                -width 0\n                -height 0\n                -sceneRenderFilter 0\n                -displayMode \"centerEye\" \n                -viewColor 0 0 0 1 \n                -useCustomBackground 1\n                $editorName;\n            stereoCameraView -e -viewSelected 0 $editorName; };\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\tif ($useSceneConfig) {\n        string $configName = `getPanel -cwl (localizedPanelLabel(\"Current Layout\"))`;\n        if (\"\" != $configName) {\n\t\t\tpanelConfiguration -edit -label (localizedPanelLabel(\"Current Layout\")) \n"
+		+ "\t\t\t\t-userCreated false\n\t\t\t\t-defaultImage \"vacantCell.xP:/\"\n\t\t\t\t-image \"\"\n\t\t\t\t-sc false\n\t\t\t\t-configString \"global string $gMainPane; paneLayout -e -cn \\\"single\\\" -ps 1 100 100 $gMainPane;\"\n\t\t\t\t-removeAllPanels\n\t\t\t\t-ap false\n\t\t\t\t\t(localizedPanelLabel(\"Persp View\")) \n\t\t\t\t\t\"modelPanel\"\n"
 		+ "\t\t\t\t\t\"$panelName = `modelPanel -unParent -l (localizedPanelLabel(\\\"Persp View\\\")) -mbv $menusOkayInPanels `;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -camera \\\"|persp1\\\" \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 1\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 0\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 1\\n    -activeComponentsXray 0\\n    -displayTextures 0\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 32768\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 1\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 0\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 1\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 1159\\n    -height 753\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName\"\n"
 		+ "\t\t\t\t\t\"modelPanel -edit -l (localizedPanelLabel(\\\"Persp View\\\")) -mbv $menusOkayInPanels  $panelName;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -camera \\\"|persp1\\\" \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 1\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 0\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 1\\n    -activeComponentsXray 0\\n    -displayTextures 0\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 32768\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 1\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 0\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 1\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 1159\\n    -height 753\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName\"\n"
 		+ "\t\t\t\t$configName;\n\n            setNamedPanelLayout (localizedPanelLabel(\"Current Layout\"));\n        }\n\n        panelHistory -e -clear mainPanelHistory;\n        sceneUIReplacement -clear;\n\t}\n\n\ngrid -spacing 5 -size 12 -divisions 5 -displayAxes yes -displayGridLines yes -displayDivisionLines yes -displayPerspectiveLabels no -displayOrthographicLabels no -displayAxesBold yes -perspectiveLabelPosition axis -orthographicLabelPosition edge;\nviewManip -drawCompass 0 -compassAngle 0 -frontParameters \"\" -homeParameters \"\" -selectionLockParameters \"\";\n}\n");
@@ -25255,6 +26411,7 @@ createNode place2dTexture -n "place2dTexture3";
 	rename -uid "10C44A23-46F2-0B40-A02D-9591AA608444";
 createNode displayLayer -n "Skeleton_Layer";
 	rename -uid "8988311A-4241-E0DA-D34F-8EB9F8DE8223";
+	setAttr ".dt" 1;
 	setAttr ".ufem" -type "stringArray" 0  ;
 	setAttr ".do" 1;
 createNode shadingEngine -n "ProxyModelSG1";
@@ -25707,168 +26864,87 @@ createNode displayLayer -n "Ctrl_Layer";
 	rename -uid "DA408BA7-4C9D-5001-D78E-839F7BB097E3";
 	setAttr ".ufem" -type "stringArray" 0  ;
 	setAttr ".do" 3;
+createNode multiplyDivide -n "R_Forearm_Twist_MD";
+	rename -uid "3217C89C-4526-BD3F-5F26-4CA59EECF20E";
+	setAttr ".i2" -type "float3" 0.5 1 1 ;
+createNode unitConversion -n "unitConversion1";
+	rename -uid "2279B22F-4927-56F5-5D62-FF8D29DC5F2A";
+	setAttr ".cf" 57.295779513082323;
+createNode unitConversion -n "unitConversion2";
+	rename -uid "63F23087-4CB7-655C-719F-2B9589681E8F";
+	setAttr ".cf" 0.017453292519943295;
+createNode multiplyDivide -n "L_Forearm_Twist_MD";
+	rename -uid "6A1C2876-4C36-8042-61C1-64AF8273AACF";
+	setAttr ".i2" -type "float3" 0.5 1 1 ;
+createNode unitConversion -n "unitConversion3";
+	rename -uid "307DF237-4E40-E532-FD18-9297CBCA8B24";
+	setAttr ".cf" 57.295779513082323;
+createNode unitConversion -n "unitConversion4";
+	rename -uid "FCC5CECC-49D4-C40F-80F2-9CACB3D8B0E3";
+	setAttr ".cf" 0.017453292519943295;
+createNode multiplyDivide -n "L_Upper_Arm_IK_Twist_MD";
+	rename -uid "56A44396-4115-7F41-B872-94AE5B29E341";
+	setAttr ".i2" -type "float3" 0.5 1 1 ;
+createNode multiplyDivide -n "R_Upper_Arm_IK_Twist_MD";
+	rename -uid "EC7EBC99-472A-14A7-4E51-82BC940B4E25";
+	setAttr ".i2" -type "float3" 0.5 1 1 ;
+createNode unitConversion -n "unitConversion5";
+	rename -uid "216E1995-43B3-FAB6-A932-9CA4FD4FAB99";
+	setAttr ".cf" 57.295779513082323;
+createNode unitConversion -n "unitConversion6";
+	rename -uid "EF673E7D-425F-C578-4C5E-F1879EB2DA3B";
+	setAttr ".cf" 0.017453292519943295;
+createNode unitConversion -n "unitConversion7";
+	rename -uid "1EC95F12-4250-CFA5-1022-27843E591579";
+	setAttr ".cf" 0.017453292519943295;
+createNode unitConversion -n "unitConversion8";
+	rename -uid "7D6A27E1-4358-57C7-FEA1-E2B8EF70D91E";
+	setAttr ".cf" 57.295779513082323;
+createNode multiplyDivide -n "R_Upper_Arm_Twist_Corrective_MD1";
+	rename -uid "A484E34E-4F4F-C356-AF31-74BCED2E08C7";
+	setAttr ".i2" -type "float3" 0.1 1 1 ;
+createNode multiplyDivide -n "R_Upper_Arm_Twist_Corrective_MD";
+	rename -uid "D55509F4-4808-F555-84ED-7C842E559138";
+	setAttr ".i2" -type "float3" 0.1 1 1 ;
+createNode unitConversion -n "unitConversion9";
+	rename -uid "E0F11648-427F-196F-685E-D98590480167";
+	setAttr ".cf" 57.295779513082323;
+createNode unitConversion -n "unitConversion10";
+	rename -uid "AEF683D7-46FE-EB91-D870-DAA00071A87B";
+	setAttr ".cf" 0.017453292519943295;
+createNode unitConversion -n "unitConversion11";
+	rename -uid "77EEE3E3-489C-D4C8-BD38-29AA4C03AA91";
+	setAttr ".cf" 57.295779513082323;
+createNode unitConversion -n "unitConversion12";
+	rename -uid "EFD0AEB4-40D9-1D50-F115-AA8EA40EF8A1";
+	setAttr ".cf" 0.017453292519943295;
 createNode nodeGraphEditorInfo -n "MayaNodeEditorSavedTabsInfo";
-	rename -uid "6BD2D17D-4CCD-7815-A5E3-22B6B4F0D032";
+	rename -uid "898812FE-4171-146A-C383-EE8B8BEC0297";
 	setAttr ".tgi[0].tn" -type "string" "Untitled_1";
-	setAttr ".tgi[0].vl" -type "double2" -4396.9208879446132 -2762.6021915866713 ;
-	setAttr ".tgi[0].vh" -type "double2" -3154.6940320318358 -1654.8839761230479 ;
-	setAttr -s 52 ".tgi[0].ni";
-	setAttr ".tgi[0].ni[0].x" -2240;
-	setAttr ".tgi[0].ni[0].y" -2555.71435546875;
+	setAttr ".tgi[0].vl" -type "double2" -4605.1723830915062 -3290.9783868499144 ;
+	setAttr ".tgi[0].vh" -type "double2" -2760.5039758008311 -2509.6379468191512 ;
+	setAttr -s 7 ".tgi[0].ni";
+	setAttr ".tgi[0].ni[0].x" -3727.8779296875;
+	setAttr ".tgi[0].ni[0].y" -2576.21826171875;
 	setAttr ".tgi[0].ni[0].nvs" 18304;
-	setAttr ".tgi[0].ni[1].x" -5557.14306640625;
-	setAttr ".tgi[0].ni[1].y" -1911.4285888671875;
+	setAttr ".tgi[0].ni[1].x" -3446.64599609375;
+	setAttr ".tgi[0].ni[1].y" -2572.96923828125;
 	setAttr ".tgi[0].ni[1].nvs" 18304;
-	setAttr ".tgi[0].ni[2].x" -3951.428466796875;
-	setAttr ".tgi[0].ni[2].y" -2345.71435546875;
+	setAttr ".tgi[0].ni[2].x" -3453.05029296875;
+	setAttr ".tgi[0].ni[2].y" -3029.166748046875;
 	setAttr ".tgi[0].ni[2].nvs" 18306;
-	setAttr ".tgi[0].ni[3].x" -3284.28564453125;
-	setAttr ".tgi[0].ni[3].y" -2362.857177734375;
-	setAttr ".tgi[0].ni[3].nvs" 18304;
-	setAttr ".tgi[0].ni[4].x" -4880;
-	setAttr ".tgi[0].ni[4].y" -2358.571533203125;
+	setAttr ".tgi[0].ni[3].x" -3795.393310546875;
+	setAttr ".tgi[0].ni[3].y" -2855.1845703125;
+	setAttr ".tgi[0].ni[3].nvs" 18306;
+	setAttr ".tgi[0].ni[4].x" -4001.7978515625;
+	setAttr ".tgi[0].ni[4].y" -2614.144287109375;
 	setAttr ".tgi[0].ni[4].nvs" 18304;
-	setAttr ".tgi[0].ni[5].x" -3946.04296875;
-	setAttr ".tgi[0].ni[5].y" -2005.384765625;
+	setAttr ".tgi[0].ni[5].x" -4153.64208984375;
+	setAttr ".tgi[0].ni[5].y" -2900.803955078125;
 	setAttr ".tgi[0].ni[5].nvs" 18306;
-	setAttr ".tgi[0].ni[6].x" -5865.71435546875;
-	setAttr ".tgi[0].ni[6].y" -1915.7142333984375;
+	setAttr ".tgi[0].ni[6].x" -3078.571533203125;
+	setAttr ".tgi[0].ni[6].y" -2867.142822265625;
 	setAttr ".tgi[0].ni[6].nvs" 18304;
-	setAttr ".tgi[0].ni[7].x" -4880;
-	setAttr ".tgi[0].ni[7].y" -2200;
-	setAttr ".tgi[0].ni[7].nvs" 18304;
-	setAttr ".tgi[0].ni[8].x" -5492.4208984375;
-	setAttr ".tgi[0].ni[8].y" -2260;
-	setAttr ".tgi[0].ni[8].nvs" 18304;
-	setAttr ".tgi[0].ni[9].x" -3315.71435546875;
-	setAttr ".tgi[0].ni[9].y" -1870;
-	setAttr ".tgi[0].ni[9].nvs" 18304;
-	setAttr ".tgi[0].ni[10].x" -4571.53857421875;
-	setAttr ".tgi[0].ni[10].y" -2277.142822265625;
-	setAttr ".tgi[0].ni[10].nvs" 18304;
-	setAttr ".tgi[0].ni[11].x" -2637.142822265625;
-	setAttr ".tgi[0].ni[11].y" -1814.2857666015625;
-	setAttr ".tgi[0].ni[11].nvs" 18304;
-	setAttr ".tgi[0].ni[12].x" -4575.49462890625;
-	setAttr ".tgi[0].ni[12].y" -2179.44580078125;
-	setAttr ".tgi[0].ni[12].nvs" 18304;
-	setAttr ".tgi[0].ni[13].x" -2608.571533203125;
-	setAttr ".tgi[0].ni[13].y" -2324.28564453125;
-	setAttr ".tgi[0].ni[13].nvs" 18304;
-	setAttr ".tgi[0].ni[14].x" -5250;
-	setAttr ".tgi[0].ni[14].y" -1964.2857666015625;
-	setAttr ".tgi[0].ni[14].nvs" 18304;
-	setAttr ".tgi[0].ni[15].x" -1932.857177734375;
-	setAttr ".tgi[0].ni[15].y" -1708.5714111328125;
-	setAttr ".tgi[0].ni[15].nvs" 18304;
-	setAttr ".tgi[0].ni[16].x" -4318.5712890625;
-	setAttr ".tgi[0].ni[16].y" -1990;
-	setAttr ".tgi[0].ni[16].nvs" 18304;
-	setAttr ".tgi[0].ni[17].x" -2977.142822265625;
-	setAttr ".tgi[0].ni[17].y" -2318.571533203125;
-	setAttr ".tgi[0].ni[17].nvs" 18304;
-	setAttr ".tgi[0].ni[18].x" -1932.857177734375;
-	setAttr ".tgi[0].ni[18].y" -2555.71435546875;
-	setAttr ".tgi[0].ni[18].nvs" 18304;
-	setAttr ".tgi[0].ni[19].x" -5803.29345703125;
-	setAttr ".tgi[0].ni[19].y" -2271.428466796875;
-	setAttr ".tgi[0].ni[19].nvs" 18304;
-	setAttr ".tgi[0].ni[20].x" -2301.428466796875;
-	setAttr ".tgi[0].ni[20].y" -2324.28564453125;
-	setAttr ".tgi[0].ni[20].nvs" 18304;
-	setAttr ".tgi[0].ni[21].x" -2330;
-	setAttr ".tgi[0].ni[21].y" -2001.4285888671875;
-	setAttr ".tgi[0].ni[21].nvs" 18304;
-	setAttr ".tgi[0].ni[22].x" -4942.85693359375;
-	setAttr ".tgi[0].ni[22].y" -1962.9765625;
-	setAttr ".tgi[0].ni[22].nvs" 18304;
-	setAttr ".tgi[0].ni[23].x" -1932.857177734375;
-	setAttr ".tgi[0].ni[23].y" -2685.71435546875;
-	setAttr ".tgi[0].ni[23].nvs" 18304;
-	setAttr ".tgi[0].ni[24].x" -3654.459716796875;
-	setAttr ".tgi[0].ni[24].y" -1901.0009765625;
-	setAttr ".tgi[0].ni[24].nvs" 18306;
-	setAttr ".tgi[0].ni[25].x" -6108.5712890625;
-	setAttr ".tgi[0].ni[25].y" -2390;
-	setAttr ".tgi[0].ni[25].nvs" 18304;
-	setAttr ".tgi[0].ni[26].x" -5242.5400390625;
-	setAttr ".tgi[0].ni[26].y" -1860.9921875;
-	setAttr ".tgi[0].ni[26].nvs" 18304;
-	setAttr ".tgi[0].ni[27].x" -1932.857177734375;
-	setAttr ".tgi[0].ni[27].y" -1810;
-	setAttr ".tgi[0].ni[27].nvs" 18304;
-	setAttr ".tgi[0].ni[28].x" -5187.14306640625;
-	setAttr ".tgi[0].ni[28].y" -2242.857177734375;
-	setAttr ".tgi[0].ni[28].nvs" 18304;
-	setAttr ".tgi[0].ni[29].x" -2547.142822265625;
-	setAttr ".tgi[0].ni[29].y" -2555.71435546875;
-	setAttr ".tgi[0].ni[29].nvs" 18304;
-	setAttr ".tgi[0].ni[30].x" -1932.857177734375;
-	setAttr ".tgi[0].ni[30].y" -1911.4285888671875;
-	setAttr ".tgi[0].ni[30].nvs" 18304;
-	setAttr ".tgi[0].ni[31].x" -3644.28564453125;
-	setAttr ".tgi[0].ni[31].y" -2405.71435546875;
-	setAttr ".tgi[0].ni[31].nvs" 18304;
-	setAttr ".tgi[0].ni[32].x" -2330;
-	setAttr ".tgi[0].ni[32].y" -1812.857177734375;
-	setAttr ".tgi[0].ni[32].nvs" 18304;
-	setAttr ".tgi[0].ni[33].x" -3008.571533203125;
-	setAttr ".tgi[0].ni[33].y" -1817.142822265625;
-	setAttr ".tgi[0].ni[33].nvs" 18304;
-	setAttr ".tgi[0].ni[34].x" -1932.857177734375;
-	setAttr ".tgi[0].ni[34].y" -2012.857177734375;
-	setAttr ".tgi[0].ni[34].nvs" 18304;
-	setAttr ".tgi[0].ni[35].x" -2330;
-	setAttr ".tgi[0].ni[35].y" -1711.4285888671875;
-	setAttr ".tgi[0].ni[35].nvs" 18304;
-	setAttr ".tgi[0].ni[36].x" -4942.85693359375;
-	setAttr ".tgi[0].ni[36].y" -2070;
-	setAttr ".tgi[0].ni[36].nvs" 18304;
-	setAttr ".tgi[0].ni[37].x" -2608.571533203125;
-	setAttr ".tgi[0].ni[37].y" -2222.857177734375;
-	setAttr ".tgi[0].ni[37].nvs" 18304;
-	setAttr ".tgi[0].ni[38].x" -3424.696044921875;
-	setAttr ".tgi[0].ni[38].y" -2086.997314453125;
-	setAttr ".tgi[0].ni[38].nvs" 18306;
-	setAttr ".tgi[0].ni[39].x" -3677.142822265625;
-	setAttr ".tgi[0].ni[39].y" -1840;
-	setAttr ".tgi[0].ni[39].nvs" 18304;
-	setAttr ".tgi[0].ni[40].x" -1932.857177734375;
-	setAttr ".tgi[0].ni[40].y" -2222.857177734375;
-	setAttr ".tgi[0].ni[40].nvs" 18304;
-	setAttr ".tgi[0].ni[41].x" -4625.71435546875;
-	setAttr ".tgi[0].ni[41].y" -2017.142822265625;
-	setAttr ".tgi[0].ni[41].nvs" 18304;
-	setAttr ".tgi[0].ni[42].x" -2637.142822265625;
-	setAttr ".tgi[0].ni[42].y" -1991.4285888671875;
-	setAttr ".tgi[0].ni[42].nvs" 18304;
-	setAttr ".tgi[0].ni[43].x" -4263.84619140625;
-	setAttr ".tgi[0].ni[43].y" -2338.13232421875;
-	setAttr ".tgi[0].ni[43].nvs" 18304;
-	setAttr ".tgi[0].ni[44].x" -6174.72216796875;
-	setAttr ".tgi[0].ni[44].y" -1918.5714111328125;
-	setAttr ".tgi[0].ni[44].nvs" 18304;
-	setAttr ".tgi[0].ni[45].x" -2301.428466796875;
-	setAttr ".tgi[0].ni[45].y" -2222.857177734375;
-	setAttr ".tgi[0].ni[45].nvs" 18304;
-	setAttr ".tgi[0].ni[46].x" -6474.4052734375;
-	setAttr ".tgi[0].ni[46].y" -1935.7142333984375;
-	setAttr ".tgi[0].ni[46].nvs" 18304;
-	setAttr ".tgi[0].ni[47].x" -1932.857177734375;
-	setAttr ".tgi[0].ni[47].y" -2324.28564453125;
-	setAttr ".tgi[0].ni[47].nvs" 18304;
-	setAttr ".tgi[0].ni[48].x" -1932.857177734375;
-	setAttr ".tgi[0].ni[48].y" -2425.71435546875;
-	setAttr ".tgi[0].ni[48].nvs" 18304;
-	setAttr ".tgi[0].ni[49].x" -4131.4287109375;
-	setAttr ".tgi[0].ni[49].y" -1785.7142333984375;
-	setAttr ".tgi[0].ni[49].nvs" 18304;
-	setAttr ".tgi[0].ni[50].x" -3548.571533203125;
-	setAttr ".tgi[0].ni[50].y" -2587.142822265625;
-	setAttr ".tgi[0].ni[50].nvs" 18304;
-	setAttr ".tgi[0].ni[51].x" -3868.571533203125;
-	setAttr ".tgi[0].ni[51].y" -1684.2857666015625;
-	setAttr ".tgi[0].ni[51].nvs" 18304;
 select -ne :time1;
 	setAttr -av -k on ".cch";
 	setAttr -av -cb on ".ihi";
@@ -25926,7 +27002,7 @@ select -ne :postProcessList1;
 	setAttr -cb on ".bnm";
 	setAttr -s 2 ".p";
 select -ne :defaultRenderUtilityList1;
-	setAttr -s 50 ".u";
+	setAttr -s 56 ".u";
 select -ne :defaultRenderingList1;
 	setAttr -k on ".ihi";
 select -ne :defaultTextureList1;
@@ -26165,6 +27241,9 @@ connectAttr "set13.mwc" "GeoShape.iog.og[13].gco";
 connectAttr "groupId11.id" "GeoShape.iog.og[15].gid";
 connectAttr "set14.mwc" "GeoShape.iog.og[15].gco";
 connectAttr "Skeleton_Layer.di" "Skeleton.do";
+connectAttr "Skeleton_scaleConstraint1.csx" "Skeleton.sx";
+connectAttr "Skeleton_scaleConstraint1.csy" "Skeleton.sy";
+connectAttr "Skeleton_scaleConstraint1.csz" "Skeleton.sz";
 connectAttr "Transform_JNT_parentConstraint1.ctx" "Transform_JNT.tx";
 connectAttr "Transform_JNT_parentConstraint1.cty" "Transform_JNT.ty";
 connectAttr "Transform_JNT_parentConstraint1.ctz" "Transform_JNT.tz";
@@ -27140,6 +28219,84 @@ connectAttr "L_Hand_CTRL.s" "L_Hand_JNT_scaleConstraint1.tg[0].ts";
 connectAttr "L_Hand_CTRL.pm" "L_Hand_JNT_scaleConstraint1.tg[0].tpm";
 connectAttr "L_Hand_JNT_scaleConstraint1.w0" "L_Hand_JNT_scaleConstraint1.tg[0].tw"
 		;
+connectAttr "L_Arm_02_RK_JNT.s" "L_Forearm_Twist_01_JNT.is";
+connectAttr "L_Forearm_Twist_01_JNT_parentConstraint1.ctx" "L_Forearm_Twist_01_JNT.tx"
+		;
+connectAttr "L_Forearm_Twist_01_JNT_parentConstraint1.cty" "L_Forearm_Twist_01_JNT.ty"
+		;
+connectAttr "L_Forearm_Twist_01_JNT_parentConstraint1.ctz" "L_Forearm_Twist_01_JNT.tz"
+		;
+connectAttr "L_Forearm_Twist_01_JNT_parentConstraint1.crx" "L_Forearm_Twist_01_JNT.rx"
+		;
+connectAttr "L_Forearm_Twist_01_JNT_parentConstraint1.cry" "L_Forearm_Twist_01_JNT.ry"
+		;
+connectAttr "L_Forearm_Twist_01_JNT_parentConstraint1.crz" "L_Forearm_Twist_01_JNT.rz"
+		;
+connectAttr "L_Forearm_Twist_01_JNT.ro" "L_Forearm_Twist_01_JNT_parentConstraint1.cro"
+		;
+connectAttr "L_Forearm_Twist_01_JNT.pim" "L_Forearm_Twist_01_JNT_parentConstraint1.cpim"
+		;
+connectAttr "L_Forearm_Twist_01_JNT.rp" "L_Forearm_Twist_01_JNT_parentConstraint1.crp"
+		;
+connectAttr "L_Forearm_Twist_01_JNT.rpt" "L_Forearm_Twist_01_JNT_parentConstraint1.crt"
+		;
+connectAttr "L_Forearm_Twist_01_JNT.jo" "L_Forearm_Twist_01_JNT_parentConstraint1.cjo"
+		;
+connectAttr "L_Forearm_Twist_Mid_Loc.t" "L_Forearm_Twist_01_JNT_parentConstraint1.tg[0].tt"
+		;
+connectAttr "L_Forearm_Twist_Mid_Loc.rp" "L_Forearm_Twist_01_JNT_parentConstraint1.tg[0].trp"
+		;
+connectAttr "L_Forearm_Twist_Mid_Loc.rpt" "L_Forearm_Twist_01_JNT_parentConstraint1.tg[0].trt"
+		;
+connectAttr "L_Forearm_Twist_Mid_Loc.r" "L_Forearm_Twist_01_JNT_parentConstraint1.tg[0].tr"
+		;
+connectAttr "L_Forearm_Twist_Mid_Loc.ro" "L_Forearm_Twist_01_JNT_parentConstraint1.tg[0].tro"
+		;
+connectAttr "L_Forearm_Twist_Mid_Loc.s" "L_Forearm_Twist_01_JNT_parentConstraint1.tg[0].ts"
+		;
+connectAttr "L_Forearm_Twist_Mid_Loc.pm" "L_Forearm_Twist_01_JNT_parentConstraint1.tg[0].tpm"
+		;
+connectAttr "L_Forearm_Twist_01_JNT_parentConstraint1.w0" "L_Forearm_Twist_01_JNT_parentConstraint1.tg[0].tw"
+		;
+connectAttr "L_Arm_02_RK_JNT.s" "L_Forearm_Twist_02_JNT.is";
+connectAttr "L_Forearm_Twist_02_JNT_parentConstraint1.ctx" "L_Forearm_Twist_02_JNT.tx"
+		;
+connectAttr "L_Forearm_Twist_02_JNT_parentConstraint1.cty" "L_Forearm_Twist_02_JNT.ty"
+		;
+connectAttr "L_Forearm_Twist_02_JNT_parentConstraint1.ctz" "L_Forearm_Twist_02_JNT.tz"
+		;
+connectAttr "L_Forearm_Twist_02_JNT_parentConstraint1.crx" "L_Forearm_Twist_02_JNT.rx"
+		;
+connectAttr "L_Forearm_Twist_02_JNT_parentConstraint1.cry" "L_Forearm_Twist_02_JNT.ry"
+		;
+connectAttr "L_Forearm_Twist_02_JNT_parentConstraint1.crz" "L_Forearm_Twist_02_JNT.rz"
+		;
+connectAttr "L_Forearm_Twist_02_JNT.ro" "L_Forearm_Twist_02_JNT_parentConstraint1.cro"
+		;
+connectAttr "L_Forearm_Twist_02_JNT.pim" "L_Forearm_Twist_02_JNT_parentConstraint1.cpim"
+		;
+connectAttr "L_Forearm_Twist_02_JNT.rp" "L_Forearm_Twist_02_JNT_parentConstraint1.crp"
+		;
+connectAttr "L_Forearm_Twist_02_JNT.rpt" "L_Forearm_Twist_02_JNT_parentConstraint1.crt"
+		;
+connectAttr "L_Forearm_Twist_02_JNT.jo" "L_Forearm_Twist_02_JNT_parentConstraint1.cjo"
+		;
+connectAttr "L_Forearm_Twist_Aim_Loc.t" "L_Forearm_Twist_02_JNT_parentConstraint1.tg[0].tt"
+		;
+connectAttr "L_Forearm_Twist_Aim_Loc.rp" "L_Forearm_Twist_02_JNT_parentConstraint1.tg[0].trp"
+		;
+connectAttr "L_Forearm_Twist_Aim_Loc.rpt" "L_Forearm_Twist_02_JNT_parentConstraint1.tg[0].trt"
+		;
+connectAttr "L_Forearm_Twist_Aim_Loc.r" "L_Forearm_Twist_02_JNT_parentConstraint1.tg[0].tr"
+		;
+connectAttr "L_Forearm_Twist_Aim_Loc.ro" "L_Forearm_Twist_02_JNT_parentConstraint1.tg[0].tro"
+		;
+connectAttr "L_Forearm_Twist_Aim_Loc.s" "L_Forearm_Twist_02_JNT_parentConstraint1.tg[0].ts"
+		;
+connectAttr "L_Forearm_Twist_Aim_Loc.pm" "L_Forearm_Twist_02_JNT_parentConstraint1.tg[0].tpm"
+		;
+connectAttr "L_Forearm_Twist_02_JNT_parentConstraint1.w0" "L_Forearm_Twist_02_JNT_parentConstraint1.tg[0].tw"
+		;
 connectAttr "L_Arm_02_RK_JNT.ro" "L_Arm_02_RK_JNT_parentConstraint1.cro";
 connectAttr "L_Arm_02_RK_JNT.pim" "L_Arm_02_RK_JNT_parentConstraint1.cpim";
 connectAttr "L_Arm_02_RK_JNT.rp" "L_Arm_02_RK_JNT_parentConstraint1.crp";
@@ -27183,6 +28340,86 @@ connectAttr "L_Arm_02_RK_JNT_scaleConstraint1.w1" "L_Arm_02_RK_JNT_scaleConstrai
 		;
 connectAttr "Transform_CTRl.LArmIKFK" "L_Arm_02_RK_JNT_scaleConstraint1.w0";
 connectAttr "L_Arm_FKIK_Rev.ox" "L_Arm_02_RK_JNT_scaleConstraint1.w1";
+connectAttr "L_Arm_01_RK_JNT.s" "L_Upper_Twist_01_JNT.is";
+connectAttr "L_Upper_Twist_01_JNT_parentConstraint1.ctx" "L_Upper_Twist_01_JNT.tx"
+		;
+connectAttr "L_Upper_Twist_01_JNT_parentConstraint1.cty" "L_Upper_Twist_01_JNT.ty"
+		;
+connectAttr "L_Upper_Twist_01_JNT_parentConstraint1.ctz" "L_Upper_Twist_01_JNT.tz"
+		;
+connectAttr "L_Upper_Twist_01_JNT_parentConstraint1.crx" "L_Upper_Twist_01_JNT.rx"
+		;
+connectAttr "L_Upper_Twist_01_JNT_parentConstraint1.cry" "L_Upper_Twist_01_JNT.ry"
+		;
+connectAttr "L_Upper_Twist_01_JNT_parentConstraint1.crz" "L_Upper_Twist_01_JNT.rz"
+		;
+connectAttr "L_Upper_Twist_01_JNT.s" "L_Upper_Twist_01_Corrective_JNT.is";
+connectAttr "unitConversion12.o" "L_Upper_Twist_01_Corrective_JNT.rx";
+connectAttr "L_Upper_Twist_01_JNT.ro" "L_Upper_Twist_01_JNT_parentConstraint1.cro"
+		;
+connectAttr "L_Upper_Twist_01_JNT.pim" "L_Upper_Twist_01_JNT_parentConstraint1.cpim"
+		;
+connectAttr "L_Upper_Twist_01_JNT.rp" "L_Upper_Twist_01_JNT_parentConstraint1.crp"
+		;
+connectAttr "L_Upper_Twist_01_JNT.rpt" "L_Upper_Twist_01_JNT_parentConstraint1.crt"
+		;
+connectAttr "L_Upper_Twist_01_JNT.jo" "L_Upper_Twist_01_JNT_parentConstraint1.cjo"
+		;
+connectAttr "L_Upper_Arm_Twist_Aim_Loc.t" "L_Upper_Twist_01_JNT_parentConstraint1.tg[0].tt"
+		;
+connectAttr "L_Upper_Arm_Twist_Aim_Loc.rp" "L_Upper_Twist_01_JNT_parentConstraint1.tg[0].trp"
+		;
+connectAttr "L_Upper_Arm_Twist_Aim_Loc.rpt" "L_Upper_Twist_01_JNT_parentConstraint1.tg[0].trt"
+		;
+connectAttr "L_Upper_Arm_Twist_Aim_Loc.r" "L_Upper_Twist_01_JNT_parentConstraint1.tg[0].tr"
+		;
+connectAttr "L_Upper_Arm_Twist_Aim_Loc.ro" "L_Upper_Twist_01_JNT_parentConstraint1.tg[0].tro"
+		;
+connectAttr "L_Upper_Arm_Twist_Aim_Loc.s" "L_Upper_Twist_01_JNT_parentConstraint1.tg[0].ts"
+		;
+connectAttr "L_Upper_Arm_Twist_Aim_Loc.pm" "L_Upper_Twist_01_JNT_parentConstraint1.tg[0].tpm"
+		;
+connectAttr "L_Upper_Twist_01_JNT_parentConstraint1.w0" "L_Upper_Twist_01_JNT_parentConstraint1.tg[0].tw"
+		;
+connectAttr "L_Arm_01_RK_JNT.s" "L_Upper_Twist_02_JNT.is";
+connectAttr "L_Upper_Twist_02_JNT_parentConstraint1.ctx" "L_Upper_Twist_02_JNT.tx"
+		;
+connectAttr "L_Upper_Twist_02_JNT_parentConstraint1.cty" "L_Upper_Twist_02_JNT.ty"
+		;
+connectAttr "L_Upper_Twist_02_JNT_parentConstraint1.ctz" "L_Upper_Twist_02_JNT.tz"
+		;
+connectAttr "L_Upper_Twist_02_JNT_parentConstraint1.crx" "L_Upper_Twist_02_JNT.rx"
+		;
+connectAttr "L_Upper_Twist_02_JNT_parentConstraint1.cry" "L_Upper_Twist_02_JNT.ry"
+		;
+connectAttr "L_Upper_Twist_02_JNT_parentConstraint1.crz" "L_Upper_Twist_02_JNT.rz"
+		;
+connectAttr "L_Upper_Twist_02_JNT.ro" "L_Upper_Twist_02_JNT_parentConstraint1.cro"
+		;
+connectAttr "L_Upper_Twist_02_JNT.pim" "L_Upper_Twist_02_JNT_parentConstraint1.cpim"
+		;
+connectAttr "L_Upper_Twist_02_JNT.rp" "L_Upper_Twist_02_JNT_parentConstraint1.crp"
+		;
+connectAttr "L_Upper_Twist_02_JNT.rpt" "L_Upper_Twist_02_JNT_parentConstraint1.crt"
+		;
+connectAttr "L_Upper_Twist_02_JNT.jo" "L_Upper_Twist_02_JNT_parentConstraint1.cjo"
+		;
+connectAttr "L_Upper_Arm_Twist_Mid_Loc.t" "L_Upper_Twist_02_JNT_parentConstraint1.tg[0].tt"
+		;
+connectAttr "L_Upper_Arm_Twist_Mid_Loc.rp" "L_Upper_Twist_02_JNT_parentConstraint1.tg[0].trp"
+		;
+connectAttr "L_Upper_Arm_Twist_Mid_Loc.rpt" "L_Upper_Twist_02_JNT_parentConstraint1.tg[0].trt"
+		;
+connectAttr "L_Upper_Arm_Twist_Mid_Loc.r" "L_Upper_Twist_02_JNT_parentConstraint1.tg[0].tr"
+		;
+connectAttr "L_Upper_Arm_Twist_Mid_Loc.ro" "L_Upper_Twist_02_JNT_parentConstraint1.tg[0].tro"
+		;
+connectAttr "L_Upper_Arm_Twist_Mid_Loc.s" "L_Upper_Twist_02_JNT_parentConstraint1.tg[0].ts"
+		;
+connectAttr "L_Upper_Arm_Twist_Mid_Loc.pm" "L_Upper_Twist_02_JNT_parentConstraint1.tg[0].tpm"
+		;
+connectAttr "L_Upper_Twist_02_JNT_parentConstraint1.w0" "L_Upper_Twist_02_JNT_parentConstraint1.tg[0].tw"
+		;
 connectAttr "L_Arm_01_RK_JNT.ro" "L_Arm_01_RK_JNT_parentConstraint1.cro";
 connectAttr "L_Arm_01_RK_JNT.pim" "L_Arm_01_RK_JNT_parentConstraint1.cpim";
 connectAttr "L_Arm_01_RK_JNT.rp" "L_Arm_01_RK_JNT_parentConstraint1.crp";
@@ -28092,6 +29329,84 @@ connectAttr "R_Arm_03_RK_JNT_scaleConstraint1.w1" "R_Arm_03_RK_JNT_scaleConstrai
 		;
 connectAttr "Transform_CTRl.RArmIKFK" "R_Arm_03_RK_JNT_scaleConstraint1.w0";
 connectAttr "R_Arm_FKIKRev.ox" "R_Arm_03_RK_JNT_scaleConstraint1.w1";
+connectAttr "R_Arm_02_RK_JNT.s" "R_Forearm_Twist_01_JNT.is";
+connectAttr "R_Forearm_Twist_01_JNT_parentConstraint1.ctx" "R_Forearm_Twist_01_JNT.tx"
+		;
+connectAttr "R_Forearm_Twist_01_JNT_parentConstraint1.cty" "R_Forearm_Twist_01_JNT.ty"
+		;
+connectAttr "R_Forearm_Twist_01_JNT_parentConstraint1.ctz" "R_Forearm_Twist_01_JNT.tz"
+		;
+connectAttr "R_Forearm_Twist_01_JNT_parentConstraint1.crx" "R_Forearm_Twist_01_JNT.rx"
+		;
+connectAttr "R_Forearm_Twist_01_JNT_parentConstraint1.cry" "R_Forearm_Twist_01_JNT.ry"
+		;
+connectAttr "R_Forearm_Twist_01_JNT_parentConstraint1.crz" "R_Forearm_Twist_01_JNT.rz"
+		;
+connectAttr "R_Forearm_Twist_01_JNT.ro" "R_Forearm_Twist_01_JNT_parentConstraint1.cro"
+		;
+connectAttr "R_Forearm_Twist_01_JNT.pim" "R_Forearm_Twist_01_JNT_parentConstraint1.cpim"
+		;
+connectAttr "R_Forearm_Twist_01_JNT.rp" "R_Forearm_Twist_01_JNT_parentConstraint1.crp"
+		;
+connectAttr "R_Forearm_Twist_01_JNT.rpt" "R_Forearm_Twist_01_JNT_parentConstraint1.crt"
+		;
+connectAttr "R_Forearm_Twist_01_JNT.jo" "R_Forearm_Twist_01_JNT_parentConstraint1.cjo"
+		;
+connectAttr "R_Forearm_Twist_Mid_Loc.t" "R_Forearm_Twist_01_JNT_parentConstraint1.tg[0].tt"
+		;
+connectAttr "R_Forearm_Twist_Mid_Loc.rp" "R_Forearm_Twist_01_JNT_parentConstraint1.tg[0].trp"
+		;
+connectAttr "R_Forearm_Twist_Mid_Loc.rpt" "R_Forearm_Twist_01_JNT_parentConstraint1.tg[0].trt"
+		;
+connectAttr "R_Forearm_Twist_Mid_Loc.r" "R_Forearm_Twist_01_JNT_parentConstraint1.tg[0].tr"
+		;
+connectAttr "R_Forearm_Twist_Mid_Loc.ro" "R_Forearm_Twist_01_JNT_parentConstraint1.tg[0].tro"
+		;
+connectAttr "R_Forearm_Twist_Mid_Loc.s" "R_Forearm_Twist_01_JNT_parentConstraint1.tg[0].ts"
+		;
+connectAttr "R_Forearm_Twist_Mid_Loc.pm" "R_Forearm_Twist_01_JNT_parentConstraint1.tg[0].tpm"
+		;
+connectAttr "R_Forearm_Twist_01_JNT_parentConstraint1.w0" "R_Forearm_Twist_01_JNT_parentConstraint1.tg[0].tw"
+		;
+connectAttr "R_Arm_02_RK_JNT.s" "R_Forearm_Twist_02_JNT.is";
+connectAttr "R_Forearm_Twist_02_JNT_parentConstraint1.ctx" "R_Forearm_Twist_02_JNT.tx"
+		;
+connectAttr "R_Forearm_Twist_02_JNT_parentConstraint1.cty" "R_Forearm_Twist_02_JNT.ty"
+		;
+connectAttr "R_Forearm_Twist_02_JNT_parentConstraint1.ctz" "R_Forearm_Twist_02_JNT.tz"
+		;
+connectAttr "R_Forearm_Twist_02_JNT_parentConstraint1.crx" "R_Forearm_Twist_02_JNT.rx"
+		;
+connectAttr "R_Forearm_Twist_02_JNT_parentConstraint1.cry" "R_Forearm_Twist_02_JNT.ry"
+		;
+connectAttr "R_Forearm_Twist_02_JNT_parentConstraint1.crz" "R_Forearm_Twist_02_JNT.rz"
+		;
+connectAttr "R_Forearm_Twist_02_JNT.ro" "R_Forearm_Twist_02_JNT_parentConstraint1.cro"
+		;
+connectAttr "R_Forearm_Twist_02_JNT.pim" "R_Forearm_Twist_02_JNT_parentConstraint1.cpim"
+		;
+connectAttr "R_Forearm_Twist_02_JNT.rp" "R_Forearm_Twist_02_JNT_parentConstraint1.crp"
+		;
+connectAttr "R_Forearm_Twist_02_JNT.rpt" "R_Forearm_Twist_02_JNT_parentConstraint1.crt"
+		;
+connectAttr "R_Forearm_Twist_02_JNT.jo" "R_Forearm_Twist_02_JNT_parentConstraint1.cjo"
+		;
+connectAttr "R_Forearm_Twist_Aim_Loc.t" "R_Forearm_Twist_02_JNT_parentConstraint1.tg[0].tt"
+		;
+connectAttr "R_Forearm_Twist_Aim_Loc.rp" "R_Forearm_Twist_02_JNT_parentConstraint1.tg[0].trp"
+		;
+connectAttr "R_Forearm_Twist_Aim_Loc.rpt" "R_Forearm_Twist_02_JNT_parentConstraint1.tg[0].trt"
+		;
+connectAttr "R_Forearm_Twist_Aim_Loc.r" "R_Forearm_Twist_02_JNT_parentConstraint1.tg[0].tr"
+		;
+connectAttr "R_Forearm_Twist_Aim_Loc.ro" "R_Forearm_Twist_02_JNT_parentConstraint1.tg[0].tro"
+		;
+connectAttr "R_Forearm_Twist_Aim_Loc.s" "R_Forearm_Twist_02_JNT_parentConstraint1.tg[0].ts"
+		;
+connectAttr "R_Forearm_Twist_Aim_Loc.pm" "R_Forearm_Twist_02_JNT_parentConstraint1.tg[0].tpm"
+		;
+connectAttr "R_Forearm_Twist_02_JNT_parentConstraint1.w0" "R_Forearm_Twist_02_JNT_parentConstraint1.tg[0].tw"
+		;
 connectAttr "R_Arm_02_RK_JNT.ro" "R_Arm_02_RK_JNT_parentConstraint1.cro";
 connectAttr "R_Arm_02_RK_JNT.pim" "R_Arm_02_RK_JNT_parentConstraint1.cpim";
 connectAttr "R_Arm_02_RK_JNT.rp" "R_Arm_02_RK_JNT_parentConstraint1.crp";
@@ -28135,6 +29450,86 @@ connectAttr "R_Arm_02_RK_JNT_scaleConstraint1.w1" "R_Arm_02_RK_JNT_scaleConstrai
 		;
 connectAttr "Transform_CTRl.RArmIKFK" "R_Arm_02_RK_JNT_scaleConstraint1.w0";
 connectAttr "R_Arm_FKIKRev.ox" "R_Arm_02_RK_JNT_scaleConstraint1.w1";
+connectAttr "R_Arm_01_RK_JNT.s" "R_Upper_Twist_01_JNT.is";
+connectAttr "R_Upper_Twist_01_JNT_parentConstraint1.ctx" "R_Upper_Twist_01_JNT.tx"
+		;
+connectAttr "R_Upper_Twist_01_JNT_parentConstraint1.cty" "R_Upper_Twist_01_JNT.ty"
+		;
+connectAttr "R_Upper_Twist_01_JNT_parentConstraint1.ctz" "R_Upper_Twist_01_JNT.tz"
+		;
+connectAttr "R_Upper_Twist_01_JNT_parentConstraint1.crx" "R_Upper_Twist_01_JNT.rx"
+		;
+connectAttr "R_Upper_Twist_01_JNT_parentConstraint1.cry" "R_Upper_Twist_01_JNT.ry"
+		;
+connectAttr "R_Upper_Twist_01_JNT_parentConstraint1.crz" "R_Upper_Twist_01_JNT.rz"
+		;
+connectAttr "R_Upper_Twist_01_JNT.s" "R_Upper_Twist_01_Corrective_JNT.is";
+connectAttr "unitConversion10.o" "R_Upper_Twist_01_Corrective_JNT.rx";
+connectAttr "R_Upper_Twist_01_JNT.ro" "R_Upper_Twist_01_JNT_parentConstraint1.cro"
+		;
+connectAttr "R_Upper_Twist_01_JNT.pim" "R_Upper_Twist_01_JNT_parentConstraint1.cpim"
+		;
+connectAttr "R_Upper_Twist_01_JNT.rp" "R_Upper_Twist_01_JNT_parentConstraint1.crp"
+		;
+connectAttr "R_Upper_Twist_01_JNT.rpt" "R_Upper_Twist_01_JNT_parentConstraint1.crt"
+		;
+connectAttr "R_Upper_Twist_01_JNT.jo" "R_Upper_Twist_01_JNT_parentConstraint1.cjo"
+		;
+connectAttr "R_Upper_Arm_Twist_Aim_Loc.t" "R_Upper_Twist_01_JNT_parentConstraint1.tg[0].tt"
+		;
+connectAttr "R_Upper_Arm_Twist_Aim_Loc.rp" "R_Upper_Twist_01_JNT_parentConstraint1.tg[0].trp"
+		;
+connectAttr "R_Upper_Arm_Twist_Aim_Loc.rpt" "R_Upper_Twist_01_JNT_parentConstraint1.tg[0].trt"
+		;
+connectAttr "R_Upper_Arm_Twist_Aim_Loc.r" "R_Upper_Twist_01_JNT_parentConstraint1.tg[0].tr"
+		;
+connectAttr "R_Upper_Arm_Twist_Aim_Loc.ro" "R_Upper_Twist_01_JNT_parentConstraint1.tg[0].tro"
+		;
+connectAttr "R_Upper_Arm_Twist_Aim_Loc.s" "R_Upper_Twist_01_JNT_parentConstraint1.tg[0].ts"
+		;
+connectAttr "R_Upper_Arm_Twist_Aim_Loc.pm" "R_Upper_Twist_01_JNT_parentConstraint1.tg[0].tpm"
+		;
+connectAttr "R_Upper_Twist_01_JNT_parentConstraint1.w0" "R_Upper_Twist_01_JNT_parentConstraint1.tg[0].tw"
+		;
+connectAttr "R_Arm_01_RK_JNT.s" "R_Upper_Twist_02_JNT.is";
+connectAttr "R_Upper_Twist_02_JNT_parentConstraint1.ctx" "R_Upper_Twist_02_JNT.tx"
+		;
+connectAttr "R_Upper_Twist_02_JNT_parentConstraint1.cty" "R_Upper_Twist_02_JNT.ty"
+		;
+connectAttr "R_Upper_Twist_02_JNT_parentConstraint1.ctz" "R_Upper_Twist_02_JNT.tz"
+		;
+connectAttr "R_Upper_Twist_02_JNT_parentConstraint1.crx" "R_Upper_Twist_02_JNT.rx"
+		;
+connectAttr "R_Upper_Twist_02_JNT_parentConstraint1.cry" "R_Upper_Twist_02_JNT.ry"
+		;
+connectAttr "R_Upper_Twist_02_JNT_parentConstraint1.crz" "R_Upper_Twist_02_JNT.rz"
+		;
+connectAttr "R_Upper_Twist_02_JNT.ro" "R_Upper_Twist_02_JNT_parentConstraint1.cro"
+		;
+connectAttr "R_Upper_Twist_02_JNT.pim" "R_Upper_Twist_02_JNT_parentConstraint1.cpim"
+		;
+connectAttr "R_Upper_Twist_02_JNT.rp" "R_Upper_Twist_02_JNT_parentConstraint1.crp"
+		;
+connectAttr "R_Upper_Twist_02_JNT.rpt" "R_Upper_Twist_02_JNT_parentConstraint1.crt"
+		;
+connectAttr "R_Upper_Twist_02_JNT.jo" "R_Upper_Twist_02_JNT_parentConstraint1.cjo"
+		;
+connectAttr "R_Upper_Arm_Twist_Mid_Loc.t" "R_Upper_Twist_02_JNT_parentConstraint1.tg[0].tt"
+		;
+connectAttr "R_Upper_Arm_Twist_Mid_Loc.rp" "R_Upper_Twist_02_JNT_parentConstraint1.tg[0].trp"
+		;
+connectAttr "R_Upper_Arm_Twist_Mid_Loc.rpt" "R_Upper_Twist_02_JNT_parentConstraint1.tg[0].trt"
+		;
+connectAttr "R_Upper_Arm_Twist_Mid_Loc.r" "R_Upper_Twist_02_JNT_parentConstraint1.tg[0].tr"
+		;
+connectAttr "R_Upper_Arm_Twist_Mid_Loc.ro" "R_Upper_Twist_02_JNT_parentConstraint1.tg[0].tro"
+		;
+connectAttr "R_Upper_Arm_Twist_Mid_Loc.s" "R_Upper_Twist_02_JNT_parentConstraint1.tg[0].ts"
+		;
+connectAttr "R_Upper_Arm_Twist_Mid_Loc.pm" "R_Upper_Twist_02_JNT_parentConstraint1.tg[0].tpm"
+		;
+connectAttr "R_Upper_Twist_02_JNT_parentConstraint1.w0" "R_Upper_Twist_02_JNT_parentConstraint1.tg[0].tw"
+		;
 connectAttr "R_Arm_01_RK_JNT.ro" "R_Arm_01_RK_JNT_parentConstraint1.cro";
 connectAttr "R_Arm_01_RK_JNT.pim" "R_Arm_01_RK_JNT_parentConstraint1.cpim";
 connectAttr "R_Arm_01_RK_JNT.rp" "R_Arm_01_RK_JNT_parentConstraint1.crp";
@@ -28320,7 +29715,14 @@ connectAttr "Transform_CTRl.s" "Transform_JNT_scaleConstraint1.tg[0].ts";
 connectAttr "Transform_CTRl.pm" "Transform_JNT_scaleConstraint1.tg[0].tpm";
 connectAttr "Transform_JNT_scaleConstraint1.w0" "Transform_JNT_scaleConstraint1.tg[0].tw"
 		;
+connectAttr "Skeleton.pim" "Skeleton_scaleConstraint1.cpim";
+connectAttr "Transform_CTRl.s" "Skeleton_scaleConstraint1.tg[0].ts";
+connectAttr "Transform_CTRl.pm" "Skeleton_scaleConstraint1.tg[0].tpm";
+connectAttr "Skeleton_scaleConstraint1.w0" "Skeleton_scaleConstraint1.tg[0].tw";
 connectAttr "Ctrl_Layer.di" "Controls.do";
+connectAttr "Transform_CTRl.MasterScale" "Transform_CTRl.sx" -l on;
+connectAttr "Transform_CTRl.MasterScale" "Transform_CTRl.sy" -l on;
+connectAttr "Transform_CTRl.MasterScale" "Transform_CTRl.sz" -l on;
 connectAttr "Transform_CTRl.LArmIKFK" "L_Arm_FK_CTRL_grp.v";
 connectAttr "L_Arm_FKIK_Rev.ox" "L_Arm_IK_CTRL_Parent_grp.v";
 connectAttr "transformGeometry1.og" "L_Arm_IK_Base_CTRLShape.cr";
@@ -28565,6 +29967,976 @@ connectAttr "L_Arm_IK_Handle.pm" "L_Arm_IK_Dist_02_Loc_parentConstraint1.tg[0].t
 		;
 connectAttr "L_Arm_IK_Dist_02_Loc_parentConstraint1.w0" "L_Arm_IK_Dist_02_Loc_parentConstraint1.tg[0].tw"
 		;
+connectAttr "R_Forearm_Twist_Aim_Loc_grp_parentConstraint1.ctx" "R_Forearm_Twist_Aim_Loc_grp.tx"
+		;
+connectAttr "R_Forearm_Twist_Aim_Loc_grp_parentConstraint1.cty" "R_Forearm_Twist_Aim_Loc_grp.ty"
+		;
+connectAttr "R_Forearm_Twist_Aim_Loc_grp_parentConstraint1.ctz" "R_Forearm_Twist_Aim_Loc_grp.tz"
+		;
+connectAttr "R_Forearm_Twist_Aim_Loc_grp_parentConstraint1.crx" "R_Forearm_Twist_Aim_Loc_grp.rx"
+		;
+connectAttr "R_Forearm_Twist_Aim_Loc_grp_parentConstraint1.cry" "R_Forearm_Twist_Aim_Loc_grp.ry"
+		;
+connectAttr "R_Forearm_Twist_Aim_Loc_grp_parentConstraint1.crz" "R_Forearm_Twist_Aim_Loc_grp.rz"
+		;
+connectAttr "R_Forearm_Twist_Aim_Loc_grp_scaleConstraint1.csx" "R_Forearm_Twist_Aim_Loc_grp.sx"
+		;
+connectAttr "R_Forearm_Twist_Aim_Loc_grp_scaleConstraint1.csy" "R_Forearm_Twist_Aim_Loc_grp.sy"
+		;
+connectAttr "R_Forearm_Twist_Aim_Loc_grp_scaleConstraint1.csz" "R_Forearm_Twist_Aim_Loc_grp.sz"
+		;
+connectAttr "R_Forearm_Twist_Up_Loc_parentConstraint1.ctx" "R_Forearm_Twist_Up_Loc.tx"
+		;
+connectAttr "R_Forearm_Twist_Up_Loc_parentConstraint1.cty" "R_Forearm_Twist_Up_Loc.ty"
+		;
+connectAttr "R_Forearm_Twist_Up_Loc_parentConstraint1.ctz" "R_Forearm_Twist_Up_Loc.tz"
+		;
+connectAttr "R_Forearm_Twist_Up_Loc_parentConstraint1.crx" "R_Forearm_Twist_Up_Loc.rx"
+		;
+connectAttr "R_Forearm_Twist_Up_Loc_parentConstraint1.cry" "R_Forearm_Twist_Up_Loc.ry"
+		;
+connectAttr "R_Forearm_Twist_Up_Loc_parentConstraint1.crz" "R_Forearm_Twist_Up_Loc.rz"
+		;
+connectAttr "R_Forearm_Twist_Up_Loc.ro" "R_Forearm_Twist_Up_Loc_parentConstraint1.cro"
+		;
+connectAttr "R_Forearm_Twist_Up_Loc.pim" "R_Forearm_Twist_Up_Loc_parentConstraint1.cpim"
+		;
+connectAttr "R_Forearm_Twist_Up_Loc.rp" "R_Forearm_Twist_Up_Loc_parentConstraint1.crp"
+		;
+connectAttr "R_Forearm_Twist_Up_Loc.rpt" "R_Forearm_Twist_Up_Loc_parentConstraint1.crt"
+		;
+connectAttr "R_Hand_JNT.t" "R_Forearm_Twist_Up_Loc_parentConstraint1.tg[0].tt";
+connectAttr "R_Hand_JNT.rp" "R_Forearm_Twist_Up_Loc_parentConstraint1.tg[0].trp"
+		;
+connectAttr "R_Hand_JNT.rpt" "R_Forearm_Twist_Up_Loc_parentConstraint1.tg[0].trt"
+		;
+connectAttr "R_Hand_JNT.r" "R_Forearm_Twist_Up_Loc_parentConstraint1.tg[0].tr";
+connectAttr "R_Hand_JNT.ro" "R_Forearm_Twist_Up_Loc_parentConstraint1.tg[0].tro"
+		;
+connectAttr "R_Hand_JNT.s" "R_Forearm_Twist_Up_Loc_parentConstraint1.tg[0].ts";
+connectAttr "R_Hand_JNT.pm" "R_Forearm_Twist_Up_Loc_parentConstraint1.tg[0].tpm"
+		;
+connectAttr "R_Hand_JNT.jo" "R_Forearm_Twist_Up_Loc_parentConstraint1.tg[0].tjo"
+		;
+connectAttr "R_Hand_JNT.ssc" "R_Forearm_Twist_Up_Loc_parentConstraint1.tg[0].tsc"
+		;
+connectAttr "R_Hand_JNT.is" "R_Forearm_Twist_Up_Loc_parentConstraint1.tg[0].tis"
+		;
+connectAttr "R_Forearm_Twist_Up_Loc_parentConstraint1.w0" "R_Forearm_Twist_Up_Loc_parentConstraint1.tg[0].tw"
+		;
+connectAttr "R_Forearm_Twist_Aim_Loc_aimConstraint1.crx" "R_Forearm_Twist_Aim_Loc.rx"
+		;
+connectAttr "R_Forearm_Twist_Aim_Loc_aimConstraint1.cry" "R_Forearm_Twist_Aim_Loc.ry"
+		;
+connectAttr "R_Forearm_Twist_Aim_Loc_aimConstraint1.crz" "R_Forearm_Twist_Aim_Loc.rz"
+		;
+connectAttr "R_Forearm_Twist_Aim_Loc_pointConstraint1.ctx" "R_Forearm_Twist_Aim_Loc.tx"
+		;
+connectAttr "R_Forearm_Twist_Aim_Loc_pointConstraint1.cty" "R_Forearm_Twist_Aim_Loc.ty"
+		;
+connectAttr "R_Forearm_Twist_Aim_Loc_pointConstraint1.ctz" "R_Forearm_Twist_Aim_Loc.tz"
+		;
+connectAttr "R_Forearm_Twist_Aim_Loc.pim" "R_Forearm_Twist_Aim_Loc_aimConstraint1.cpim"
+		;
+connectAttr "R_Forearm_Twist_Aim_Loc.t" "R_Forearm_Twist_Aim_Loc_aimConstraint1.ct"
+		;
+connectAttr "R_Forearm_Twist_Aim_Loc.rp" "R_Forearm_Twist_Aim_Loc_aimConstraint1.crp"
+		;
+connectAttr "R_Forearm_Twist_Aim_Loc.rpt" "R_Forearm_Twist_Aim_Loc_aimConstraint1.crt"
+		;
+connectAttr "R_Forearm_Twist_Aim_Loc.ro" "R_Forearm_Twist_Aim_Loc_aimConstraint1.cro"
+		;
+connectAttr "R_Forearm_Twist_Target_Loc.t" "R_Forearm_Twist_Aim_Loc_aimConstraint1.tg[0].tt"
+		;
+connectAttr "R_Forearm_Twist_Target_Loc.rp" "R_Forearm_Twist_Aim_Loc_aimConstraint1.tg[0].trp"
+		;
+connectAttr "R_Forearm_Twist_Target_Loc.rpt" "R_Forearm_Twist_Aim_Loc_aimConstraint1.tg[0].trt"
+		;
+connectAttr "R_Forearm_Twist_Target_Loc.pm" "R_Forearm_Twist_Aim_Loc_aimConstraint1.tg[0].tpm"
+		;
+connectAttr "R_Forearm_Twist_Aim_Loc_aimConstraint1.w0" "R_Forearm_Twist_Aim_Loc_aimConstraint1.tg[0].tw"
+		;
+connectAttr "R_Forearm_Twist_Up_Loc.wm" "R_Forearm_Twist_Aim_Loc_aimConstraint1.wum"
+		;
+connectAttr "R_Forearm_Twist_Aim_Loc.pim" "R_Forearm_Twist_Aim_Loc_pointConstraint1.cpim"
+		;
+connectAttr "R_Forearm_Twist_Aim_Loc.rp" "R_Forearm_Twist_Aim_Loc_pointConstraint1.crp"
+		;
+connectAttr "R_Forearm_Twist_Aim_Loc.rpt" "R_Forearm_Twist_Aim_Loc_pointConstraint1.crt"
+		;
+connectAttr "R_Hand_JNT.t" "R_Forearm_Twist_Aim_Loc_pointConstraint1.tg[0].tt";
+connectAttr "R_Hand_JNT.rp" "R_Forearm_Twist_Aim_Loc_pointConstraint1.tg[0].trp"
+		;
+connectAttr "R_Hand_JNT.rpt" "R_Forearm_Twist_Aim_Loc_pointConstraint1.tg[0].trt"
+		;
+connectAttr "R_Hand_JNT.pm" "R_Forearm_Twist_Aim_Loc_pointConstraint1.tg[0].tpm"
+		;
+connectAttr "R_Forearm_Twist_Aim_Loc_pointConstraint1.w0" "R_Forearm_Twist_Aim_Loc_pointConstraint1.tg[0].tw"
+		;
+connectAttr "unitConversion2.o" "R_Forearm_Twist_Mid_Loc.rx";
+connectAttr "R_Forearm_Twist_Mid_Loc_pointConstraint1.ctx" "R_Forearm_Twist_Mid_Loc.tx"
+		;
+connectAttr "R_Forearm_Twist_Mid_Loc_pointConstraint1.cty" "R_Forearm_Twist_Mid_Loc.ty"
+		;
+connectAttr "R_Forearm_Twist_Mid_Loc_pointConstraint1.ctz" "R_Forearm_Twist_Mid_Loc.tz"
+		;
+connectAttr "R_Forearm_Twist_Mid_Loc.pim" "R_Forearm_Twist_Mid_Loc_pointConstraint1.cpim"
+		;
+connectAttr "R_Forearm_Twist_Mid_Loc.rp" "R_Forearm_Twist_Mid_Loc_pointConstraint1.crp"
+		;
+connectAttr "R_Forearm_Twist_Mid_Loc.rpt" "R_Forearm_Twist_Mid_Loc_pointConstraint1.crt"
+		;
+connectAttr "R_Forearm_Twist_Aim_Loc.t" "R_Forearm_Twist_Mid_Loc_pointConstraint1.tg[0].tt"
+		;
+connectAttr "R_Forearm_Twist_Aim_Loc.rp" "R_Forearm_Twist_Mid_Loc_pointConstraint1.tg[0].trp"
+		;
+connectAttr "R_Forearm_Twist_Aim_Loc.rpt" "R_Forearm_Twist_Mid_Loc_pointConstraint1.tg[0].trt"
+		;
+connectAttr "R_Forearm_Twist_Aim_Loc.pm" "R_Forearm_Twist_Mid_Loc_pointConstraint1.tg[0].tpm"
+		;
+connectAttr "R_Forearm_Twist_Mid_Loc_pointConstraint1.w0" "R_Forearm_Twist_Mid_Loc_pointConstraint1.tg[0].tw"
+		;
+connectAttr "R_Forearm_Twist_Target_Loc.t" "R_Forearm_Twist_Mid_Loc_pointConstraint1.tg[1].tt"
+		;
+connectAttr "R_Forearm_Twist_Target_Loc.rp" "R_Forearm_Twist_Mid_Loc_pointConstraint1.tg[1].trp"
+		;
+connectAttr "R_Forearm_Twist_Target_Loc.rpt" "R_Forearm_Twist_Mid_Loc_pointConstraint1.tg[1].trt"
+		;
+connectAttr "R_Forearm_Twist_Target_Loc.pm" "R_Forearm_Twist_Mid_Loc_pointConstraint1.tg[1].tpm"
+		;
+connectAttr "R_Forearm_Twist_Mid_Loc_pointConstraint1.w1" "R_Forearm_Twist_Mid_Loc_pointConstraint1.tg[1].tw"
+		;
+connectAttr "R_Forearm_Twist_Aim_Loc_grp.ro" "R_Forearm_Twist_Aim_Loc_grp_parentConstraint1.cro"
+		;
+connectAttr "R_Forearm_Twist_Aim_Loc_grp.pim" "R_Forearm_Twist_Aim_Loc_grp_parentConstraint1.cpim"
+		;
+connectAttr "R_Forearm_Twist_Aim_Loc_grp.rp" "R_Forearm_Twist_Aim_Loc_grp_parentConstraint1.crp"
+		;
+connectAttr "R_Forearm_Twist_Aim_Loc_grp.rpt" "R_Forearm_Twist_Aim_Loc_grp_parentConstraint1.crt"
+		;
+connectAttr "R_Arm_02_RK_JNT.t" "R_Forearm_Twist_Aim_Loc_grp_parentConstraint1.tg[0].tt"
+		;
+connectAttr "R_Arm_02_RK_JNT.rp" "R_Forearm_Twist_Aim_Loc_grp_parentConstraint1.tg[0].trp"
+		;
+connectAttr "R_Arm_02_RK_JNT.rpt" "R_Forearm_Twist_Aim_Loc_grp_parentConstraint1.tg[0].trt"
+		;
+connectAttr "R_Arm_02_RK_JNT.r" "R_Forearm_Twist_Aim_Loc_grp_parentConstraint1.tg[0].tr"
+		;
+connectAttr "R_Arm_02_RK_JNT.ro" "R_Forearm_Twist_Aim_Loc_grp_parentConstraint1.tg[0].tro"
+		;
+connectAttr "R_Arm_02_RK_JNT.s" "R_Forearm_Twist_Aim_Loc_grp_parentConstraint1.tg[0].ts"
+		;
+connectAttr "R_Arm_02_RK_JNT.pm" "R_Forearm_Twist_Aim_Loc_grp_parentConstraint1.tg[0].tpm"
+		;
+connectAttr "R_Arm_02_RK_JNT.jo" "R_Forearm_Twist_Aim_Loc_grp_parentConstraint1.tg[0].tjo"
+		;
+connectAttr "R_Arm_02_RK_JNT.ssc" "R_Forearm_Twist_Aim_Loc_grp_parentConstraint1.tg[0].tsc"
+		;
+connectAttr "R_Arm_02_RK_JNT.is" "R_Forearm_Twist_Aim_Loc_grp_parentConstraint1.tg[0].tis"
+		;
+connectAttr "R_Forearm_Twist_Aim_Loc_grp_parentConstraint1.w0" "R_Forearm_Twist_Aim_Loc_grp_parentConstraint1.tg[0].tw"
+		;
+connectAttr "R_Forearm_Twist_Aim_Loc_grp.pim" "R_Forearm_Twist_Aim_Loc_grp_scaleConstraint1.cpim"
+		;
+connectAttr "R_Arm_02_RK_JNT.s" "R_Forearm_Twist_Aim_Loc_grp_scaleConstraint1.tg[0].ts"
+		;
+connectAttr "R_Arm_02_RK_JNT.pm" "R_Forearm_Twist_Aim_Loc_grp_scaleConstraint1.tg[0].tpm"
+		;
+connectAttr "R_Forearm_Twist_Aim_Loc_grp_scaleConstraint1.w0" "R_Forearm_Twist_Aim_Loc_grp_scaleConstraint1.tg[0].tw"
+		;
+connectAttr "R_Upper_Arm_Twist_Aim_Loc_grp_parentConstraint1.ctx" "R_Upper_Arm_Twist_Aim_Loc_grp.tx"
+		;
+connectAttr "R_Upper_Arm_Twist_Aim_Loc_grp_parentConstraint1.cty" "R_Upper_Arm_Twist_Aim_Loc_grp.ty"
+		;
+connectAttr "R_Upper_Arm_Twist_Aim_Loc_grp_parentConstraint1.ctz" "R_Upper_Arm_Twist_Aim_Loc_grp.tz"
+		;
+connectAttr "R_Upper_Arm_Twist_Aim_Loc_grp_parentConstraint1.crx" "R_Upper_Arm_Twist_Aim_Loc_grp.rx"
+		;
+connectAttr "R_Upper_Arm_Twist_Aim_Loc_grp_parentConstraint1.cry" "R_Upper_Arm_Twist_Aim_Loc_grp.ry"
+		;
+connectAttr "R_Upper_Arm_Twist_Aim_Loc_grp_parentConstraint1.crz" "R_Upper_Arm_Twist_Aim_Loc_grp.rz"
+		;
+connectAttr "R_Upper_Arm_Twist_Aim_Loc_grp_scaleConstraint1.csx" "R_Upper_Arm_Twist_Aim_Loc_grp.sx"
+		;
+connectAttr "R_Upper_Arm_Twist_Aim_Loc_grp_scaleConstraint1.csy" "R_Upper_Arm_Twist_Aim_Loc_grp.sy"
+		;
+connectAttr "R_Upper_Arm_Twist_Aim_Loc_grp_scaleConstraint1.csz" "R_Upper_Arm_Twist_Aim_Loc_grp.sz"
+		;
+connectAttr "R_Upper_Arm_Twist_Aim_Loc_aimConstraint1.crx" "R_Upper_Arm_Twist_Aim_Loc.rx"
+		;
+connectAttr "R_Upper_Arm_Twist_Aim_Loc_aimConstraint1.cry" "R_Upper_Arm_Twist_Aim_Loc.ry"
+		;
+connectAttr "R_Upper_Arm_Twist_Aim_Loc_aimConstraint1.crz" "R_Upper_Arm_Twist_Aim_Loc.rz"
+		;
+connectAttr "R_Upper_Arm_Twist_Aim_Loc.pim" "R_Upper_Arm_Twist_Aim_Loc_aimConstraint1.cpim"
+		;
+connectAttr "R_Upper_Arm_Twist_Aim_Loc.t" "R_Upper_Arm_Twist_Aim_Loc_aimConstraint1.ct"
+		;
+connectAttr "R_Upper_Arm_Twist_Aim_Loc.rp" "R_Upper_Arm_Twist_Aim_Loc_aimConstraint1.crp"
+		;
+connectAttr "R_Upper_Arm_Twist_Aim_Loc.rpt" "R_Upper_Arm_Twist_Aim_Loc_aimConstraint1.crt"
+		;
+connectAttr "R_Upper_Arm_Twist_Aim_Loc.ro" "R_Upper_Arm_Twist_Aim_Loc_aimConstraint1.cro"
+		;
+connectAttr "R_Upper_Arm_Twist_Target_Loc.t" "R_Upper_Arm_Twist_Aim_Loc_aimConstraint1.tg[0].tt"
+		;
+connectAttr "R_Upper_Arm_Twist_Target_Loc.rp" "R_Upper_Arm_Twist_Aim_Loc_aimConstraint1.tg[0].trp"
+		;
+connectAttr "R_Upper_Arm_Twist_Target_Loc.rpt" "R_Upper_Arm_Twist_Aim_Loc_aimConstraint1.tg[0].trt"
+		;
+connectAttr "R_Upper_Arm_Twist_Target_Loc.pm" "R_Upper_Arm_Twist_Aim_Loc_aimConstraint1.tg[0].tpm"
+		;
+connectAttr "R_Upper_Arm_Twist_Aim_Loc_aimConstraint1.w0" "R_Upper_Arm_Twist_Aim_Loc_aimConstraint1.tg[0].tw"
+		;
+connectAttr "R_Upper_Arm_Twist_Up_Loc.wm" "R_Upper_Arm_Twist_Aim_Loc_aimConstraint1.wum"
+		;
+connectAttr "R_Upper_Arm_Twist_Target_Loc_parentConstraint1.ctx" "R_Upper_Arm_Twist_Target_Loc.tx"
+		;
+connectAttr "R_Upper_Arm_Twist_Target_Loc_parentConstraint1.cty" "R_Upper_Arm_Twist_Target_Loc.ty"
+		;
+connectAttr "R_Upper_Arm_Twist_Target_Loc_parentConstraint1.ctz" "R_Upper_Arm_Twist_Target_Loc.tz"
+		;
+connectAttr "R_Upper_Arm_Twist_Target_Loc_parentConstraint1.crx" "R_Upper_Arm_Twist_Target_Loc.rx"
+		;
+connectAttr "R_Upper_Arm_Twist_Target_Loc_parentConstraint1.cry" "R_Upper_Arm_Twist_Target_Loc.ry"
+		;
+connectAttr "R_Upper_Arm_Twist_Target_Loc_parentConstraint1.crz" "R_Upper_Arm_Twist_Target_Loc.rz"
+		;
+connectAttr "R_Upper_Arm_Twist_Target_Loc.ro" "R_Upper_Arm_Twist_Target_Loc_parentConstraint1.cro"
+		;
+connectAttr "R_Upper_Arm_Twist_Target_Loc.pim" "R_Upper_Arm_Twist_Target_Loc_parentConstraint1.cpim"
+		;
+connectAttr "R_Upper_Arm_Twist_Target_Loc.rp" "R_Upper_Arm_Twist_Target_Loc_parentConstraint1.crp"
+		;
+connectAttr "R_Upper_Arm_Twist_Target_Loc.rpt" "R_Upper_Arm_Twist_Target_Loc_parentConstraint1.crt"
+		;
+connectAttr "R_Arm_02_RK_JNT.t" "R_Upper_Arm_Twist_Target_Loc_parentConstraint1.tg[0].tt"
+		;
+connectAttr "R_Arm_02_RK_JNT.rp" "R_Upper_Arm_Twist_Target_Loc_parentConstraint1.tg[0].trp"
+		;
+connectAttr "R_Arm_02_RK_JNT.rpt" "R_Upper_Arm_Twist_Target_Loc_parentConstraint1.tg[0].trt"
+		;
+connectAttr "R_Arm_02_RK_JNT.r" "R_Upper_Arm_Twist_Target_Loc_parentConstraint1.tg[0].tr"
+		;
+connectAttr "R_Arm_02_RK_JNT.ro" "R_Upper_Arm_Twist_Target_Loc_parentConstraint1.tg[0].tro"
+		;
+connectAttr "R_Arm_02_RK_JNT.s" "R_Upper_Arm_Twist_Target_Loc_parentConstraint1.tg[0].ts"
+		;
+connectAttr "R_Arm_02_RK_JNT.pm" "R_Upper_Arm_Twist_Target_Loc_parentConstraint1.tg[0].tpm"
+		;
+connectAttr "R_Arm_02_RK_JNT.jo" "R_Upper_Arm_Twist_Target_Loc_parentConstraint1.tg[0].tjo"
+		;
+connectAttr "R_Arm_02_RK_JNT.ssc" "R_Upper_Arm_Twist_Target_Loc_parentConstraint1.tg[0].tsc"
+		;
+connectAttr "R_Arm_02_RK_JNT.is" "R_Upper_Arm_Twist_Target_Loc_parentConstraint1.tg[0].tis"
+		;
+connectAttr "R_Upper_Arm_Twist_Target_Loc_parentConstraint1.w0" "R_Upper_Arm_Twist_Target_Loc_parentConstraint1.tg[0].tw"
+		;
+connectAttr "R_Upper_Arm_Twist_Up_Loc_parentConstraint1.ctx" "R_Upper_Arm_Twist_Up_Loc.tx"
+		;
+connectAttr "R_Upper_Arm_Twist_Up_Loc_parentConstraint1.cty" "R_Upper_Arm_Twist_Up_Loc.ty"
+		;
+connectAttr "R_Upper_Arm_Twist_Up_Loc_parentConstraint1.ctz" "R_Upper_Arm_Twist_Up_Loc.tz"
+		;
+connectAttr "R_Upper_Arm_Twist_Up_Loc_parentConstraint1.crx" "R_Upper_Arm_Twist_Up_Loc.rx"
+		;
+connectAttr "R_Upper_Arm_Twist_Up_Loc_parentConstraint1.cry" "R_Upper_Arm_Twist_Up_Loc.ry"
+		;
+connectAttr "R_Upper_Arm_Twist_Up_Loc_parentConstraint1.crz" "R_Upper_Arm_Twist_Up_Loc.rz"
+		;
+connectAttr "R_Upper_Arm_Twist_Up_Loc.ro" "R_Upper_Arm_Twist_Up_Loc_parentConstraint1.cro"
+		;
+connectAttr "R_Upper_Arm_Twist_Up_Loc.pim" "R_Upper_Arm_Twist_Up_Loc_parentConstraint1.cpim"
+		;
+connectAttr "R_Upper_Arm_Twist_Up_Loc.rp" "R_Upper_Arm_Twist_Up_Loc_parentConstraint1.crp"
+		;
+connectAttr "R_Upper_Arm_Twist_Up_Loc.rpt" "R_Upper_Arm_Twist_Up_Loc_parentConstraint1.crt"
+		;
+connectAttr "R_Upper_Arm_Twist_Ik_01_JNT.t" "R_Upper_Arm_Twist_Up_Loc_parentConstraint1.tg[0].tt"
+		;
+connectAttr "R_Upper_Arm_Twist_Ik_01_JNT.rp" "R_Upper_Arm_Twist_Up_Loc_parentConstraint1.tg[0].trp"
+		;
+connectAttr "R_Upper_Arm_Twist_Ik_01_JNT.rpt" "R_Upper_Arm_Twist_Up_Loc_parentConstraint1.tg[0].trt"
+		;
+connectAttr "R_Upper_Arm_Twist_Ik_01_JNT.r" "R_Upper_Arm_Twist_Up_Loc_parentConstraint1.tg[0].tr"
+		;
+connectAttr "R_Upper_Arm_Twist_Ik_01_JNT.ro" "R_Upper_Arm_Twist_Up_Loc_parentConstraint1.tg[0].tro"
+		;
+connectAttr "R_Upper_Arm_Twist_Ik_01_JNT.s" "R_Upper_Arm_Twist_Up_Loc_parentConstraint1.tg[0].ts"
+		;
+connectAttr "R_Upper_Arm_Twist_Ik_01_JNT.pm" "R_Upper_Arm_Twist_Up_Loc_parentConstraint1.tg[0].tpm"
+		;
+connectAttr "R_Upper_Arm_Twist_Ik_01_JNT.jo" "R_Upper_Arm_Twist_Up_Loc_parentConstraint1.tg[0].tjo"
+		;
+connectAttr "R_Upper_Arm_Twist_Ik_01_JNT.ssc" "R_Upper_Arm_Twist_Up_Loc_parentConstraint1.tg[0].tsc"
+		;
+connectAttr "R_Upper_Arm_Twist_Ik_01_JNT.is" "R_Upper_Arm_Twist_Up_Loc_parentConstraint1.tg[0].tis"
+		;
+connectAttr "R_Upper_Arm_Twist_Up_Loc_parentConstraint1.w0" "R_Upper_Arm_Twist_Up_Loc_parentConstraint1.tg[0].tw"
+		;
+connectAttr "unitConversion6.o" "R_Upper_Arm_Twist_Mid_Loc.rx";
+connectAttr "R_Upper_Arm_Twist_Mid_Loc_pointConstraint1.ctx" "R_Upper_Arm_Twist_Mid_Loc.tx"
+		;
+connectAttr "R_Upper_Arm_Twist_Mid_Loc_pointConstraint1.cty" "R_Upper_Arm_Twist_Mid_Loc.ty"
+		;
+connectAttr "R_Upper_Arm_Twist_Mid_Loc_pointConstraint1.ctz" "R_Upper_Arm_Twist_Mid_Loc.tz"
+		;
+connectAttr "R_Upper_Arm_Twist_Mid_Loc.pim" "R_Upper_Arm_Twist_Mid_Loc_pointConstraint1.cpim"
+		;
+connectAttr "R_Upper_Arm_Twist_Mid_Loc.rp" "R_Upper_Arm_Twist_Mid_Loc_pointConstraint1.crp"
+		;
+connectAttr "R_Upper_Arm_Twist_Mid_Loc.rpt" "R_Upper_Arm_Twist_Mid_Loc_pointConstraint1.crt"
+		;
+connectAttr "R_Upper_Arm_Twist_Aim_Loc.t" "R_Upper_Arm_Twist_Mid_Loc_pointConstraint1.tg[0].tt"
+		;
+connectAttr "R_Upper_Arm_Twist_Aim_Loc.rp" "R_Upper_Arm_Twist_Mid_Loc_pointConstraint1.tg[0].trp"
+		;
+connectAttr "R_Upper_Arm_Twist_Aim_Loc.rpt" "R_Upper_Arm_Twist_Mid_Loc_pointConstraint1.tg[0].trt"
+		;
+connectAttr "R_Upper_Arm_Twist_Aim_Loc.pm" "R_Upper_Arm_Twist_Mid_Loc_pointConstraint1.tg[0].tpm"
+		;
+connectAttr "R_Upper_Arm_Twist_Mid_Loc_pointConstraint1.w0" "R_Upper_Arm_Twist_Mid_Loc_pointConstraint1.tg[0].tw"
+		;
+connectAttr "R_Upper_Arm_Twist_Target_Loc.t" "R_Upper_Arm_Twist_Mid_Loc_pointConstraint1.tg[1].tt"
+		;
+connectAttr "R_Upper_Arm_Twist_Target_Loc.rp" "R_Upper_Arm_Twist_Mid_Loc_pointConstraint1.tg[1].trp"
+		;
+connectAttr "R_Upper_Arm_Twist_Target_Loc.rpt" "R_Upper_Arm_Twist_Mid_Loc_pointConstraint1.tg[1].trt"
+		;
+connectAttr "R_Upper_Arm_Twist_Target_Loc.pm" "R_Upper_Arm_Twist_Mid_Loc_pointConstraint1.tg[1].tpm"
+		;
+connectAttr "R_Upper_Arm_Twist_Mid_Loc_pointConstraint1.w1" "R_Upper_Arm_Twist_Mid_Loc_pointConstraint1.tg[1].tw"
+		;
+connectAttr "R_Upper_Arm_Twist_Aim_Loc_grp.ro" "R_Upper_Arm_Twist_Aim_Loc_grp_parentConstraint1.cro"
+		;
+connectAttr "R_Upper_Arm_Twist_Aim_Loc_grp.pim" "R_Upper_Arm_Twist_Aim_Loc_grp_parentConstraint1.cpim"
+		;
+connectAttr "R_Upper_Arm_Twist_Aim_Loc_grp.rp" "R_Upper_Arm_Twist_Aim_Loc_grp_parentConstraint1.crp"
+		;
+connectAttr "R_Upper_Arm_Twist_Aim_Loc_grp.rpt" "R_Upper_Arm_Twist_Aim_Loc_grp_parentConstraint1.crt"
+		;
+connectAttr "R_Arm_01_RK_JNT.t" "R_Upper_Arm_Twist_Aim_Loc_grp_parentConstraint1.tg[0].tt"
+		;
+connectAttr "R_Arm_01_RK_JNT.rp" "R_Upper_Arm_Twist_Aim_Loc_grp_parentConstraint1.tg[0].trp"
+		;
+connectAttr "R_Arm_01_RK_JNT.rpt" "R_Upper_Arm_Twist_Aim_Loc_grp_parentConstraint1.tg[0].trt"
+		;
+connectAttr "R_Arm_01_RK_JNT.r" "R_Upper_Arm_Twist_Aim_Loc_grp_parentConstraint1.tg[0].tr"
+		;
+connectAttr "R_Arm_01_RK_JNT.ro" "R_Upper_Arm_Twist_Aim_Loc_grp_parentConstraint1.tg[0].tro"
+		;
+connectAttr "R_Arm_01_RK_JNT.s" "R_Upper_Arm_Twist_Aim_Loc_grp_parentConstraint1.tg[0].ts"
+		;
+connectAttr "R_Arm_01_RK_JNT.pm" "R_Upper_Arm_Twist_Aim_Loc_grp_parentConstraint1.tg[0].tpm"
+		;
+connectAttr "R_Arm_01_RK_JNT.jo" "R_Upper_Arm_Twist_Aim_Loc_grp_parentConstraint1.tg[0].tjo"
+		;
+connectAttr "R_Arm_01_RK_JNT.ssc" "R_Upper_Arm_Twist_Aim_Loc_grp_parentConstraint1.tg[0].tsc"
+		;
+connectAttr "R_Arm_01_RK_JNT.is" "R_Upper_Arm_Twist_Aim_Loc_grp_parentConstraint1.tg[0].tis"
+		;
+connectAttr "R_Upper_Arm_Twist_Aim_Loc_grp_parentConstraint1.w0" "R_Upper_Arm_Twist_Aim_Loc_grp_parentConstraint1.tg[0].tw"
+		;
+connectAttr "R_Upper_Arm_Twist_Aim_Loc_grp.pim" "R_Upper_Arm_Twist_Aim_Loc_grp_scaleConstraint1.cpim"
+		;
+connectAttr "R_Arm_01_RK_JNT.s" "R_Upper_Arm_Twist_Aim_Loc_grp_scaleConstraint1.tg[0].ts"
+		;
+connectAttr "R_Arm_01_RK_JNT.pm" "R_Upper_Arm_Twist_Aim_Loc_grp_scaleConstraint1.tg[0].tpm"
+		;
+connectAttr "R_Upper_Arm_Twist_Aim_Loc_grp_scaleConstraint1.w0" "R_Upper_Arm_Twist_Aim_Loc_grp_scaleConstraint1.tg[0].tw"
+		;
+connectAttr "R_Upper_Arm_Twist_IK_Grp_parentConstraint1.ctx" "R_Upper_Arm_Twist_IK_Grp.tx"
+		;
+connectAttr "R_Upper_Arm_Twist_IK_Grp_parentConstraint1.cty" "R_Upper_Arm_Twist_IK_Grp.ty"
+		;
+connectAttr "R_Upper_Arm_Twist_IK_Grp_parentConstraint1.ctz" "R_Upper_Arm_Twist_IK_Grp.tz"
+		;
+connectAttr "R_Upper_Arm_Twist_IK_Grp_parentConstraint1.crx" "R_Upper_Arm_Twist_IK_Grp.rx"
+		;
+connectAttr "R_Upper_Arm_Twist_IK_Grp_parentConstraint1.cry" "R_Upper_Arm_Twist_IK_Grp.ry"
+		;
+connectAttr "R_Upper_Arm_Twist_IK_Grp_parentConstraint1.crz" "R_Upper_Arm_Twist_IK_Grp.rz"
+		;
+connectAttr "R_Upper_Arm_Twist_IK_Grp_scaleConstraint1.csx" "R_Upper_Arm_Twist_IK_Grp.sx"
+		;
+connectAttr "R_Upper_Arm_Twist_IK_Grp_scaleConstraint1.csy" "R_Upper_Arm_Twist_IK_Grp.sy"
+		;
+connectAttr "R_Upper_Arm_Twist_IK_Grp_scaleConstraint1.csz" "R_Upper_Arm_Twist_IK_Grp.sz"
+		;
+connectAttr "R_Upper_Arm_Twist_Ik_01_JNT.s" "R_Upper_Arm_Twist_Ik_02_JNT.is";
+connectAttr "R_Upper_Arm_Twist_Ik_02_JNT.tx" "effector4.tx";
+connectAttr "R_Upper_Arm_Twist_Ik_02_JNT.ty" "effector4.ty";
+connectAttr "R_Upper_Arm_Twist_Ik_02_JNT.tz" "effector4.tz";
+connectAttr "R_Upper_Arm_Twist_Ik_02_JNT.opm" "effector4.opm";
+connectAttr "R_Upper_Arm_Twist_Ik_01_JNT.msg" "R_Upper_Arm_Twist_IK_Handle.hsj";
+connectAttr "effector4.hp" "R_Upper_Arm_Twist_IK_Handle.hee";
+connectAttr "ikRPsolver.msg" "R_Upper_Arm_Twist_IK_Handle.hsv";
+connectAttr "R_Upper_Arm_Twist_IK_Handle_pointConstraint1.ctx" "R_Upper_Arm_Twist_IK_Handle.tx"
+		;
+connectAttr "R_Upper_Arm_Twist_IK_Handle_pointConstraint1.cty" "R_Upper_Arm_Twist_IK_Handle.ty"
+		;
+connectAttr "R_Upper_Arm_Twist_IK_Handle_pointConstraint1.ctz" "R_Upper_Arm_Twist_IK_Handle.tz"
+		;
+connectAttr "R_Upper_Arm_Twist_IK_Handle_poleVectorConstraint1.ctx" "R_Upper_Arm_Twist_IK_Handle.pvx"
+		;
+connectAttr "R_Upper_Arm_Twist_IK_Handle_poleVectorConstraint1.cty" "R_Upper_Arm_Twist_IK_Handle.pvy"
+		;
+connectAttr "R_Upper_Arm_Twist_IK_Handle_poleVectorConstraint1.ctz" "R_Upper_Arm_Twist_IK_Handle.pvz"
+		;
+connectAttr "R_Upper_Arm_Twist_IK_Handle.pim" "R_Upper_Arm_Twist_IK_Handle_pointConstraint1.cpim"
+		;
+connectAttr "R_Upper_Arm_Twist_IK_Handle.rp" "R_Upper_Arm_Twist_IK_Handle_pointConstraint1.crp"
+		;
+connectAttr "R_Upper_Arm_Twist_IK_Handle.rpt" "R_Upper_Arm_Twist_IK_Handle_pointConstraint1.crt"
+		;
+connectAttr "R_Arm_02_RK_JNT.t" "R_Upper_Arm_Twist_IK_Handle_pointConstraint1.tg[0].tt"
+		;
+connectAttr "R_Arm_02_RK_JNT.rp" "R_Upper_Arm_Twist_IK_Handle_pointConstraint1.tg[0].trp"
+		;
+connectAttr "R_Arm_02_RK_JNT.rpt" "R_Upper_Arm_Twist_IK_Handle_pointConstraint1.tg[0].trt"
+		;
+connectAttr "R_Arm_02_RK_JNT.pm" "R_Upper_Arm_Twist_IK_Handle_pointConstraint1.tg[0].tpm"
+		;
+connectAttr "R_Upper_Arm_Twist_IK_Handle_pointConstraint1.w0" "R_Upper_Arm_Twist_IK_Handle_pointConstraint1.tg[0].tw"
+		;
+connectAttr "R_Upper_Arm_Twist_IK_Handle.pim" "R_Upper_Arm_Twist_IK_Handle_poleVectorConstraint1.cpim"
+		;
+connectAttr "R_Upper_Arm_Twist_Ik_01_JNT.pm" "R_Upper_Arm_Twist_IK_Handle_poleVectorConstraint1.ps"
+		;
+connectAttr "R_Upper_Arm_Twist_Ik_01_JNT.t" "R_Upper_Arm_Twist_IK_Handle_poleVectorConstraint1.crp"
+		;
+connectAttr "R_Upper_Arm_Twist_PV_Loc.t" "R_Upper_Arm_Twist_IK_Handle_poleVectorConstraint1.tg[0].tt"
+		;
+connectAttr "R_Upper_Arm_Twist_PV_Loc.rp" "R_Upper_Arm_Twist_IK_Handle_poleVectorConstraint1.tg[0].trp"
+		;
+connectAttr "R_Upper_Arm_Twist_PV_Loc.rpt" "R_Upper_Arm_Twist_IK_Handle_poleVectorConstraint1.tg[0].trt"
+		;
+connectAttr "R_Upper_Arm_Twist_PV_Loc.pm" "R_Upper_Arm_Twist_IK_Handle_poleVectorConstraint1.tg[0].tpm"
+		;
+connectAttr "R_Upper_Arm_Twist_IK_Handle_poleVectorConstraint1.w0" "R_Upper_Arm_Twist_IK_Handle_poleVectorConstraint1.tg[0].tw"
+		;
+connectAttr "R_Upper_Arm_Twist_IK_Grp.ro" "R_Upper_Arm_Twist_IK_Grp_parentConstraint1.cro"
+		;
+connectAttr "R_Upper_Arm_Twist_IK_Grp.pim" "R_Upper_Arm_Twist_IK_Grp_parentConstraint1.cpim"
+		;
+connectAttr "R_Upper_Arm_Twist_IK_Grp.rp" "R_Upper_Arm_Twist_IK_Grp_parentConstraint1.crp"
+		;
+connectAttr "R_Upper_Arm_Twist_IK_Grp.rpt" "R_Upper_Arm_Twist_IK_Grp_parentConstraint1.crt"
+		;
+connectAttr "R_Clav_JNT.t" "R_Upper_Arm_Twist_IK_Grp_parentConstraint1.tg[0].tt"
+		;
+connectAttr "R_Clav_JNT.rp" "R_Upper_Arm_Twist_IK_Grp_parentConstraint1.tg[0].trp"
+		;
+connectAttr "R_Clav_JNT.rpt" "R_Upper_Arm_Twist_IK_Grp_parentConstraint1.tg[0].trt"
+		;
+connectAttr "R_Clav_JNT.r" "R_Upper_Arm_Twist_IK_Grp_parentConstraint1.tg[0].tr"
+		;
+connectAttr "R_Clav_JNT.ro" "R_Upper_Arm_Twist_IK_Grp_parentConstraint1.tg[0].tro"
+		;
+connectAttr "R_Clav_JNT.s" "R_Upper_Arm_Twist_IK_Grp_parentConstraint1.tg[0].ts"
+		;
+connectAttr "R_Clav_JNT.pm" "R_Upper_Arm_Twist_IK_Grp_parentConstraint1.tg[0].tpm"
+		;
+connectAttr "R_Clav_JNT.jo" "R_Upper_Arm_Twist_IK_Grp_parentConstraint1.tg[0].tjo"
+		;
+connectAttr "R_Clav_JNT.ssc" "R_Upper_Arm_Twist_IK_Grp_parentConstraint1.tg[0].tsc"
+		;
+connectAttr "R_Clav_JNT.is" "R_Upper_Arm_Twist_IK_Grp_parentConstraint1.tg[0].tis"
+		;
+connectAttr "R_Upper_Arm_Twist_IK_Grp_parentConstraint1.w0" "R_Upper_Arm_Twist_IK_Grp_parentConstraint1.tg[0].tw"
+		;
+connectAttr "R_Upper_Arm_Twist_IK_Grp.pim" "R_Upper_Arm_Twist_IK_Grp_scaleConstraint1.cpim"
+		;
+connectAttr "R_Clav_JNT.s" "R_Upper_Arm_Twist_IK_Grp_scaleConstraint1.tg[0].ts";
+connectAttr "R_Clav_JNT.pm" "R_Upper_Arm_Twist_IK_Grp_scaleConstraint1.tg[0].tpm"
+		;
+connectAttr "R_Upper_Arm_Twist_IK_Grp_scaleConstraint1.w0" "R_Upper_Arm_Twist_IK_Grp_scaleConstraint1.tg[0].tw"
+		;
+connectAttr "L_Forearm_Twist_Aim_Loc_grp_parentConstraint1.ctx" "L_Forearm_Twist_Aim_Loc_grp.tx"
+		;
+connectAttr "L_Forearm_Twist_Aim_Loc_grp_parentConstraint1.cty" "L_Forearm_Twist_Aim_Loc_grp.ty"
+		;
+connectAttr "L_Forearm_Twist_Aim_Loc_grp_parentConstraint1.ctz" "L_Forearm_Twist_Aim_Loc_grp.tz"
+		;
+connectAttr "L_Forearm_Twist_Aim_Loc_grp_parentConstraint1.crx" "L_Forearm_Twist_Aim_Loc_grp.rx"
+		;
+connectAttr "L_Forearm_Twist_Aim_Loc_grp_parentConstraint1.cry" "L_Forearm_Twist_Aim_Loc_grp.ry"
+		;
+connectAttr "L_Forearm_Twist_Aim_Loc_grp_parentConstraint1.crz" "L_Forearm_Twist_Aim_Loc_grp.rz"
+		;
+connectAttr "L_Forearm_Twist_Aim_Loc_grp_scaleConstraint1.csx" "L_Forearm_Twist_Aim_Loc_grp.sx"
+		;
+connectAttr "L_Forearm_Twist_Aim_Loc_grp_scaleConstraint1.csy" "L_Forearm_Twist_Aim_Loc_grp.sy"
+		;
+connectAttr "L_Forearm_Twist_Aim_Loc_grp_scaleConstraint1.csz" "L_Forearm_Twist_Aim_Loc_grp.sz"
+		;
+connectAttr "L_Forearm_Twist_Up_Loc_parentConstraint1.ctx" "L_Forearm_Twist_Up_Loc.tx"
+		;
+connectAttr "L_Forearm_Twist_Up_Loc_parentConstraint1.cty" "L_Forearm_Twist_Up_Loc.ty"
+		;
+connectAttr "L_Forearm_Twist_Up_Loc_parentConstraint1.ctz" "L_Forearm_Twist_Up_Loc.tz"
+		;
+connectAttr "L_Forearm_Twist_Up_Loc_parentConstraint1.crx" "L_Forearm_Twist_Up_Loc.rx"
+		;
+connectAttr "L_Forearm_Twist_Up_Loc_parentConstraint1.cry" "L_Forearm_Twist_Up_Loc.ry"
+		;
+connectAttr "L_Forearm_Twist_Up_Loc_parentConstraint1.crz" "L_Forearm_Twist_Up_Loc.rz"
+		;
+connectAttr "L_Forearm_Twist_Up_Loc.ro" "L_Forearm_Twist_Up_Loc_parentConstraint1.cro"
+		;
+connectAttr "L_Forearm_Twist_Up_Loc.pim" "L_Forearm_Twist_Up_Loc_parentConstraint1.cpim"
+		;
+connectAttr "L_Forearm_Twist_Up_Loc.rp" "L_Forearm_Twist_Up_Loc_parentConstraint1.crp"
+		;
+connectAttr "L_Forearm_Twist_Up_Loc.rpt" "L_Forearm_Twist_Up_Loc_parentConstraint1.crt"
+		;
+connectAttr "L_Hand_JNT.t" "L_Forearm_Twist_Up_Loc_parentConstraint1.tg[0].tt";
+connectAttr "L_Hand_JNT.rp" "L_Forearm_Twist_Up_Loc_parentConstraint1.tg[0].trp"
+		;
+connectAttr "L_Hand_JNT.rpt" "L_Forearm_Twist_Up_Loc_parentConstraint1.tg[0].trt"
+		;
+connectAttr "L_Hand_JNT.r" "L_Forearm_Twist_Up_Loc_parentConstraint1.tg[0].tr";
+connectAttr "L_Hand_JNT.ro" "L_Forearm_Twist_Up_Loc_parentConstraint1.tg[0].tro"
+		;
+connectAttr "L_Hand_JNT.s" "L_Forearm_Twist_Up_Loc_parentConstraint1.tg[0].ts";
+connectAttr "L_Hand_JNT.pm" "L_Forearm_Twist_Up_Loc_parentConstraint1.tg[0].tpm"
+		;
+connectAttr "L_Hand_JNT.jo" "L_Forearm_Twist_Up_Loc_parentConstraint1.tg[0].tjo"
+		;
+connectAttr "L_Hand_JNT.ssc" "L_Forearm_Twist_Up_Loc_parentConstraint1.tg[0].tsc"
+		;
+connectAttr "L_Hand_JNT.is" "L_Forearm_Twist_Up_Loc_parentConstraint1.tg[0].tis"
+		;
+connectAttr "L_Forearm_Twist_Up_Loc_parentConstraint1.w0" "L_Forearm_Twist_Up_Loc_parentConstraint1.tg[0].tw"
+		;
+connectAttr "L_Forearm_Twist_Aim_Loc_aimConstraint1.crx" "L_Forearm_Twist_Aim_Loc.rx"
+		;
+connectAttr "L_Forearm_Twist_Aim_Loc_aimConstraint1.cry" "L_Forearm_Twist_Aim_Loc.ry"
+		;
+connectAttr "L_Forearm_Twist_Aim_Loc_aimConstraint1.crz" "L_Forearm_Twist_Aim_Loc.rz"
+		;
+connectAttr "L_Forearm_Twist_Aim_Loc_pointConstraint1.ctx" "L_Forearm_Twist_Aim_Loc.tx"
+		;
+connectAttr "L_Forearm_Twist_Aim_Loc_pointConstraint1.cty" "L_Forearm_Twist_Aim_Loc.ty"
+		;
+connectAttr "L_Forearm_Twist_Aim_Loc_pointConstraint1.ctz" "L_Forearm_Twist_Aim_Loc.tz"
+		;
+connectAttr "L_Forearm_Twist_Aim_Loc.pim" "L_Forearm_Twist_Aim_Loc_aimConstraint1.cpim"
+		;
+connectAttr "L_Forearm_Twist_Aim_Loc.t" "L_Forearm_Twist_Aim_Loc_aimConstraint1.ct"
+		;
+connectAttr "L_Forearm_Twist_Aim_Loc.rp" "L_Forearm_Twist_Aim_Loc_aimConstraint1.crp"
+		;
+connectAttr "L_Forearm_Twist_Aim_Loc.rpt" "L_Forearm_Twist_Aim_Loc_aimConstraint1.crt"
+		;
+connectAttr "L_Forearm_Twist_Aim_Loc.ro" "L_Forearm_Twist_Aim_Loc_aimConstraint1.cro"
+		;
+connectAttr "L_Forearm_Twist_Target_Loc.t" "L_Forearm_Twist_Aim_Loc_aimConstraint1.tg[0].tt"
+		;
+connectAttr "L_Forearm_Twist_Target_Loc.rp" "L_Forearm_Twist_Aim_Loc_aimConstraint1.tg[0].trp"
+		;
+connectAttr "L_Forearm_Twist_Target_Loc.rpt" "L_Forearm_Twist_Aim_Loc_aimConstraint1.tg[0].trt"
+		;
+connectAttr "L_Forearm_Twist_Target_Loc.pm" "L_Forearm_Twist_Aim_Loc_aimConstraint1.tg[0].tpm"
+		;
+connectAttr "L_Forearm_Twist_Aim_Loc_aimConstraint1.w0" "L_Forearm_Twist_Aim_Loc_aimConstraint1.tg[0].tw"
+		;
+connectAttr "L_Forearm_Twist_Up_Loc.wm" "L_Forearm_Twist_Aim_Loc_aimConstraint1.wum"
+		;
+connectAttr "L_Forearm_Twist_Aim_Loc.pim" "L_Forearm_Twist_Aim_Loc_pointConstraint1.cpim"
+		;
+connectAttr "L_Forearm_Twist_Aim_Loc.rp" "L_Forearm_Twist_Aim_Loc_pointConstraint1.crp"
+		;
+connectAttr "L_Forearm_Twist_Aim_Loc.rpt" "L_Forearm_Twist_Aim_Loc_pointConstraint1.crt"
+		;
+connectAttr "L_Hand_JNT.t" "L_Forearm_Twist_Aim_Loc_pointConstraint1.tg[0].tt";
+connectAttr "L_Hand_JNT.rp" "L_Forearm_Twist_Aim_Loc_pointConstraint1.tg[0].trp"
+		;
+connectAttr "L_Hand_JNT.rpt" "L_Forearm_Twist_Aim_Loc_pointConstraint1.tg[0].trt"
+		;
+connectAttr "L_Hand_JNT.pm" "L_Forearm_Twist_Aim_Loc_pointConstraint1.tg[0].tpm"
+		;
+connectAttr "L_Forearm_Twist_Aim_Loc_pointConstraint1.w0" "L_Forearm_Twist_Aim_Loc_pointConstraint1.tg[0].tw"
+		;
+connectAttr "unitConversion4.o" "L_Forearm_Twist_Mid_Loc.rx";
+connectAttr "L_Forearm_Twist_Mid_Loc_pointConstraint1.ctx" "L_Forearm_Twist_Mid_Loc.tx"
+		;
+connectAttr "L_Forearm_Twist_Mid_Loc_pointConstraint1.cty" "L_Forearm_Twist_Mid_Loc.ty"
+		;
+connectAttr "L_Forearm_Twist_Mid_Loc_pointConstraint1.ctz" "L_Forearm_Twist_Mid_Loc.tz"
+		;
+connectAttr "L_Forearm_Twist_Mid_Loc.pim" "L_Forearm_Twist_Mid_Loc_pointConstraint1.cpim"
+		;
+connectAttr "L_Forearm_Twist_Mid_Loc.rp" "L_Forearm_Twist_Mid_Loc_pointConstraint1.crp"
+		;
+connectAttr "L_Forearm_Twist_Mid_Loc.rpt" "L_Forearm_Twist_Mid_Loc_pointConstraint1.crt"
+		;
+connectAttr "L_Forearm_Twist_Target_Loc.t" "L_Forearm_Twist_Mid_Loc_pointConstraint1.tg[0].tt"
+		;
+connectAttr "L_Forearm_Twist_Target_Loc.rp" "L_Forearm_Twist_Mid_Loc_pointConstraint1.tg[0].trp"
+		;
+connectAttr "L_Forearm_Twist_Target_Loc.rpt" "L_Forearm_Twist_Mid_Loc_pointConstraint1.tg[0].trt"
+		;
+connectAttr "L_Forearm_Twist_Target_Loc.pm" "L_Forearm_Twist_Mid_Loc_pointConstraint1.tg[0].tpm"
+		;
+connectAttr "L_Forearm_Twist_Mid_Loc_pointConstraint1.w0" "L_Forearm_Twist_Mid_Loc_pointConstraint1.tg[0].tw"
+		;
+connectAttr "L_Forearm_Twist_Aim_Loc.t" "L_Forearm_Twist_Mid_Loc_pointConstraint1.tg[1].tt"
+		;
+connectAttr "L_Forearm_Twist_Aim_Loc.rp" "L_Forearm_Twist_Mid_Loc_pointConstraint1.tg[1].trp"
+		;
+connectAttr "L_Forearm_Twist_Aim_Loc.rpt" "L_Forearm_Twist_Mid_Loc_pointConstraint1.tg[1].trt"
+		;
+connectAttr "L_Forearm_Twist_Aim_Loc.pm" "L_Forearm_Twist_Mid_Loc_pointConstraint1.tg[1].tpm"
+		;
+connectAttr "L_Forearm_Twist_Mid_Loc_pointConstraint1.w1" "L_Forearm_Twist_Mid_Loc_pointConstraint1.tg[1].tw"
+		;
+connectAttr "L_Forearm_Twist_Aim_Loc_grp.ro" "L_Forearm_Twist_Aim_Loc_grp_parentConstraint1.cro"
+		;
+connectAttr "L_Forearm_Twist_Aim_Loc_grp.pim" "L_Forearm_Twist_Aim_Loc_grp_parentConstraint1.cpim"
+		;
+connectAttr "L_Forearm_Twist_Aim_Loc_grp.rp" "L_Forearm_Twist_Aim_Loc_grp_parentConstraint1.crp"
+		;
+connectAttr "L_Forearm_Twist_Aim_Loc_grp.rpt" "L_Forearm_Twist_Aim_Loc_grp_parentConstraint1.crt"
+		;
+connectAttr "L_Arm_02_RK_JNT.t" "L_Forearm_Twist_Aim_Loc_grp_parentConstraint1.tg[0].tt"
+		;
+connectAttr "L_Arm_02_RK_JNT.rp" "L_Forearm_Twist_Aim_Loc_grp_parentConstraint1.tg[0].trp"
+		;
+connectAttr "L_Arm_02_RK_JNT.rpt" "L_Forearm_Twist_Aim_Loc_grp_parentConstraint1.tg[0].trt"
+		;
+connectAttr "L_Arm_02_RK_JNT.r" "L_Forearm_Twist_Aim_Loc_grp_parentConstraint1.tg[0].tr"
+		;
+connectAttr "L_Arm_02_RK_JNT.ro" "L_Forearm_Twist_Aim_Loc_grp_parentConstraint1.tg[0].tro"
+		;
+connectAttr "L_Arm_02_RK_JNT.s" "L_Forearm_Twist_Aim_Loc_grp_parentConstraint1.tg[0].ts"
+		;
+connectAttr "L_Arm_02_RK_JNT.pm" "L_Forearm_Twist_Aim_Loc_grp_parentConstraint1.tg[0].tpm"
+		;
+connectAttr "L_Arm_02_RK_JNT.jo" "L_Forearm_Twist_Aim_Loc_grp_parentConstraint1.tg[0].tjo"
+		;
+connectAttr "L_Arm_02_RK_JNT.ssc" "L_Forearm_Twist_Aim_Loc_grp_parentConstraint1.tg[0].tsc"
+		;
+connectAttr "L_Arm_02_RK_JNT.is" "L_Forearm_Twist_Aim_Loc_grp_parentConstraint1.tg[0].tis"
+		;
+connectAttr "L_Forearm_Twist_Aim_Loc_grp_parentConstraint1.w0" "L_Forearm_Twist_Aim_Loc_grp_parentConstraint1.tg[0].tw"
+		;
+connectAttr "L_Forearm_Twist_Aim_Loc_grp.pim" "L_Forearm_Twist_Aim_Loc_grp_scaleConstraint1.cpim"
+		;
+connectAttr "L_Arm_02_RK_JNT.s" "L_Forearm_Twist_Aim_Loc_grp_scaleConstraint1.tg[0].ts"
+		;
+connectAttr "L_Arm_02_RK_JNT.pm" "L_Forearm_Twist_Aim_Loc_grp_scaleConstraint1.tg[0].tpm"
+		;
+connectAttr "L_Forearm_Twist_Aim_Loc_grp_scaleConstraint1.w0" "L_Forearm_Twist_Aim_Loc_grp_scaleConstraint1.tg[0].tw"
+		;
+connectAttr "L_Upper_Arm_Twist_Loc_grp_parentConstraint1.ctx" "L_Upper_Arm_Twist_Aim_Loc_grp.tx"
+		;
+connectAttr "L_Upper_Arm_Twist_Loc_grp_parentConstraint1.cty" "L_Upper_Arm_Twist_Aim_Loc_grp.ty"
+		;
+connectAttr "L_Upper_Arm_Twist_Loc_grp_parentConstraint1.ctz" "L_Upper_Arm_Twist_Aim_Loc_grp.tz"
+		;
+connectAttr "L_Upper_Arm_Twist_Loc_grp_parentConstraint1.crx" "L_Upper_Arm_Twist_Aim_Loc_grp.rx"
+		;
+connectAttr "L_Upper_Arm_Twist_Loc_grp_parentConstraint1.cry" "L_Upper_Arm_Twist_Aim_Loc_grp.ry"
+		;
+connectAttr "L_Upper_Arm_Twist_Loc_grp_parentConstraint1.crz" "L_Upper_Arm_Twist_Aim_Loc_grp.rz"
+		;
+connectAttr "L_Upper_Arm_Twist_Loc_grp_scaleConstraint1.csx" "L_Upper_Arm_Twist_Aim_Loc_grp.sx"
+		;
+connectAttr "L_Upper_Arm_Twist_Loc_grp_scaleConstraint1.csy" "L_Upper_Arm_Twist_Aim_Loc_grp.sy"
+		;
+connectAttr "L_Upper_Arm_Twist_Loc_grp_scaleConstraint1.csz" "L_Upper_Arm_Twist_Aim_Loc_grp.sz"
+		;
+connectAttr "L_Upper_Arm_Twist_Aim_Loc_aimConstraint1.crx" "L_Upper_Arm_Twist_Aim_Loc.rx"
+		;
+connectAttr "L_Upper_Arm_Twist_Aim_Loc_aimConstraint1.cry" "L_Upper_Arm_Twist_Aim_Loc.ry"
+		;
+connectAttr "L_Upper_Arm_Twist_Aim_Loc_aimConstraint1.crz" "L_Upper_Arm_Twist_Aim_Loc.rz"
+		;
+connectAttr "L_Upper_Arm_Twist_Aim_Loc.pim" "L_Upper_Arm_Twist_Aim_Loc_aimConstraint1.cpim"
+		;
+connectAttr "L_Upper_Arm_Twist_Aim_Loc.t" "L_Upper_Arm_Twist_Aim_Loc_aimConstraint1.ct"
+		;
+connectAttr "L_Upper_Arm_Twist_Aim_Loc.rp" "L_Upper_Arm_Twist_Aim_Loc_aimConstraint1.crp"
+		;
+connectAttr "L_Upper_Arm_Twist_Aim_Loc.rpt" "L_Upper_Arm_Twist_Aim_Loc_aimConstraint1.crt"
+		;
+connectAttr "L_Upper_Arm_Twist_Aim_Loc.ro" "L_Upper_Arm_Twist_Aim_Loc_aimConstraint1.cro"
+		;
+connectAttr "L_Upper_Arm_Twist_Target_Loc.t" "L_Upper_Arm_Twist_Aim_Loc_aimConstraint1.tg[0].tt"
+		;
+connectAttr "L_Upper_Arm_Twist_Target_Loc.rp" "L_Upper_Arm_Twist_Aim_Loc_aimConstraint1.tg[0].trp"
+		;
+connectAttr "L_Upper_Arm_Twist_Target_Loc.rpt" "L_Upper_Arm_Twist_Aim_Loc_aimConstraint1.tg[0].trt"
+		;
+connectAttr "L_Upper_Arm_Twist_Target_Loc.pm" "L_Upper_Arm_Twist_Aim_Loc_aimConstraint1.tg[0].tpm"
+		;
+connectAttr "L_Upper_Arm_Twist_Aim_Loc_aimConstraint1.w0" "L_Upper_Arm_Twist_Aim_Loc_aimConstraint1.tg[0].tw"
+		;
+connectAttr "L_Upper_Arm_Twist_Up_Loc.wm" "L_Upper_Arm_Twist_Aim_Loc_aimConstraint1.wum"
+		;
+connectAttr "L_Upper_Arm_Twist_Target_Loc_parentConstraint1.ctx" "L_Upper_Arm_Twist_Target_Loc.tx"
+		;
+connectAttr "L_Upper_Arm_Twist_Target_Loc_parentConstraint1.cty" "L_Upper_Arm_Twist_Target_Loc.ty"
+		;
+connectAttr "L_Upper_Arm_Twist_Target_Loc_parentConstraint1.ctz" "L_Upper_Arm_Twist_Target_Loc.tz"
+		;
+connectAttr "L_Upper_Arm_Twist_Target_Loc_parentConstraint1.crx" "L_Upper_Arm_Twist_Target_Loc.rx"
+		;
+connectAttr "L_Upper_Arm_Twist_Target_Loc_parentConstraint1.cry" "L_Upper_Arm_Twist_Target_Loc.ry"
+		;
+connectAttr "L_Upper_Arm_Twist_Target_Loc_parentConstraint1.crz" "L_Upper_Arm_Twist_Target_Loc.rz"
+		;
+connectAttr "L_Upper_Arm_Twist_Target_Loc.ro" "L_Upper_Arm_Twist_Target_Loc_parentConstraint1.cro"
+		;
+connectAttr "L_Upper_Arm_Twist_Target_Loc.pim" "L_Upper_Arm_Twist_Target_Loc_parentConstraint1.cpim"
+		;
+connectAttr "L_Upper_Arm_Twist_Target_Loc.rp" "L_Upper_Arm_Twist_Target_Loc_parentConstraint1.crp"
+		;
+connectAttr "L_Upper_Arm_Twist_Target_Loc.rpt" "L_Upper_Arm_Twist_Target_Loc_parentConstraint1.crt"
+		;
+connectAttr "L_Arm_02_RK_JNT.t" "L_Upper_Arm_Twist_Target_Loc_parentConstraint1.tg[0].tt"
+		;
+connectAttr "L_Arm_02_RK_JNT.rp" "L_Upper_Arm_Twist_Target_Loc_parentConstraint1.tg[0].trp"
+		;
+connectAttr "L_Arm_02_RK_JNT.rpt" "L_Upper_Arm_Twist_Target_Loc_parentConstraint1.tg[0].trt"
+		;
+connectAttr "L_Arm_02_RK_JNT.r" "L_Upper_Arm_Twist_Target_Loc_parentConstraint1.tg[0].tr"
+		;
+connectAttr "L_Arm_02_RK_JNT.ro" "L_Upper_Arm_Twist_Target_Loc_parentConstraint1.tg[0].tro"
+		;
+connectAttr "L_Arm_02_RK_JNT.s" "L_Upper_Arm_Twist_Target_Loc_parentConstraint1.tg[0].ts"
+		;
+connectAttr "L_Arm_02_RK_JNT.pm" "L_Upper_Arm_Twist_Target_Loc_parentConstraint1.tg[0].tpm"
+		;
+connectAttr "L_Arm_02_RK_JNT.jo" "L_Upper_Arm_Twist_Target_Loc_parentConstraint1.tg[0].tjo"
+		;
+connectAttr "L_Arm_02_RK_JNT.ssc" "L_Upper_Arm_Twist_Target_Loc_parentConstraint1.tg[0].tsc"
+		;
+connectAttr "L_Arm_02_RK_JNT.is" "L_Upper_Arm_Twist_Target_Loc_parentConstraint1.tg[0].tis"
+		;
+connectAttr "L_Upper_Arm_Twist_Target_Loc_parentConstraint1.w0" "L_Upper_Arm_Twist_Target_Loc_parentConstraint1.tg[0].tw"
+		;
+connectAttr "L_Upper_Arm_Twist_Up_Loc_parentConstraint1.ctx" "L_Upper_Arm_Twist_Up_Loc.tx"
+		;
+connectAttr "L_Upper_Arm_Twist_Up_Loc_parentConstraint1.cty" "L_Upper_Arm_Twist_Up_Loc.ty"
+		;
+connectAttr "L_Upper_Arm_Twist_Up_Loc_parentConstraint1.ctz" "L_Upper_Arm_Twist_Up_Loc.tz"
+		;
+connectAttr "L_Upper_Arm_Twist_Up_Loc_parentConstraint1.crx" "L_Upper_Arm_Twist_Up_Loc.rx"
+		;
+connectAttr "L_Upper_Arm_Twist_Up_Loc_parentConstraint1.cry" "L_Upper_Arm_Twist_Up_Loc.ry"
+		;
+connectAttr "L_Upper_Arm_Twist_Up_Loc_parentConstraint1.crz" "L_Upper_Arm_Twist_Up_Loc.rz"
+		;
+connectAttr "L_Upper_Arm_Twist_Up_Loc.ro" "L_Upper_Arm_Twist_Up_Loc_parentConstraint1.cro"
+		;
+connectAttr "L_Upper_Arm_Twist_Up_Loc.pim" "L_Upper_Arm_Twist_Up_Loc_parentConstraint1.cpim"
+		;
+connectAttr "L_Upper_Arm_Twist_Up_Loc.rp" "L_Upper_Arm_Twist_Up_Loc_parentConstraint1.crp"
+		;
+connectAttr "L_Upper_Arm_Twist_Up_Loc.rpt" "L_Upper_Arm_Twist_Up_Loc_parentConstraint1.crt"
+		;
+connectAttr "L_Upper_Arm_Twist_Ik_01_JNT.t" "L_Upper_Arm_Twist_Up_Loc_parentConstraint1.tg[0].tt"
+		;
+connectAttr "L_Upper_Arm_Twist_Ik_01_JNT.rp" "L_Upper_Arm_Twist_Up_Loc_parentConstraint1.tg[0].trp"
+		;
+connectAttr "L_Upper_Arm_Twist_Ik_01_JNT.rpt" "L_Upper_Arm_Twist_Up_Loc_parentConstraint1.tg[0].trt"
+		;
+connectAttr "L_Upper_Arm_Twist_Ik_01_JNT.r" "L_Upper_Arm_Twist_Up_Loc_parentConstraint1.tg[0].tr"
+		;
+connectAttr "L_Upper_Arm_Twist_Ik_01_JNT.ro" "L_Upper_Arm_Twist_Up_Loc_parentConstraint1.tg[0].tro"
+		;
+connectAttr "L_Upper_Arm_Twist_Ik_01_JNT.s" "L_Upper_Arm_Twist_Up_Loc_parentConstraint1.tg[0].ts"
+		;
+connectAttr "L_Upper_Arm_Twist_Ik_01_JNT.pm" "L_Upper_Arm_Twist_Up_Loc_parentConstraint1.tg[0].tpm"
+		;
+connectAttr "L_Upper_Arm_Twist_Ik_01_JNT.jo" "L_Upper_Arm_Twist_Up_Loc_parentConstraint1.tg[0].tjo"
+		;
+connectAttr "L_Upper_Arm_Twist_Ik_01_JNT.ssc" "L_Upper_Arm_Twist_Up_Loc_parentConstraint1.tg[0].tsc"
+		;
+connectAttr "L_Upper_Arm_Twist_Ik_01_JNT.is" "L_Upper_Arm_Twist_Up_Loc_parentConstraint1.tg[0].tis"
+		;
+connectAttr "L_Upper_Arm_Twist_Up_Loc_parentConstraint1.w0" "L_Upper_Arm_Twist_Up_Loc_parentConstraint1.tg[0].tw"
+		;
+connectAttr "unitConversion7.o" "L_Upper_Arm_Twist_Mid_Loc.rx";
+connectAttr "L_Upper_Arm_Twist_Mid_Loc_pointConstraint1.ctx" "L_Upper_Arm_Twist_Mid_Loc.tx"
+		;
+connectAttr "L_Upper_Arm_Twist_Mid_Loc_pointConstraint1.cty" "L_Upper_Arm_Twist_Mid_Loc.ty"
+		;
+connectAttr "L_Upper_Arm_Twist_Mid_Loc_pointConstraint1.ctz" "L_Upper_Arm_Twist_Mid_Loc.tz"
+		;
+connectAttr "L_Upper_Arm_Twist_Mid_Loc.pim" "L_Upper_Arm_Twist_Mid_Loc_pointConstraint1.cpim"
+		;
+connectAttr "L_Upper_Arm_Twist_Mid_Loc.rp" "L_Upper_Arm_Twist_Mid_Loc_pointConstraint1.crp"
+		;
+connectAttr "L_Upper_Arm_Twist_Mid_Loc.rpt" "L_Upper_Arm_Twist_Mid_Loc_pointConstraint1.crt"
+		;
+connectAttr "L_Upper_Arm_Twist_Aim_Loc.t" "L_Upper_Arm_Twist_Mid_Loc_pointConstraint1.tg[0].tt"
+		;
+connectAttr "L_Upper_Arm_Twist_Aim_Loc.rp" "L_Upper_Arm_Twist_Mid_Loc_pointConstraint1.tg[0].trp"
+		;
+connectAttr "L_Upper_Arm_Twist_Aim_Loc.rpt" "L_Upper_Arm_Twist_Mid_Loc_pointConstraint1.tg[0].trt"
+		;
+connectAttr "L_Upper_Arm_Twist_Aim_Loc.pm" "L_Upper_Arm_Twist_Mid_Loc_pointConstraint1.tg[0].tpm"
+		;
+connectAttr "L_Upper_Arm_Twist_Mid_Loc_pointConstraint1.w0" "L_Upper_Arm_Twist_Mid_Loc_pointConstraint1.tg[0].tw"
+		;
+connectAttr "L_Upper_Arm_Twist_Target_Loc.t" "L_Upper_Arm_Twist_Mid_Loc_pointConstraint1.tg[1].tt"
+		;
+connectAttr "L_Upper_Arm_Twist_Target_Loc.rp" "L_Upper_Arm_Twist_Mid_Loc_pointConstraint1.tg[1].trp"
+		;
+connectAttr "L_Upper_Arm_Twist_Target_Loc.rpt" "L_Upper_Arm_Twist_Mid_Loc_pointConstraint1.tg[1].trt"
+		;
+connectAttr "L_Upper_Arm_Twist_Target_Loc.pm" "L_Upper_Arm_Twist_Mid_Loc_pointConstraint1.tg[1].tpm"
+		;
+connectAttr "L_Upper_Arm_Twist_Mid_Loc_pointConstraint1.w1" "L_Upper_Arm_Twist_Mid_Loc_pointConstraint1.tg[1].tw"
+		;
+connectAttr "L_Upper_Arm_Twist_Aim_Loc_grp.ro" "L_Upper_Arm_Twist_Loc_grp_parentConstraint1.cro"
+		;
+connectAttr "L_Upper_Arm_Twist_Aim_Loc_grp.pim" "L_Upper_Arm_Twist_Loc_grp_parentConstraint1.cpim"
+		;
+connectAttr "L_Upper_Arm_Twist_Aim_Loc_grp.rp" "L_Upper_Arm_Twist_Loc_grp_parentConstraint1.crp"
+		;
+connectAttr "L_Upper_Arm_Twist_Aim_Loc_grp.rpt" "L_Upper_Arm_Twist_Loc_grp_parentConstraint1.crt"
+		;
+connectAttr "L_Arm_01_RK_JNT.t" "L_Upper_Arm_Twist_Loc_grp_parentConstraint1.tg[0].tt"
+		;
+connectAttr "L_Arm_01_RK_JNT.rp" "L_Upper_Arm_Twist_Loc_grp_parentConstraint1.tg[0].trp"
+		;
+connectAttr "L_Arm_01_RK_JNT.rpt" "L_Upper_Arm_Twist_Loc_grp_parentConstraint1.tg[0].trt"
+		;
+connectAttr "L_Arm_01_RK_JNT.r" "L_Upper_Arm_Twist_Loc_grp_parentConstraint1.tg[0].tr"
+		;
+connectAttr "L_Arm_01_RK_JNT.ro" "L_Upper_Arm_Twist_Loc_grp_parentConstraint1.tg[0].tro"
+		;
+connectAttr "L_Arm_01_RK_JNT.s" "L_Upper_Arm_Twist_Loc_grp_parentConstraint1.tg[0].ts"
+		;
+connectAttr "L_Arm_01_RK_JNT.pm" "L_Upper_Arm_Twist_Loc_grp_parentConstraint1.tg[0].tpm"
+		;
+connectAttr "L_Arm_01_RK_JNT.jo" "L_Upper_Arm_Twist_Loc_grp_parentConstraint1.tg[0].tjo"
+		;
+connectAttr "L_Arm_01_RK_JNT.ssc" "L_Upper_Arm_Twist_Loc_grp_parentConstraint1.tg[0].tsc"
+		;
+connectAttr "L_Arm_01_RK_JNT.is" "L_Upper_Arm_Twist_Loc_grp_parentConstraint1.tg[0].tis"
+		;
+connectAttr "L_Upper_Arm_Twist_Loc_grp_parentConstraint1.w0" "L_Upper_Arm_Twist_Loc_grp_parentConstraint1.tg[0].tw"
+		;
+connectAttr "L_Upper_Arm_Twist_Aim_Loc_grp.pim" "L_Upper_Arm_Twist_Loc_grp_scaleConstraint1.cpim"
+		;
+connectAttr "L_Arm_01_RK_JNT.s" "L_Upper_Arm_Twist_Loc_grp_scaleConstraint1.tg[0].ts"
+		;
+connectAttr "L_Arm_01_RK_JNT.pm" "L_Upper_Arm_Twist_Loc_grp_scaleConstraint1.tg[0].tpm"
+		;
+connectAttr "L_Upper_Arm_Twist_Loc_grp_scaleConstraint1.w0" "L_Upper_Arm_Twist_Loc_grp_scaleConstraint1.tg[0].tw"
+		;
+connectAttr "L_Upper_Arm_Twist_IK_Grp_parentConstraint1.ctx" "L_Upper_Arm_Twist_IK_Grp.tx"
+		;
+connectAttr "L_Upper_Arm_Twist_IK_Grp_parentConstraint1.cty" "L_Upper_Arm_Twist_IK_Grp.ty"
+		;
+connectAttr "L_Upper_Arm_Twist_IK_Grp_parentConstraint1.ctz" "L_Upper_Arm_Twist_IK_Grp.tz"
+		;
+connectAttr "L_Upper_Arm_Twist_IK_Grp_parentConstraint1.crx" "L_Upper_Arm_Twist_IK_Grp.rx"
+		;
+connectAttr "L_Upper_Arm_Twist_IK_Grp_parentConstraint1.cry" "L_Upper_Arm_Twist_IK_Grp.ry"
+		;
+connectAttr "L_Upper_Arm_Twist_IK_Grp_parentConstraint1.crz" "L_Upper_Arm_Twist_IK_Grp.rz"
+		;
+connectAttr "L_Upper_Arm_Twist_IK_Grp_scaleConstraint1.csx" "L_Upper_Arm_Twist_IK_Grp.sx"
+		;
+connectAttr "L_Upper_Arm_Twist_IK_Grp_scaleConstraint1.csy" "L_Upper_Arm_Twist_IK_Grp.sy"
+		;
+connectAttr "L_Upper_Arm_Twist_IK_Grp_scaleConstraint1.csz" "L_Upper_Arm_Twist_IK_Grp.sz"
+		;
+connectAttr "L_Upper_Arm_Twist_Ik_01_JNT.s" "L_Upper_Arm_Twist_Ik_02_JNT.is";
+connectAttr "L_Upper_Arm_Twist_Ik_02_JNT.tx" "effector3.tx";
+connectAttr "L_Upper_Arm_Twist_Ik_02_JNT.ty" "effector3.ty";
+connectAttr "L_Upper_Arm_Twist_Ik_02_JNT.tz" "effector3.tz";
+connectAttr "L_Upper_Arm_Twist_Ik_02_JNT.opm" "effector3.opm";
+connectAttr "L_Upper_Arm_Twist_Ik_01_JNT.msg" "L_Upper_Arm_Twist_IK_Handle.hsj";
+connectAttr "effector3.hp" "L_Upper_Arm_Twist_IK_Handle.hee";
+connectAttr "ikRPsolver.msg" "L_Upper_Arm_Twist_IK_Handle.hsv";
+connectAttr "L_Upper_Arm_Twist_IK_Handle_pointConstraint1.ctx" "L_Upper_Arm_Twist_IK_Handle.tx"
+		;
+connectAttr "L_Upper_Arm_Twist_IK_Handle_pointConstraint1.cty" "L_Upper_Arm_Twist_IK_Handle.ty"
+		;
+connectAttr "L_Upper_Arm_Twist_IK_Handle_pointConstraint1.ctz" "L_Upper_Arm_Twist_IK_Handle.tz"
+		;
+connectAttr "L_Upper_Arm_Twist_IK_Handle_poleVectorConstraint1.ctx" "L_Upper_Arm_Twist_IK_Handle.pvx"
+		;
+connectAttr "L_Upper_Arm_Twist_IK_Handle_poleVectorConstraint1.cty" "L_Upper_Arm_Twist_IK_Handle.pvy"
+		;
+connectAttr "L_Upper_Arm_Twist_IK_Handle_poleVectorConstraint1.ctz" "L_Upper_Arm_Twist_IK_Handle.pvz"
+		;
+connectAttr "L_Upper_Arm_Twist_IK_Handle.pim" "L_Upper_Arm_Twist_IK_Handle_pointConstraint1.cpim"
+		;
+connectAttr "L_Upper_Arm_Twist_IK_Handle.rp" "L_Upper_Arm_Twist_IK_Handle_pointConstraint1.crp"
+		;
+connectAttr "L_Upper_Arm_Twist_IK_Handle.rpt" "L_Upper_Arm_Twist_IK_Handle_pointConstraint1.crt"
+		;
+connectAttr "L_Arm_02_RK_JNT.t" "L_Upper_Arm_Twist_IK_Handle_pointConstraint1.tg[0].tt"
+		;
+connectAttr "L_Arm_02_RK_JNT.rp" "L_Upper_Arm_Twist_IK_Handle_pointConstraint1.tg[0].trp"
+		;
+connectAttr "L_Arm_02_RK_JNT.rpt" "L_Upper_Arm_Twist_IK_Handle_pointConstraint1.tg[0].trt"
+		;
+connectAttr "L_Arm_02_RK_JNT.pm" "L_Upper_Arm_Twist_IK_Handle_pointConstraint1.tg[0].tpm"
+		;
+connectAttr "L_Upper_Arm_Twist_IK_Handle_pointConstraint1.w0" "L_Upper_Arm_Twist_IK_Handle_pointConstraint1.tg[0].tw"
+		;
+connectAttr "L_Upper_Arm_Twist_IK_Handle.pim" "L_Upper_Arm_Twist_IK_Handle_poleVectorConstraint1.cpim"
+		;
+connectAttr "L_Upper_Arm_Twist_Ik_01_JNT.pm" "L_Upper_Arm_Twist_IK_Handle_poleVectorConstraint1.ps"
+		;
+connectAttr "L_Upper_Arm_Twist_Ik_01_JNT.t" "L_Upper_Arm_Twist_IK_Handle_poleVectorConstraint1.crp"
+		;
+connectAttr "L_Upper_Arm_Twist_PV_Loc.t" "L_Upper_Arm_Twist_IK_Handle_poleVectorConstraint1.tg[0].tt"
+		;
+connectAttr "L_Upper_Arm_Twist_PV_Loc.rp" "L_Upper_Arm_Twist_IK_Handle_poleVectorConstraint1.tg[0].trp"
+		;
+connectAttr "L_Upper_Arm_Twist_PV_Loc.rpt" "L_Upper_Arm_Twist_IK_Handle_poleVectorConstraint1.tg[0].trt"
+		;
+connectAttr "L_Upper_Arm_Twist_PV_Loc.pm" "L_Upper_Arm_Twist_IK_Handle_poleVectorConstraint1.tg[0].tpm"
+		;
+connectAttr "L_Upper_Arm_Twist_IK_Handle_poleVectorConstraint1.w0" "L_Upper_Arm_Twist_IK_Handle_poleVectorConstraint1.tg[0].tw"
+		;
+connectAttr "L_Upper_Arm_Twist_IK_Grp.ro" "L_Upper_Arm_Twist_IK_Grp_parentConstraint1.cro"
+		;
+connectAttr "L_Upper_Arm_Twist_IK_Grp.pim" "L_Upper_Arm_Twist_IK_Grp_parentConstraint1.cpim"
+		;
+connectAttr "L_Upper_Arm_Twist_IK_Grp.rp" "L_Upper_Arm_Twist_IK_Grp_parentConstraint1.crp"
+		;
+connectAttr "L_Upper_Arm_Twist_IK_Grp.rpt" "L_Upper_Arm_Twist_IK_Grp_parentConstraint1.crt"
+		;
+connectAttr "L_Clav_JNT.t" "L_Upper_Arm_Twist_IK_Grp_parentConstraint1.tg[0].tt"
+		;
+connectAttr "L_Clav_JNT.rp" "L_Upper_Arm_Twist_IK_Grp_parentConstraint1.tg[0].trp"
+		;
+connectAttr "L_Clav_JNT.rpt" "L_Upper_Arm_Twist_IK_Grp_parentConstraint1.tg[0].trt"
+		;
+connectAttr "L_Clav_JNT.r" "L_Upper_Arm_Twist_IK_Grp_parentConstraint1.tg[0].tr"
+		;
+connectAttr "L_Clav_JNT.ro" "L_Upper_Arm_Twist_IK_Grp_parentConstraint1.tg[0].tro"
+		;
+connectAttr "L_Clav_JNT.s" "L_Upper_Arm_Twist_IK_Grp_parentConstraint1.tg[0].ts"
+		;
+connectAttr "L_Clav_JNT.pm" "L_Upper_Arm_Twist_IK_Grp_parentConstraint1.tg[0].tpm"
+		;
+connectAttr "L_Clav_JNT.jo" "L_Upper_Arm_Twist_IK_Grp_parentConstraint1.tg[0].tjo"
+		;
+connectAttr "L_Clav_JNT.ssc" "L_Upper_Arm_Twist_IK_Grp_parentConstraint1.tg[0].tsc"
+		;
+connectAttr "L_Clav_JNT.is" "L_Upper_Arm_Twist_IK_Grp_parentConstraint1.tg[0].tis"
+		;
+connectAttr "L_Upper_Arm_Twist_IK_Grp_parentConstraint1.w0" "L_Upper_Arm_Twist_IK_Grp_parentConstraint1.tg[0].tw"
+		;
+connectAttr "L_Upper_Arm_Twist_IK_Grp.pim" "L_Upper_Arm_Twist_IK_Grp_scaleConstraint1.cpim"
+		;
+connectAttr "L_Clav_JNT.s" "L_Upper_Arm_Twist_IK_Grp_scaleConstraint1.tg[0].ts";
+connectAttr "L_Clav_JNT.pm" "L_Upper_Arm_Twist_IK_Grp_scaleConstraint1.tg[0].tpm"
+		;
+connectAttr "L_Upper_Arm_Twist_IK_Grp_scaleConstraint1.w0" "L_Upper_Arm_Twist_IK_Grp_scaleConstraint1.tg[0].tw"
+		;
 relationship "link" ":lightLinker1" ":initialShadingGroup.message" ":defaultLightSet.message";
 relationship "link" ":lightLinker1" ":initialParticleSE.message" ":defaultLightSet.message";
 relationship "link" ":lightLinker1" "PelvisSG.message" ":defaultLightSet.message";
@@ -28799,102 +31171,38 @@ connectAttr "L_Upper_Arm_Length_PMA.o1" "L_Arm_Ik_Jnt_Length_MD.i1x";
 connectAttr "L_Lower_Arm_Length_PMA.o1" "L_Arm_Ik_Jnt_Length_MD.i1y";
 connectAttr "layerManager.dli[2]" "Geo_Layer.id";
 connectAttr "layerManager.dli[3]" "Ctrl_Layer.id";
-connectAttr "transformGeometry2.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[0].dn"
+connectAttr "unitConversion1.o" "R_Forearm_Twist_MD.i1x";
+connectAttr "R_Forearm_Twist_Aim_Loc.rx" "unitConversion1.i";
+connectAttr "R_Forearm_Twist_MD.ox" "unitConversion2.i";
+connectAttr "unitConversion3.o" "L_Forearm_Twist_MD.i1x";
+connectAttr "L_Forearm_Twist_Aim_Loc.rx" "unitConversion3.i";
+connectAttr "L_Forearm_Twist_MD.ox" "unitConversion4.i";
+connectAttr "unitConversion8.o" "L_Upper_Arm_IK_Twist_MD.i1x";
+connectAttr "unitConversion5.o" "R_Upper_Arm_IK_Twist_MD.i1x";
+connectAttr "R_Upper_Arm_Twist_Aim_Loc.rx" "unitConversion5.i";
+connectAttr "R_Upper_Arm_IK_Twist_MD.ox" "unitConversion6.i";
+connectAttr "L_Upper_Arm_IK_Twist_MD.ox" "unitConversion7.i";
+connectAttr "L_Upper_Arm_Twist_Aim_Loc.rx" "unitConversion8.i";
+connectAttr "unitConversion9.o" "R_Upper_Arm_Twist_Corrective_MD1.i1x";
+connectAttr "unitConversion11.o" "R_Upper_Arm_Twist_Corrective_MD.i1x";
+connectAttr "R_Upper_Arm_Twist_Aim_Loc.rx" "unitConversion9.i";
+connectAttr "R_Upper_Arm_Twist_Corrective_MD1.ox" "unitConversion10.i";
+connectAttr "L_Upper_Arm_Twist_Aim_Loc.rx" "unitConversion11.i";
+connectAttr "R_Upper_Arm_Twist_Corrective_MD.ox" "unitConversion12.i";
+connectAttr "R_Upper_Arm_Twist_Corrective_MD1.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[0].dn"
 		;
-connectAttr "R_Arm_IK_JNT_Len_REF_MD.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[1].dn"
+connectAttr "R_Upper_Twist_01_Corrective_JNT.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[1].dn"
 		;
-connectAttr "L_Arm_IK_Stretch_Clamp.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[2].dn"
+connectAttr "L_Upper_Twist_01_Corrective_JNT.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[2].dn"
 		;
-connectAttr "L_Arm_03_IK_JNT.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[3].dn";
-connectAttr "L_Upper_Arm_Length_PMA.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[4].dn"
+connectAttr "R_Upper_Arm_Twist_Corrective_MD.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[3].dn"
 		;
-connectAttr "R_Arm_IK_Stretch_Clamp.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[5].dn"
+connectAttr "R_Upper_Arm_Twist_Aim_Loc.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[4].dn"
 		;
-connectAttr "R_Arm_Len_Combined_PMA.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[6].dn"
+connectAttr "L_Upper_Arm_Twist_Aim_Loc.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[5].dn"
 		;
-connectAttr "L_Lower_Arm_Length_PMA.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[7].dn"
+connectAttr "Limb_Twist_Loc_grp.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[6].dn"
 		;
-connectAttr "L_Arm_Len_Combined_PMA.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[8].dn"
-		;
-connectAttr "R_Arm_03_IK_JNT.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[9].dn";
-connectAttr "L_Arm_IK_Stretch_Switch_MD.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[10].dn"
-		;
-connectAttr "R_Arm_03_RK_JNT.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[11].dn"
-		;
-connectAttr "L_Arm_Length_Denom_PMA.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[12].dn"
-		;
-connectAttr "L_Arm_03_RK_JNT.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[13].dn"
-		;
-connectAttr "R_Lower_Arm_Length_PMA.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[14].dn"
-		;
-connectAttr "R_Arm_IK_Dist_02_Loc.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[15].dn"
-		;
-connectAttr "R_Arm_IK_Stretch_Negative_MD.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[16].dn"
-		;
-connectAttr "L_Arm_03_RK_JNT_parentConstraint1.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[17].dn"
-		;
-connectAttr "L_Arm_IK_CTRLShape.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[18].dn"
-		;
-connectAttr "L_Arm_Ik_Length_MD.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[19].dn"
-		;
-connectAttr "L_Hand_CTRL_grp_parentConstraint1.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[20].dn"
-		;
-connectAttr "R_Arm_02_RK_JNT_parentConstraint1.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[21].dn"
-		;
-connectAttr "R_Arm_Length_Denom_PMA.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[22].dn"
-		;
-connectAttr "R_Arm_IK_CTRLShape.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[23].dn"
-		;
-connectAttr "R_Arm_Ik_Jnt_Length_MD.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[24].dn"
-		;
-connectAttr "L_Arm_IK_CTRL.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[25].dn";
-connectAttr "R_Upper_Arm_Length_PMA.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[26].dn"
-		;
-connectAttr "R_Hand_CTRL_grp.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[27].dn"
-		;
-connectAttr "L_Arm_IK_JNT_Len_REF_MD.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[28].dn"
-		;
-connectAttr "makeNurbCircle2.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[29].dn"
-		;
-connectAttr "effector1.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[30].dn";
-connectAttr "L_Arm_03_IK_JNT_orientConstraint1.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[31].dn"
-		;
-connectAttr "R_Hand_CTRL_grp_parentConstraint1.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[32].dn"
-		;
-connectAttr "R_Arm_03_RK_JNT_parentConstraint1.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[33].dn"
-		;
-connectAttr "R_Arm_02_RK_JNT.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[34].dn"
-		;
-connectAttr "R_Arm_IK_Dist_02_Loc_parentConstraint1.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[35].dn"
-		;
-connectAttr "R_Arm_IK_Stretch_Switch_MD.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[36].dn"
-		;
-connectAttr "L_Arm_02_IK_JNT.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[37].dn"
-		;
-connectAttr "L_Arm_Ik_Jnt_Length_MD.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[38].dn"
-		;
-connectAttr "R_Arm_03_IK_JNT_orientConstraint1.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[39].dn"
-		;
-connectAttr "L_Arm_02_RK_JNT.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[40].dn"
-		;
-connectAttr "R_Arm_IK_Stretch_Scalar.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[41].dn"
-		;
-connectAttr "R_Arm_02_IK_JNT.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[42].dn"
-		;
-connectAttr "L_Arm_IK_Stretch_Scalar.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[43].dn"
-		;
-connectAttr "R_Arm_Ik_Length_MD.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[44].dn"
-		;
-connectAttr "L_Arm_02_RK_JNT_parentConstraint1.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[45].dn"
-		;
-connectAttr "R_Arm_IK_CTRL.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[46].dn";
-connectAttr "L_Hand_CTRL_grp.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[47].dn"
-		;
-connectAttr "effector2.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[48].dn";
-connectAttr "Stretch_Locators.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[49].dn"
-		;
-connectAttr "Geo_Layer.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[50].dn";
-connectAttr "Ctrl_Layer.msg" "MayaNodeEditorSavedTabsInfo.tgi[0].ni[51].dn";
 connectAttr "PelvisSG.pa" ":renderPartition.st" -na;
 connectAttr "ProxyModelSG.pa" ":renderPartition.st" -na;
 connectAttr "ProxyModelSG1.pa" ":renderPartition.st" -na;
@@ -28976,6 +31284,14 @@ connectAttr "L_Upper_Arm_Length_PMA.msg" ":defaultRenderUtilityList1.u" -na;
 connectAttr "L_Lower_Arm_Length_PMA.msg" ":defaultRenderUtilityList1.u" -na;
 connectAttr "L_Arm_Length_Denom_PMA.msg" ":defaultRenderUtilityList1.u" -na;
 connectAttr "L_Arm_Ik_Jnt_Length_MD.msg" ":defaultRenderUtilityList1.u" -na;
+connectAttr "R_Forearm_Twist_MD.msg" ":defaultRenderUtilityList1.u" -na;
+connectAttr "L_Forearm_Twist_MD.msg" ":defaultRenderUtilityList1.u" -na;
+connectAttr "L_Upper_Arm_IK_Twist_MD.msg" ":defaultRenderUtilityList1.u" -na;
+connectAttr "R_Upper_Arm_IK_Twist_MD.msg" ":defaultRenderUtilityList1.u" -na;
+connectAttr "R_Upper_Arm_Twist_Corrective_MD1.msg" ":defaultRenderUtilityList1.u"
+		 -na;
+connectAttr "R_Upper_Arm_Twist_Corrective_MD.msg" ":defaultRenderUtilityList1.u"
+		 -na;
 connectAttr "defaultRenderLayer.msg" ":defaultRenderingList1.r" -na;
 connectAttr "base_color_texture.msg" ":defaultTextureList1.tx" -na;
 connectAttr "base_color_texture1.msg" ":defaultTextureList1.tx" -na;
